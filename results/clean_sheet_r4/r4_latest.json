@@ -1,163 +1,163 @@
 {
   "research_patch": "R4",
   "status": "prospective_shadow",
-  "latest_anchor_date": "2026-10-30",
+  "latest_anchor_date": "2026-11-30",
   "by_horizon": {
     "21": {
       "horizon_label": "1M",
       "ridge_top_10": [
         {
           "ticker": "EWY",
-          "ridge_prediction": 0.0011814898467559175,
+          "ridge_prediction": 0.0011623477918658773,
           "ridge_rank_pct": 1.0
         },
         {
           "ticker": "SOXX",
-          "ridge_prediction": 0.0010794696561906127,
+          "ridge_prediction": 0.0009830420159086042,
           "ridge_rank_pct": 0.9940119760479041
         },
         {
-          "ticker": "OIH",
-          "ridge_prediction": 0.0009019572948128635,
+          "ticker": "SMH",
+          "ridge_prediction": 0.0006352568816447436,
           "ridge_rank_pct": 0.9880239520958084
         },
         {
-          "ticker": "IGV",
-          "ridge_prediction": 0.0008954350721530353,
+          "ticker": "OIH",
+          "ridge_prediction": 0.0005736728983549476,
           "ridge_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "SMH",
-          "ridge_prediction": 0.0008862556927106907,
+          "ticker": "EMXC",
+          "ridge_prediction": 0.0004034001254688358,
           "ridge_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "CARZ",
-          "ridge_prediction": 0.00040899267575213215,
+          "ticker": "XBI",
+          "ridge_prediction": 0.0003709208725167748,
           "ridge_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "EMXC",
-          "ridge_prediction": 0.0002293282168789536,
+          "ticker": "EWT",
+          "ridge_prediction": 0.0003144243802231878,
           "ridge_rank_pct": 0.9640718562874252
         },
         {
-          "ticker": "XBI",
-          "ridge_prediction": 0.00022538270480399912,
+          "ticker": "CIBR",
+          "ridge_prediction": 0.00026983035432800225,
           "ridge_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "EWT",
-          "ridge_prediction": 0.00019741995338751987,
+          "ticker": "IHI",
+          "ridge_prediction": 0.00019986480362531355,
           "ridge_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "CIBR",
-          "ridge_prediction": 3.1299411598828195e-06,
+          "ticker": "XPH",
+          "ridge_prediction": 0.00013906411634086787,
           "ridge_rank_pct": 0.9461077844311377
         }
       ],
       "equal_weight_top_10": [
         {
-          "ticker": "XLE",
-          "equal_weight_score": 0.4745508982035928,
+          "ticker": "UAE",
+          "equal_weight_score": 0.46407185628742514,
           "equal_weight_rank_pct": 1.0
         },
         {
-          "ticker": "IXC",
-          "equal_weight_score": 0.468562874251497,
+          "ticker": "IHF",
+          "equal_weight_score": 0.4610778443113772,
           "equal_weight_rank_pct": 0.9940119760479041
         },
         {
-          "ticker": "XOP",
-          "equal_weight_score": 0.46407185628742514,
+          "ticker": "IBB",
+          "equal_weight_score": 0.4281437125748503,
           "equal_weight_rank_pct": 0.9880239520958084
         },
         {
-          "ticker": "SCHD",
-          "equal_weight_score": 0.44461077844311375,
+          "ticker": "XLE",
+          "equal_weight_score": 0.4206586826347305,
           "equal_weight_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "CIBR",
-          "equal_weight_score": 0.4311377245508982,
-          "equal_weight_rank_pct": 0.9730538922155688
+          "ticker": "SCHD",
+          "equal_weight_score": 0.41916167664670656,
+          "equal_weight_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "IHF",
-          "equal_weight_score": 0.4311377245508982,
-          "equal_weight_rank_pct": 0.9730538922155688
+          "ticker": "IXC",
+          "equal_weight_score": 0.4116766467065869,
+          "equal_weight_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "IBB",
-          "equal_weight_score": 0.42664670658682635,
+          "ticker": "KIE",
+          "equal_weight_score": 0.40868263473053895,
           "equal_weight_rank_pct": 0.9640718562874252
         },
         {
-          "ticker": "SKYY",
-          "equal_weight_score": 0.41916167664670656,
+          "ticker": "CIBR",
+          "equal_weight_score": 0.4086826347305389,
           "equal_weight_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "XLV",
-          "equal_weight_score": 0.405688622754491,
+          "ticker": "XOP",
+          "equal_weight_score": 0.4041916167664671,
           "equal_weight_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "IWD",
-          "equal_weight_score": 0.40269461077844315,
+          "ticker": "XLV",
+          "equal_weight_score": 0.40419161676646703,
           "equal_weight_rank_pct": 0.9461077844311377
         }
       ],
       "avoid_highest_risk_10": [
         {
-          "ticker": "IGV",
-          "avoid_probability": 0.32934198949669374,
+          "ticker": "IHI",
+          "avoid_probability": 0.3142800618038367,
           "avoid_risk_rank_pct": 1.0
         },
         {
-          "ticker": "OIH",
-          "avoid_probability": 0.2951988933470804,
+          "ticker": "INDA",
+          "avoid_probability": 0.30725188660806896,
           "avoid_risk_rank_pct": 0.9940119760479041
         },
         {
           "ticker": "EWY",
-          "avoid_probability": 0.2943233420218632,
+          "avoid_probability": 0.29582704180172104,
           "avoid_risk_rank_pct": 0.9880239520958084
         },
         {
-          "ticker": "SOXX",
-          "avoid_probability": 0.2861269075208612,
+          "ticker": "EDEN",
+          "avoid_probability": 0.2952513157281352,
           "avoid_risk_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "CARZ",
-          "avoid_probability": 0.2823414770712352,
+          "ticker": "QAT",
+          "avoid_probability": 0.29278516921294245,
           "avoid_risk_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "SMH",
-          "avoid_probability": 0.28222681241043257,
+          "ticker": "OIH",
+          "avoid_probability": 0.2903440505041678,
           "avoid_risk_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "EDEN",
-          "avoid_probability": 0.2753639752409433,
+          "ticker": "SOXX",
+          "avoid_probability": 0.28603704402559776,
           "avoid_risk_rank_pct": 0.9640718562874252
         },
         {
-          "ticker": "IYZ",
-          "avoid_probability": 0.2723512332245913,
+          "ticker": "SMH",
+          "avoid_probability": 0.279041547736753,
           "avoid_risk_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "EMXC",
-          "avoid_probability": 0.26921083409178026,
+          "ticker": "XLY",
+          "avoid_probability": 0.27885206781563604,
           "avoid_risk_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "VPL",
-          "avoid_probability": 0.2647085507486649,
+          "ticker": "IYZ",
+          "avoid_probability": 0.27607942029284044,
           "avoid_risk_rank_pct": 0.9461077844311377
         }
       ]
@@ -166,157 +166,157 @@
       "horizon_label": "3M",
       "ridge_top_10": [
         {
-          "ticker": "IGV",
-          "ridge_prediction": -0.0013949769861013941,
+          "ticker": "EWY",
+          "ridge_prediction": -0.0017844210517037901,
           "ridge_rank_pct": 1.0
         },
         {
-          "ticker": "XOP",
-          "ridge_prediction": -0.002047778082992666,
+          "ticker": "OIH",
+          "ridge_prediction": -0.0019086542948369666,
           "ridge_rank_pct": 0.9940119760479041
         },
         {
-          "ticker": "EWO",
-          "ridge_prediction": -0.0024901426283132477,
+          "ticker": "XOP",
+          "ridge_prediction": -0.002455772380483983,
           "ridge_rank_pct": 0.9880239520958084
         },
         {
-          "ticker": "EWY",
-          "ridge_prediction": -0.002877672841457824,
+          "ticker": "XLE",
+          "ridge_prediction": -0.0025890133052966034,
           "ridge_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "EPU",
-          "ridge_prediction": -0.0029814610268530427,
+          "ticker": "CIBR",
+          "ridge_prediction": -0.002616512502146416,
           "ridge_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "CPER",
-          "ridge_prediction": -0.003314534652804778,
+          "ticker": "XBI",
+          "ridge_prediction": -0.002644162632060446,
           "ridge_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "XPH",
-          "ridge_prediction": -0.003465126107614574,
+          "ticker": "DXJ",
+          "ridge_prediction": -0.0030215455229113085,
           "ridge_rank_pct": 0.9640718562874252
         },
         {
-          "ticker": "XLB",
-          "ridge_prediction": -0.003511193218403169,
+          "ticker": "IGV",
+          "ridge_prediction": -0.0030234687748833195,
           "ridge_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "SKYY",
-          "ridge_prediction": -0.003742149362007623,
+          "ticker": "EWZ",
+          "ridge_prediction": -0.003506275190077625,
           "ridge_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "SCHD",
-          "ridge_prediction": -0.0037699346074086164,
+          "ticker": "EDEN",
+          "ridge_prediction": -0.0036532745543400797,
           "ridge_rank_pct": 0.9461077844311377
         }
       ],
       "equal_weight_top_10": [
         {
           "ticker": "XOP",
-          "equal_weight_score": 0.5868263473053892,
+          "equal_weight_score": 0.5768463073852296,
           "equal_weight_rank_pct": 1.0
         },
         {
-          "ticker": "EWO",
-          "equal_weight_score": 0.5249500998003992,
+          "ticker": "XBI",
+          "equal_weight_score": 0.5489021956087824,
           "equal_weight_rank_pct": 0.9940119760479041
         },
         {
+          "ticker": "CIBR",
+          "equal_weight_score": 0.5469061876247505,
+          "equal_weight_rank_pct": 0.9850299401197605
+        },
+        {
+          "ticker": "XLE",
+          "equal_weight_score": 0.5469061876247505,
+          "equal_weight_rank_pct": 0.9850299401197605
+        },
+        {
           "ticker": "EWY",
-          "equal_weight_score": 0.5189620758483035,
-          "equal_weight_rank_pct": 0.9880239520958084
-        },
-        {
-          "ticker": "MTUM",
-          "equal_weight_score": 0.5009980039920159,
-          "equal_weight_rank_pct": 0.9820359281437125
-        },
-        {
-          "ticker": "VPL",
-          "equal_weight_score": 0.49900199600798395,
+          "equal_weight_score": 0.5369261477045908,
           "equal_weight_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "EPU",
-          "equal_weight_score": 0.4970059880239521,
+          "ticker": "DXJ",
+          "equal_weight_score": 0.5249500998003992,
           "equal_weight_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "EEMO",
-          "equal_weight_score": 0.4830339321357286,
+          "ticker": "IGV",
+          "equal_weight_score": 0.4810379241516965,
           "equal_weight_rank_pct": 0.9640718562874252
         },
         {
           "ticker": "SKYY",
-          "equal_weight_score": 0.47305389221556876,
+          "equal_weight_score": 0.469061876247505,
           "equal_weight_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "SCHD",
-          "equal_weight_score": 0.4710578842315369,
+          "ticker": "PEJ",
+          "equal_weight_score": 0.46906187624750495,
           "equal_weight_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "IXN",
-          "equal_weight_score": 0.469061876247505,
+          "ticker": "KIE",
+          "equal_weight_score": 0.467065868263473,
           "equal_weight_rank_pct": 0.9461077844311377
         }
       ],
       "avoid_highest_risk_10": [
         {
-          "ticker": "IGV",
-          "avoid_probability": 0.28961850959160856,
+          "ticker": "EPU",
+          "avoid_probability": 0.29932650887903095,
           "avoid_risk_rank_pct": 1.0
         },
         {
-          "ticker": "EDEN",
-          "avoid_probability": 0.25482110528739366,
+          "ticker": "QAT",
+          "avoid_probability": 0.29374457468591586,
           "avoid_risk_rank_pct": 0.9940119760479041
         },
         {
-          "ticker": "KBE",
-          "avoid_probability": 0.25243133375709037,
+          "ticker": "EEMO",
+          "avoid_probability": 0.28624429342134156,
           "avoid_risk_rank_pct": 0.9880239520958084
         },
         {
-          "ticker": "KRE",
-          "avoid_probability": 0.24772775240968883,
+          "ticker": "IHI",
+          "avoid_probability": 0.2821792911967461,
           "avoid_risk_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "IHI",
-          "avoid_probability": 0.2452389798368033,
+          "ticker": "EWZ",
+          "avoid_probability": 0.2814770021408734,
           "avoid_risk_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "IYG",
-          "avoid_probability": 0.24503414337592938,
+          "ticker": "ITB",
+          "avoid_probability": 0.2663781390671414,
           "avoid_risk_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "XLF",
-          "avoid_probability": 0.24437081298598762,
+          "ticker": "INDA",
+          "avoid_probability": 0.2659293823164053,
           "avoid_risk_rank_pct": 0.9640718562874252
         },
         {
-          "ticker": "KIE",
-          "avoid_probability": 0.2443066865813416,
+          "ticker": "EIDO",
+          "avoid_probability": 0.2643529936145748,
           "avoid_risk_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "IXJ",
-          "avoid_probability": 0.23570118323898703,
+          "ticker": "OIH",
+          "avoid_probability": 0.2629070790810576,
           "avoid_risk_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "IYT",
-          "avoid_probability": 0.23519848409385036,
+          "ticker": "UAE",
+          "avoid_probability": 0.25945193405040384,
           "avoid_risk_rank_pct": 0.9461077844311377
         }
       ]
@@ -325,157 +325,157 @@
       "horizon_label": "6M",
       "ridge_top_10": [
         {
-          "ticker": "CIBR",
-          "ridge_prediction": -0.011009122844635252,
+          "ticker": "IBB",
+          "ridge_prediction": -0.011517747185552044,
           "ridge_rank_pct": 1.0
         },
         {
-          "ticker": "IBB",
-          "ridge_prediction": -0.01126088321020947,
+          "ticker": "UAE",
+          "ridge_prediction": -0.01167597494799438,
           "ridge_rank_pct": 0.9940119760479041
         },
         {
-          "ticker": "XLE",
-          "ridge_prediction": -0.011414747538221033,
+          "ticker": "XLV",
+          "ridge_prediction": -0.011700448957385041,
           "ridge_rank_pct": 0.9880239520958084
         },
         {
           "ticker": "XOP",
-          "ridge_prediction": -0.011479442697531487,
+          "ridge_prediction": -0.01172156995134101,
           "ridge_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "XLV",
-          "ridge_prediction": -0.011488169566393022,
+          "ticker": "XBI",
+          "ridge_prediction": -0.011903261304177931,
           "ridge_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "SKYY",
-          "ridge_prediction": -0.011512643575783684,
+          "ticker": "IXJ",
+          "ridge_prediction": -0.011927735313568595,
           "ridge_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "IHF",
-          "ridge_prediction": -0.011670871338226018,
+          "ticker": "KIE",
+          "ridge_prediction": -0.012224080263493368,
           "ridge_rank_pct": 0.9640718562874252
         },
         {
-          "ticker": "IXC",
-          "ridge_prediction": -0.011731203063105702,
+          "ticker": "XPH",
+          "ridge_prediction": -0.012337723441585145,
           "ridge_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "IXJ",
-          "ridge_prediction": -0.011784514516317797,
+          "ticker": "IHI",
+          "ridge_prediction": -0.012451366619676921,
           "ridge_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "XBI",
-          "ridge_prediction": -0.011987326863110687,
+          "ticker": "CIBR",
+          "ridge_prediction": -0.012710147256918727,
           "ridge_rank_pct": 0.9461077844311377
         }
       ],
       "equal_weight_top_10": [
         {
-          "ticker": "CIBR",
-          "equal_weight_score": 0.9141716566866268,
+          "ticker": "IBB",
+          "equal_weight_score": 0.9441117764471058,
           "equal_weight_rank_pct": 1.0
         },
         {
-          "ticker": "IBB",
-          "equal_weight_score": 0.906187624750499,
-          "equal_weight_rank_pct": 0.9940119760479041
-        },
-        {
-          "ticker": "SKYY",
-          "equal_weight_score": 0.8982035928143713,
-          "equal_weight_rank_pct": 0.9850299401197605
-        },
-        {
-          "ticker": "XLE",
-          "equal_weight_score": 0.8982035928143713,
-          "equal_weight_rank_pct": 0.9850299401197605
+          "ticker": "UAE",
+          "equal_weight_score": 0.93812375249501,
+          "equal_weight_rank_pct": 0.9910179640718563
         },
         {
           "ticker": "XLV",
-          "equal_weight_score": 0.8982035928143711,
-          "equal_weight_rank_pct": 0.9760479041916168
-        },
-        {
-          "ticker": "XOP",
-          "equal_weight_score": 0.8942115768463074,
-          "equal_weight_rank_pct": 0.9700598802395209
-        },
-        {
-          "ticker": "IHF",
-          "equal_weight_score": 0.8922155688622754,
-          "equal_weight_rank_pct": 0.9640718562874252
+          "equal_weight_score": 0.93812375249501,
+          "equal_weight_rank_pct": 0.9910179640718563
         },
         {
           "ticker": "IXJ",
-          "equal_weight_score": 0.8882235528942116,
+          "equal_weight_score": 0.9301397205588823,
+          "equal_weight_rank_pct": 0.9790419161676647
+        },
+        {
+          "ticker": "XBI",
+          "equal_weight_score": 0.9301397205588823,
+          "equal_weight_rank_pct": 0.9790419161676647
+        },
+        {
+          "ticker": "KIE",
+          "equal_weight_score": 0.9201596806387226,
+          "equal_weight_rank_pct": 0.9700598802395209
+        },
+        {
+          "ticker": "XPH",
+          "equal_weight_score": 0.9161676646706587,
+          "equal_weight_rank_pct": 0.9640718562874252
+        },
+        {
+          "ticker": "IHI",
+          "equal_weight_score": 0.9121756487025948,
           "equal_weight_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "IXC",
-          "equal_weight_score": 0.8862275449101796,
+          "ticker": "CIBR",
+          "equal_weight_score": 0.8962075848303392,
           "equal_weight_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "IGV",
-          "equal_weight_score": 0.8802395209580838,
+          "ticker": "INDA",
+          "equal_weight_score": 0.8902195608782435,
           "equal_weight_rank_pct": 0.9431137724550899
         }
       ],
       "avoid_highest_risk_10": [
         {
-          "ticker": "XLU",
-          "avoid_probability": 0.32590237505872893,
+          "ticker": "EWY",
+          "avoid_probability": 0.37674100881967243,
           "avoid_risk_rank_pct": 1.0
         },
         {
-          "ticker": "QAT",
-          "avoid_probability": 0.312215832904029,
+          "ticker": "EEMO",
+          "avoid_probability": 0.37671286415049743,
           "avoid_risk_rank_pct": 0.9940119760479041
         },
         {
-          "ticker": "ITB",
-          "avoid_probability": 0.30490698942431493,
+          "ticker": "EWT",
+          "avoid_probability": 0.35661981242234103,
           "avoid_risk_rank_pct": 0.9880239520958084
         },
         {
-          "ticker": "JXI",
-          "avoid_probability": 0.30403206320809245,
+          "ticker": "URA",
+          "avoid_probability": 0.35572736689206913,
           "avoid_risk_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "XHB",
-          "avoid_probability": 0.2994390211898646,
+          "ticker": "SOXX",
+          "avoid_probability": 0.3507878873905677,
           "avoid_risk_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "EWH",
-          "avoid_probability": 0.29391568032371845,
+          "ticker": "SMH",
+          "avoid_probability": 0.3483232052301699,
           "avoid_risk_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "PBJ",
-          "avoid_probability": 0.28842767048248474,
+          "ticker": "XME",
+          "avoid_probability": 0.34598865806289336,
           "avoid_risk_rank_pct": 0.9640718562874252
         },
         {
-          "ticker": "EWY",
-          "avoid_probability": 0.287469970700961,
+          "ticker": "CQQQ",
+          "avoid_probability": 0.33754144066661507,
           "avoid_risk_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "OIH",
-          "avoid_probability": 0.2872035620058339,
+          "ticker": "EMXC",
+          "avoid_probability": 0.337286863085472,
           "avoid_risk_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "XAR",
-          "avoid_probability": 0.28326867931037997,
+          "ticker": "ARGT",
+          "avoid_probability": 0.33281722157667076,
           "avoid_risk_rank_pct": 0.9461077844311377
         }
       ]
@@ -484,157 +484,157 @@
       "horizon_label": "9M",
       "ridge_top_10": [
         {
-          "ticker": "EWT",
-          "ridge_prediction": -0.009380684925939933,
+          "ticker": "IXC",
+          "ridge_prediction": -0.0021354666034760113,
           "ridge_rank_pct": 1.0
         },
         {
-          "ticker": "IXN",
-          "ridge_prediction": -0.009727957863121733,
+          "ticker": "XLE",
+          "ridge_prediction": -0.0032510261190917475,
           "ridge_rank_pct": 0.9940119760479041
         },
         {
-          "ticker": "EPOL",
-          "ridge_prediction": -0.009879790826578642,
+          "ticker": "IHF",
+          "ridge_prediction": -0.005535585541539215,
           "ridge_rank_pct": 0.9880239520958084
         },
         {
-          "ticker": "EWS",
-          "ridge_prediction": -0.010912019085880187,
+          "ticker": "XOP",
+          "ridge_prediction": -0.009075871340963056,
           "ridge_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "SKYY",
-          "ridge_prediction": -0.01257067327663788,
+          "ticker": "ENOR",
+          "ridge_prediction": -0.009300500210470016,
           "ridge_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "EIRL",
-          "ridge_prediction": -0.01288353277917284,
+          "ticker": "SKYY",
+          "ridge_prediction": -0.010666696773020672,
           "ridge_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "GREK",
-          "ridge_prediction": -0.013026560401258578,
+          "ticker": "EWT",
+          "ridge_prediction": -0.01299206610844551,
           "ridge_rank_pct": 0.9640718562874252
         },
         {
-          "ticker": "IHF",
-          "ridge_prediction": -0.013826927381125509,
+          "ticker": "SOXX",
+          "ridge_prediction": -0.013127795341758203,
           "ridge_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "XBI",
-          "ridge_prediction": -0.01419607565191074,
+          "ticker": "IYG",
+          "ridge_prediction": -0.01344686454043988,
           "ridge_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "XLK",
-          "ridge_prediction": -0.014262313697167985,
+          "ticker": "XLV",
+          "ridge_prediction": -0.013894414882394408,
           "ridge_rank_pct": 0.9461077844311377
         }
       ],
       "equal_weight_top_10": [
         {
-          "ticker": "IXC",
-          "equal_weight_score": 0.7359281437125749,
+          "ticker": "INDA",
+          "equal_weight_score": 0.7,
           "equal_weight_rank_pct": 1.0
         },
         {
-          "ticker": "XLE",
-          "equal_weight_score": 0.7179640718562875,
+          "ticker": "XLV",
+          "equal_weight_score": 0.695808383233533,
           "equal_weight_rank_pct": 0.9940119760479041
         },
         {
-          "ticker": "IHF",
-          "equal_weight_score": 0.7089820359281437,
+          "ticker": "XLP",
+          "equal_weight_score": 0.6910179640718563,
           "equal_weight_rank_pct": 0.9880239520958084
         },
         {
-          "ticker": "ENOR",
-          "equal_weight_score": 0.7005988023952096,
+          "ticker": "XLY",
+          "equal_weight_score": 0.6838323353293413,
           "equal_weight_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "CIBR",
-          "equal_weight_score": 0.6455089820359282,
+          "ticker": "UAE",
+          "equal_weight_score": 0.6652694610778442,
           "equal_weight_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "SKYY",
-          "equal_weight_score": 0.6431137724550898,
+          "ticker": "XLU",
+          "equal_weight_score": 0.6634730538922156,
           "equal_weight_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "KXI",
-          "equal_weight_score": 0.6395209580838322,
+          "ticker": "REZ",
+          "equal_weight_score": 0.6311377245508982,
           "equal_weight_rank_pct": 0.9640718562874252
         },
         {
           "ticker": "IXJ",
-          "equal_weight_score": 0.6305389221556886,
+          "equal_weight_score": 0.6239520958083833,
           "equal_weight_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "XOP",
-          "equal_weight_score": 0.6131736526946108,
+          "ticker": "IHI",
+          "equal_weight_score": 0.6215568862275449,
           "equal_weight_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "IBB",
-          "equal_weight_score": 0.5988023952095809,
+          "ticker": "QAT",
+          "equal_weight_score": 0.6011976047904192,
           "equal_weight_rank_pct": 0.9461077844311377
         }
       ],
       "avoid_highest_risk_10": [
         {
-          "ticker": "XAR",
-          "avoid_probability": 0.3035089143321352,
+          "ticker": "URA",
+          "avoid_probability": 0.43632528990437947,
           "avoid_risk_rank_pct": 1.0
         },
         {
-          "ticker": "EIDO",
-          "avoid_probability": 0.2980957026010678,
+          "ticker": "SOXX",
+          "avoid_probability": 0.43288456764138766,
           "avoid_risk_rank_pct": 0.9940119760479041
         },
         {
-          "ticker": "QAT",
-          "avoid_probability": 0.2943450753675244,
+          "ticker": "SMH",
+          "avoid_probability": 0.4151899550751915,
           "avoid_risk_rank_pct": 0.9880239520958084
         },
         {
-          "ticker": "ITB",
-          "avoid_probability": 0.29305878823629494,
+          "ticker": "EWY",
+          "avoid_probability": 0.41240278751442044,
           "avoid_risk_rank_pct": 0.9820359281437125
         },
         {
-          "ticker": "XHB",
-          "avoid_probability": 0.2878785620231144,
+          "ticker": "XME",
+          "avoid_probability": 0.4104060754551905,
           "avoid_risk_rank_pct": 0.9760479041916168
         },
         {
-          "ticker": "REM",
-          "avoid_probability": 0.28570718912179527,
+          "ticker": "REMX",
+          "avoid_probability": 0.4033358807554595,
           "avoid_risk_rank_pct": 0.9700598802395209
         },
         {
-          "ticker": "ITA",
-          "avoid_probability": 0.27302662332159844,
+          "ticker": "EEMO",
+          "avoid_probability": 0.4032532043322777,
           "avoid_risk_rank_pct": 0.9640718562874252
         },
         {
-          "ticker": "EWY",
-          "avoid_probability": 0.2698954757343042,
+          "ticker": "CQQQ",
+          "avoid_probability": 0.40293325453719203,
           "avoid_risk_rank_pct": 0.9580838323353293
         },
         {
-          "ticker": "XME",
-          "avoid_probability": 0.2681473990190956,
+          "ticker": "CARZ",
+          "avoid_probability": 0.3820903451819187,
           "avoid_risk_rank_pct": 0.9520958083832335
         },
         {
-          "ticker": "PAVE",
-          "avoid_probability": 0.2535392234090644,
+          "ticker": "ARGT",
+          "avoid_probability": 0.3693644888016852,
           "avoid_risk_rank_pct": 0.9461077844311377
         }
       ]
