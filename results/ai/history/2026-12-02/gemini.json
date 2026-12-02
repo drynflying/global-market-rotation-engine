@@ -1,0 +1,218 @@
+{
+  "provider": "gemini",
+  "status": "success",
+  "model": "gemini-3.6-flash",
+  "error": null,
+  "validation": {
+    "status": "passed",
+    "validator_version": "v1.2.8",
+    "checks": {
+      "ticker_grounding": true,
+      "confirmed_state_category_consistency": true,
+      "pair_semantics": true,
+      "language_guardrails": true,
+      "numeric_evidence": true,
+      "horizon_precision": true,
+      "mixed_horizon_disclosure": true,
+      "deterministic_conflict_coverage": true
+    },
+    "attempt_count": 1,
+    "retry_used": false
+  },
+  "analysis": {
+    "headline": "ETF Rotation Analysis: Middle East and Defensive Leadership Persist Amid Sector Divergences",
+    "market_regime": "Selective Defensive and Regional Leadership with Mixed Intra-Sector Momentum",
+    "executive_summary": "Quantitative rotation signals show persistent leadership in Middle Eastern equities and Consumer Staples, paired with emerging relative strength in Cybersecurity and Biotechnology. Conversely, broad Information Technology and Oil & Gas Exploration remain in rotation-out conditions. Material sector divergence is evident within Health Care, while equal-weighted U.S. equities maintain positive pair spreads over cap-weighted benchmarks despite overall score weakening.",
+    "emerging_rotations": [
+      {
+        "ticker": "CIBR",
+        "title": "Cybersecurity Demonstrates Rapid Short-Term Acceleration",
+        "explanation": "CIBR holds a confirmed EMERGING state (state age 1 bar) with a rotation score of 89.79, ranking 1st in US Industry Themes. It exhibits a 32.57-point score_change_5 and a 43.87-point score_change_20, supported by signal_rs20_pct_points of +6.19% and signal_rs63_pct_points of +11.44%.",
+        "confidence": "high",
+        "related_tickers": [
+          "XLK"
+        ]
+      },
+      {
+        "ticker": "XBI",
+        "title": "Biotechnology Leads Health Care Sub-Industry Recovery",
+        "explanation": "XBI maintains a confirmed EMERGING trend state with a rotation score of 85.00. The ETF achieved a score_change_20 of +34.07 points and a score_change_5 of +9.44 points, with signal_rs20_pct_points of +7.36% and signal_rs63_pct_points of +1.87%.",
+        "confidence": "high",
+        "related_tickers": [
+          "XLV",
+          "IHF"
+        ]
+      },
+      {
+        "ticker": "KSA",
+        "title": "Saudi Arabia Emerges with Short-Term Relative Strength",
+        "explanation": "KSA holds a confirmed EMERGING state with a rotation score of 71.67, reaching a 63-bar score high. The security exhibits a score_change_20 of +44.72 points and score_change_5 of +15.33 points. However, relative strength signals are mixed across horizons, as signal_rs20_pct_points is positive at +5.45% while signal_rs63_pct_points remains slightly negative at -0.53%.",
+        "confidence": "medium",
+        "related_tickers": [
+          "UAE",
+          "QAT"
+        ]
+      }
+    ],
+    "accelerating_rotations": [
+      {
+        "ticker": "PEJ",
+        "title": "Leisure & Entertainment Maintains Positive Relative Strength",
+        "explanation": "PEJ is in a confirmed ACCELERATING state with a rotation score of 76.88. It demonstrates dual-horizon relative leadership with signal_rs20_pct_points of +4.41% and signal_rs63_pct_points of +8.36%, alongside a 20-bar CMF of +0.333. A pending raw state of NEUTRAL is noted at 1/3 observation bars.",
+        "confidence": "medium",
+        "related_tickers": [
+          "XLY"
+        ]
+      }
+    ],
+    "persistent_leaders": [
+      {
+        "ticker": "UAE",
+        "title": "United Arab Emirates Reaches Top Cross-Sectional Ranking",
+        "explanation": "UAE holds a confirmed PERSISTENT_LEADER state (state age 12 bars) and ranks 1st globally with a rotation score of 97.73, marking a 63-bar score high. It exhibits strong relative leadership across horizons with signal_rs20_pct_points of +19.87% and signal_rs63_pct_points of +24.90%, backed by an 18-bar streak in the leader zone.",
+        "confidence": "high",
+        "related_tickers": [
+          "INDA",
+          "QAT"
+        ]
+      },
+      {
+        "ticker": "XLP",
+        "title": "U.S. Consumer Staples Sustains Long-Horizon Leadership",
+        "explanation": "XLP is a confirmed PERSISTENT_LEADER (state age 29 bars) ranking 1st in U.S. Sectors with a score of 87.27. It carries positive relative strength across horizons with signal_rs20_pct_points of +4.98% and signal_rs63_pct_points of +10.95%, remaining in the leader zone for 14 consecutive bars.",
+        "confidence": "high",
+        "related_tickers": [
+          "KXI"
+        ]
+      },
+      {
+        "ticker": "VGK",
+        "title": "Developed Europe Leads International Regional Equities",
+        "explanation": "VGK holds a confirmed PERSISTENT_LEADER state with a rotation score of 84.29, ranking 1st in broad Ex-US Regions. It maintains a 25-bar leader zone streak with signal_rs20_pct_points of +0.21% and signal_rs63_pct_points of +1.89%.",
+        "confidence": "high",
+        "related_tickers": [
+          "EFA",
+          "FEZ"
+        ]
+      }
+    ],
+    "reaccelerating_rotations": [],
+    "weakening_rotations": [
+      {
+        "ticker": "VPL",
+        "title": "Developed Pacific Asia Deteriorates to 63-Bar Score Low",
+        "explanation": "VPL is in a confirmed WEAKENING state with its rotation score declining to a 63-bar score low of 33.75. The ETF displays a score_change_20 of -33.12 points and a score_change_5 of -17.50 points, with signal_rs20_pct_points of -1.35% and signal_rs63_pct_points of -1.93%.",
+        "confidence": "high",
+        "related_tickers": [
+          "EPP",
+          "VGK"
+        ]
+      },
+      {
+        "ticker": "KRE",
+        "title": "Regional Banks Display Sharp Momentum Weakening",
+        "explanation": "KRE holds a confirmed WEAKENING state with a rotation score of 24.17, recording a 20-bar score decline of -28.61 points and a 5-bar decline of -22.31 points. Relative strength is negative across horizons with signal_rs20_pct_points of -3.62% and signal_rs63_pct_points of -3.68%. A pending raw state of ROTATION_OUT is active at 1/3 observation bars.",
+        "confidence": "high",
+        "related_tickers": [
+          "KBE",
+          "XLF"
+        ]
+      }
+    ],
+    "rotation_out": [
+      {
+        "ticker": "ARGT",
+        "title": "Argentina Holds Lowest Cross-Sectional Score Globally",
+        "explanation": "ARGT is in a confirmed ROTATION_OUT state (state age 20 bars) and ranks lowest in the global country universe with a score of 14.39. Relative strength metrics are deeply negative, with signal_rs20_pct_points at -8.82% and signal_rs63_pct_points at -21.63%.",
+        "confidence": "high",
+        "related_tickers": [
+          "ILF"
+        ]
+      },
+      {
+        "ticker": "XLK",
+        "title": "Information Technology Trailing Broad Market Benchmarks",
+        "explanation": "XLK remains in a confirmed ROTATION_OUT state ranking 11th of 11 in U.S. Sectors with a score of 16.36. It demonstrates negative relative performance across horizons, citing signal_rs20_pct_points of -4.86% and signal_rs63_pct_points of -7.21%.",
+        "confidence": "high",
+        "related_tickers": [
+          "CIBR",
+          "IXN"
+        ]
+      },
+      {
+        "ticker": "XOP",
+        "title": "Oil & Gas Exploration Enters Confirmed Rotation Out State",
+        "explanation": "XOP transitioned to a confirmed ROTATION_OUT state with a score of 19.38. It experienced a severe 20-bar score drop of -42.29 points, with signal_rs20_pct_points at -5.78% and signal_rs63_pct_points at -5.05%.",
+        "confidence": "high",
+        "related_tickers": [
+          "OIH",
+          "XLE"
+        ]
+      }
+    ],
+    "geographic_rotations": [
+      {
+        "ticker": "QAT",
+        "title": "Qatar Displays Significant Regional Momentum Improvement",
+        "explanation": "QAT is in a confirmed EMERGING state with a rotation score of 85.79. It exhibits a 55.30-point score_change_20 and a 17.99-point score_change_5, supported by positive signal_rs20_pct_points of +14.50% and signal_rs63_pct_points of +11.53%. A raw state of PERSISTENT_LEADER is pending confirmation at 1/3 observation bars.",
+        "confidence": "high",
+        "related_tickers": [
+          "UAE",
+          "KSA"
+        ]
+      },
+      {
+        "ticker": "EIDO",
+        "title": "Indonesia Short-Term Gains Diverge from Long-Term Trend",
+        "explanation": "EIDO is in a confirmed NEUTRAL state with a rotation score of 59.24 after a score_change_20 of +44.97 points. The ETF exhibits conflicting horizon metrics, as signal_rs20_pct_points is strongly positive at +14.75% while signal_rs63_pct_points remains negative at -9.20%, indicating mixed horizon conditions.",
+        "confidence": "medium",
+        "related_tickers": [
+          "ASEA"
+        ]
+      }
+    ],
+    "pair_relationships": [
+      {
+        "ticker": "IWD",
+        "title": "Value Factor Maintains Superior Spread Over Growth",
+        "explanation": "IWD holds a confirmed PERSISTENT_LEADER state in relative pair structure, generating a PAIR_LEADING signal versus paired_ticker IWF. IWD maintains a pair_spread_20_pct_points of +3.88% and a pair_spread_63_pct_points of +8.20% relative to IWF, though its trend score of 66.05 reflects a pending WEAKENING raw state (2/3 observation bars).",
+        "confidence": "high",
+        "related_tickers": [
+          "IWF"
+        ]
+      },
+      {
+        "ticker": "RSP",
+        "title": "Equal-Weight S&P 500 Outperforms Cap-Weight Benchmark",
+        "explanation": "RSP exhibits a confirmed PAIR_LEADING signal versus paired_ticker SPY, recording a pair_spread_20_pct_points of +2.25% and a pair_spread_63_pct_points of +4.08%. However, RSP's cross-sectional trend score of 55.71 reflects a confirmed WEAKENING state after a 28.51-point 20-bar score drop.",
+        "confidence": "high",
+        "related_tickers": [
+          "SPY"
+        ]
+      }
+    ],
+    "cross_market_confirmations": [
+      "Middle East equity strength is mutually confirmed across national markets, with UAE (PERSISTENT_LEADER, score 97.73) and Qatar (EMERGING, score 85.79) displaying strong 20-bar relative strength of +19.87% and +14.50% respectively.",
+      "Defensive equity preference is confirmed globally and domestically, with Global Consumer Staples (KXI, PERSISTENT_LEADER, score 88.50) and U.S. Consumer Staples (XLP, PERSISTENT_LEADER, score 87.27) maintaining positive relative strength on both 20-bar (+4.00% and +4.98%) and 63-bar (+12.44% and +10.95%) horizons."
+    ],
+    "risks_or_conflicts": [
+      "Health Care exhibits extreme internal sector divergence of 86.69 points: Biotechnology (XBI) is an improver with a 20-bar score change of +34.07, whereas Health Care Providers (IHF) is a deteriorator with a 20-bar score change of -52.62, while parent XLV sits in a confirmed WEAKENING state.",
+      "S&P 500 Equal Weight (RSP) displays pair-state tension: it maintains a PAIR_LEADING signal with a 20-bar pair spread of +2.25% versus paired_ticker SPY, yet RSP's standalone confirmed trend state is WEAKENING due to broader cross-sectional score decay.",
+      "Multiple leaders face pending trend downgrades awaiting full 3-observation confirmation, including KIE (confirmed PERSISTENT_LEADER, pending WEAKENING for 2/3 days) and IWD (confirmed PERSISTENT_LEADER, pending WEAKENING for 2/3 days)."
+    ],
+    "dashboard_focus_tickers": [
+      "UAE",
+      "CIBR",
+      "INDA",
+      "KXI",
+      "XLP",
+      "XBI",
+      "IHF",
+      "XLK",
+      "XOP",
+      "IWD",
+      "RSP"
+    ],
+    "methodology_note": "Interpretation uses Python-confirmed trend states that require 3 consecutive daily observations before a new raw condition becomes canonical. Raw conditions remain available as pending early warnings. Evidence also uses deterministic 5-bar score changes, 20- and 63-bar relative strength or pair spreads, persistence metrics, and Python-calculated attention flags including 63-bar rotation-score extrema and material cross-market conflicts. ETF volume and CMF are treated as market-participation indicators, not fund-flow data."
+  }
+}

@@ -213,14 +213,14 @@ th { color:var(--muted); font-size:13px; }
 <body>
 <main>
   <h1>Market Rotation Dashboard</h1>
-  <div class="sub">As of 2026-11-30 · Longer-horizon rotation monitoring, not a daily trading signal</div>
+  <div class="sub">As of 2026-12-02 · Longer-horizon rotation monitoring, not a daily trading signal</div>
   <div class="trend-rule"><strong>Trend confirmation:</strong> scores and raw conditions update daily, but a new rotation state or pair signal must persist for 3 consecutive observations before it becomes the confirmed dashboard trend. Pending raw changes remain visible as early warnings.</div>
 
   <div class="grid">
     <div class="card"><div class="muted">Scored signals</div><div class="metric">111</div></div>
-    <div class="card"><div class="muted">Emerging / accelerating</div><div class="metric">12</div></div>
+    <div class="card"><div class="muted">Emerging / accelerating</div><div class="metric">11</div></div>
     <div class="card"><div class="muted">Persistent leaders</div><div class="metric">15</div></div>
-    <div class="card"><div class="muted">Weakening / out</div><div class="metric">48</div></div>
+    <div class="card"><div class="muted">Weakening / out</div><div class="metric">46</div></div>
   </div>
 
   
@@ -229,7 +229,7 @@ th { color:var(--muted); font-size:13px; }
             <div>
               <div class='r4-eyebrow'>Clean-Sheet Forward Research · prospective shadow</div>
               <h2>R4 Prospective Evidence</h2>
-              <div class='r4-subline'>Latest cohort: 2026-10-30 · 2,004 prediction rows · 334 matured outcomes</div>
+              <div class='r4-subline'>Latest cohort: 2026-10-30 · 2,004 prediction rows · 501 matured outcomes</div>
             </div>
             <a class='r4-open-button' href='r4.html'>Open full R4 dashboard →</a>
           </div>
@@ -255,11 +255,11 @@ th { color:var(--muted); font-size:13px; }
             <span class='badge muted'>Insufficient</span>
           </div>
           <div class='r4-mini-grid'>
-            <div><span>Months</span><strong>0</strong></div>
-            <div><span>Ridge IC</span><strong>—</strong></div>
-            <div><span>Equal IC</span><strong>—</strong></div>
-            <div><span>AVOID AUC</span><strong>—</strong></div>
-            <div><span>AVOID lift</span><strong>—×</strong></div>
+            <div><span>Months</span><strong>1</strong></div>
+            <div><span>Ridge IC</span><strong>-0.485</strong></div>
+            <div><span>Equal IC</span><strong>-0.383</strong></div>
+            <div><span>AVOID AUC</span><strong>0.685</strong></div>
+            <div><span>AVOID lift</span><strong>1.79×</strong></div>
           </div>
         </div>
         
@@ -295,19 +295,19 @@ th { color:var(--muted); font-size:13px; }
         
 
   <div class="ai-summary">
-    <div class="muted">AI interpretation · primary analyst: deterministic_fallback</div>
-    <h2 style="margin-top:6px">Quantitative rotation dashboard</h2>
-    <p><strong>AI interpretation unavailable</strong></p>
-    <p>The quantitative dashboard remains available using deterministic rotation calculations. AI interpretation was withheld because no requested provider produced output that passed the required grounding checks. The underlying quantitative calculations are unaffected.</p>
+    <div class="muted">AI interpretation · primary analyst: gemini</div>
+    <h2 style="margin-top:6px">ETF Rotation Analysis: Middle East and Defensive Leadership Persist Amid Sector Divergences</h2>
+    <p><strong>Selective Defensive and Regional Leadership with Mixed Intra-Sector Momentum</strong></p>
+    <p>Quantitative rotation signals show persistent leadership in Middle Eastern equities and Consumer Staples, paired with emerging relative strength in Cybersecurity and Biotechnology. Conversely, broad Information Technology and Oil &amp; Gas Exploration remain in rotation-out conditions. Material sector divergence is evident within Health Care, while equal-weighted U.S. equities maintain positive pair spreads over cap-weighted benchmarks despite overall score weakening.</p>
     <div class="providers">
             <div class="provider-card">
               <div><strong>Gemini</strong></div>
-              <div class="provider-status warn">
-                error
+              <div class="provider-status good">
+                success
               </div>
-              <div class="muted small">—</div>
-              <div class='muted small'>validation: not_run · v1.2.8</div>
-              <div class="muted small">Provider did not return a usable response for this run.</div>
+              <div class="muted small">gemini-3.6-flash</div>
+              <div class='muted small'>validation: passed · v1.2.8 · attempt 1</div>
+              
             </div>
             </div>
   </div>
@@ -380,9 +380,9 @@ th { color:var(--muted); font-size:13px; }
                   </div>
                   
                   <div class="cross-asset-metrics">
-                    <div><span>20-bar RS</span><strong>-3.6%</strong></div>
-                    <div><span>63-bar RS</span><strong>-14.5%</strong></div>
-                    <div><span>CMF20</span><strong>-0.256</strong></div>
+                    <div><span>20-bar RS</span><strong>-5.1%</strong></div>
+                    <div><span>63-bar RS</span><strong>-14.0%</strong></div>
+                    <div><span>CMF20</span><strong>-0.243</strong></div>
                     <div><span>Price trend</span><strong class="bad">BEARISH</strong></div>
                   </div>
                   <div class="cross-asset-chart" data-cross-asset="GLD"></div>
@@ -401,9 +401,9 @@ th { color:var(--muted); font-size:13px; }
                   </div>
                   
                   <div class="cross-asset-metrics">
-                    <div><span>20-bar RS</span><strong>-10.0%</strong></div>
-                    <div><span>63-bar RS</span><strong>-31.3%</strong></div>
-                    <div><span>CMF20</span><strong>-0.276</strong></div>
+                    <div><span>20-bar RS</span><strong>-8.7%</strong></div>
+                    <div><span>63-bar RS</span><strong>-29.1%</strong></div>
+                    <div><span>CMF20</span><strong>-0.266</strong></div>
                     <div><span>Price trend</span><strong class="bad">BEARISH</strong></div>
                   </div>
                   <div class="cross-asset-chart" data-cross-asset="SLV"></div>
@@ -422,9 +422,9 @@ th { color:var(--muted); font-size:13px; }
                   </div>
                   
                   <div class="cross-asset-metrics">
-                    <div><span>20-bar RS</span><strong>-8.5%</strong></div>
-                    <div><span>63-bar RS</span><strong>-30.2%</strong></div>
-                    <div><span>CMF20</span><strong>-0.180</strong></div>
+                    <div><span>20-bar RS</span><strong>-5.1%</strong></div>
+                    <div><span>63-bar RS</span><strong>-27.6%</strong></div>
+                    <div><span>CMF20</span><strong>-0.117</strong></div>
                     <div><span>Price trend</span><strong class="bad">BEARISH</strong></div>
                   </div>
                   <div class="cross-asset-chart" data-cross-asset="URA"></div>
@@ -443,9 +443,9 @@ th { color:var(--muted); font-size:13px; }
                   </div>
                   
                   <div class="cross-asset-metrics">
-                    <div><span>20-bar RS</span><strong>-12.4%</strong></div>
-                    <div><span>63-bar RS</span><strong>-13.3%</strong></div>
-                    <div><span>CMF20</span><strong>-0.280</strong></div>
+                    <div><span>20-bar RS</span><strong>-10.9%</strong></div>
+                    <div><span>63-bar RS</span><strong>-12.0%</strong></div>
+                    <div><span>CMF20</span><strong>-0.259</strong></div>
                     <div><span>Price trend</span><strong class="warn">WEAKENING</strong></div>
                   </div>
                   <div class="cross-asset-chart" data-cross-asset="CPER"></div>
@@ -464,9 +464,9 @@ th { color:var(--muted); font-size:13px; }
                   </div>
                   
                   <div class="cross-asset-metrics">
-                    <div><span>20-bar RS</span><strong>-5.1%</strong></div>
-                    <div><span>63-bar RS</span><strong>-36.6%</strong></div>
-                    <div><span>CMF20</span><strong>-0.228</strong></div>
+                    <div><span>20-bar RS</span><strong>-0.3%</strong></div>
+                    <div><span>63-bar RS</span><strong>-33.2%</strong></div>
+                    <div><span>CMF20</span><strong>-0.157</strong></div>
                     <div><span>Price trend</span><strong class="bad">BEARISH</strong></div>
                   </div>
                   <div class="cross-asset-chart" data-cross-asset="REMX"></div>
@@ -478,52 +478,32 @@ th { color:var(--muted); font-size:13px; }
   <section><h2>Emerging rotations</h2><div class='mini-grid'>
                 <article class="mini-card">
                   <div class="mini-head">
-                    <strong>QAT</strong>
-                    <span>medium</span>
+                    <strong>CIBR</strong>
+                    <span>high</span>
                   </div>
-                  <div class="mini-title">Emerging: Qatar</div>
-                  <p>Confirmed deterministic trend EMERGING; rotation score 85.79; 5-bar score change 17.99; 20-bar score change 55.3. Current raw condition PERSISTENT_LEADER is pending 1/3 observations.</p>
-                  <div class='related'>Related: ACWX, EEM</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
-                    <strong>RXI</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Emerging: Global Consumer Discretionary</div>
-                  <p>Confirmed deterministic trend EMERGING; rotation score 69.0; 5-bar score change 11.5; 20-bar score change 38.5.</p>
-                  <div class='related'>Related: ACWI, XLY</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
-                    <strong>XLRE</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Emerging: Real Estate</div>
-                  <p>Confirmed deterministic trend EMERGING; rotation score 78.86; 5-bar score change 16.59; 20-bar score change 33.64.</p>
-                  <div class='related'>Related: SPY, REET</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
-                    <strong>XPH</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Emerging: Pharmaceuticals</div>
-                  <p>Confirmed deterministic trend EMERGING; rotation score 71.11; 5-bar score change 29.07; 20-bar score change 26.85.</p>
-                  <div class='related'>Related: SPY, XLV</div>
+                  <div class="mini-title">Cybersecurity Demonstrates Rapid Short-Term Acceleration</div>
+                  <p>CIBR holds a confirmed EMERGING state (state age 1 bar) with a rotation score of 89.79, ranking 1st in US Industry Themes. It exhibits a 32.57-point score_change_5 and a 43.87-point score_change_20, supported by signal_rs20_pct_points of +6.19% and signal_rs63_pct_points of +11.44%.</p>
+                  <div class='related'>Related: XLK</div>
                 </article>
                 
                 <article class="mini-card">
                   <div class="mini-head">
                     <strong>XBI</strong>
+                    <span>high</span>
+                  </div>
+                  <div class="mini-title">Biotechnology Leads Health Care Sub-Industry Recovery</div>
+                  <p>XBI maintains a confirmed EMERGING trend state with a rotation score of 85.00. The ETF achieved a score_change_20 of +34.07 points and a score_change_5 of +9.44 points, with signal_rs20_pct_points of +7.36% and signal_rs63_pct_points of +1.87%.</p>
+                  <div class='related'>Related: XLV, IHF</div>
+                </article>
+                
+                <article class="mini-card">
+                  <div class="mini-head">
+                    <strong>KSA</strong>
                     <span>medium</span>
                   </div>
-                  <div class="mini-title">Emerging: Biotechnology</div>
-                  <p>Confirmed deterministic trend EMERGING; rotation score 77.41; 5-bar score change 39.26; 20-bar score change 25.0.</p>
-                  <div class='related'>Related: SPY, XLV</div>
+                  <div class="mini-title">Saudi Arabia Emerges with Short-Term Relative Strength</div>
+                  <p>KSA holds a confirmed EMERGING state with a rotation score of 71.67, reaching a 63-bar score high. The security exhibits a score_change_20 of +44.72 points and score_change_5 of +15.33 points. However, relative strength signals are mixed across horizons, as signal_rs20_pct_points is positive at +5.45% while signal_rs63_pct_points remains slightly negative at -0.53%.</p>
+                  <div class='related'>Related: UAE, QAT</div>
                 </article>
                 </div></section>
   <section><h2>Accelerating rotations</h2><div class='mini-grid'>
@@ -532,163 +512,93 @@ th { color:var(--muted); font-size:13px; }
                     <strong>PEJ</strong>
                     <span>medium</span>
                   </div>
-                  <div class="mini-title">Accelerating: Leisure &amp; Entertainment</div>
-                  <p>Confirmed deterministic trend ACCELERATING; rotation score 87.96; 5-bar score change 22.96; 20-bar score change 22.96. Current raw condition EMERGING is pending 1/3 observations.</p>
-                  <div class='related'>Related: SPY, XLY</div>
+                  <div class="mini-title">Leisure &amp; Entertainment Maintains Positive Relative Strength</div>
+                  <p>PEJ is in a confirmed ACCELERATING state with a rotation score of 76.88. It demonstrates dual-horizon relative leadership with signal_rs20_pct_points of +4.41% and signal_rs63_pct_points of +8.36%, alongside a 20-bar CMF of +0.333. A pending raw state of NEUTRAL is noted at 1/3 observation bars.</p>
+                  <div class='related'>Related: XLY</div>
                 </article>
                 </div></section>
   <section><h2>Persistent leaders</h2><div class='mini-grid'>
                 <article class="mini-card">
                   <div class="mini-head">
-                    <strong>IHI</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Persistent leader: Medical Devices</div>
-                  <p>Confirmed deterministic trend PERSISTENT_LEADER; rotation score 93.7; 5-bar score change 14.26; 20-bar score change 25.09.</p>
-                  <div class='related'>Related: SPY, XLV</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
                     <strong>UAE</strong>
-                    <span>medium</span>
+                    <span>high</span>
                   </div>
-                  <div class="mini-title">Persistent leader: United Arab Emirates</div>
-                  <p>Confirmed deterministic trend PERSISTENT_LEADER; rotation score 93.54; 5-bar score change -0.37; 20-bar score change 42.32.</p>
-                  <div class='related'>Related: ACWX, EEM</div>
+                  <div class="mini-title">United Arab Emirates Reaches Top Cross-Sectional Ranking</div>
+                  <p>UAE holds a confirmed PERSISTENT_LEADER state (state age 12 bars) and ranks 1st globally with a rotation score of 97.73, marking a 63-bar score high. It exhibits strong relative leadership across horizons with signal_rs20_pct_points of +19.87% and signal_rs63_pct_points of +24.90%, backed by an 18-bar streak in the leader zone.</p>
+                  <div class='related'>Related: INDA, QAT</div>
                 </article>
                 
                 <article class="mini-card">
                   <div class="mini-head">
-                    <strong>KIE</strong>
-                    <span>medium</span>
+                    <strong>XLP</strong>
+                    <span>high</span>
                   </div>
-                  <div class="mini-title">Persistent leader: Insurance</div>
-                  <p>Confirmed deterministic trend PERSISTENT_LEADER; rotation score 89.81; 5-bar score change 8.7; 20-bar score change 10.37.</p>
-                  <div class='related'>Related: SPY, XLF</div>
+                  <div class="mini-title">U.S. Consumer Staples Sustains Long-Horizon Leadership</div>
+                  <p>XLP is a confirmed PERSISTENT_LEADER (state age 29 bars) ranking 1st in U.S. Sectors with a score of 87.27. It carries positive relative strength across horizons with signal_rs20_pct_points of +4.98% and signal_rs63_pct_points of +10.95%, remaining in the leader zone for 14 consecutive bars.</p>
+                  <div class='related'>Related: KXI</div>
                 </article>
                 
                 <article class="mini-card">
                   <div class="mini-head">
-                    <strong>KXI</strong>
-                    <span>medium</span>
+                    <strong>VGK</strong>
+                    <span>high</span>
                   </div>
-                  <div class="mini-title">Persistent leader: Global Consumer Staples</div>
-                  <p>Confirmed deterministic trend PERSISTENT_LEADER; rotation score 88.5; 5-bar score change -3.0; 20-bar score change 16.0.</p>
-                  <div class='related'>Related: ACWI, XLP</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
-                    <strong>INDA</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Persistent leader: India</div>
-                  <p>Confirmed deterministic trend PERSISTENT_LEADER; rotation score 87.5; 5-bar score change -1.1; 20-bar score change 33.6.</p>
-                  <div class='related'>Related: ACWX, AAXJ</div>
+                  <div class="mini-title">Developed Europe Leads International Regional Equities</div>
+                  <p>VGK holds a confirmed PERSISTENT_LEADER state with a rotation score of 84.29, ranking 1st in broad Ex-US Regions. It maintains a 25-bar leader zone streak with signal_rs20_pct_points of +0.21% and signal_rs63_pct_points of +1.89%.</p>
+                  <div class='related'>Related: EFA, FEZ</div>
                 </article>
                 </div></section>
   <section><h2>Reaccelerating rotations</h2><div class='mini-grid'><p class="muted">No items.</p></div></section>
   <section><h2>Weakening rotations</h2><div class='mini-grid'>
                 <article class="mini-card">
                   <div class="mini-head">
-                    <strong>XOP</strong>
-                    <span>medium</span>
+                    <strong>VPL</strong>
+                    <span>high</span>
                   </div>
-                  <div class="mini-title">Weakening: Oil &amp; Gas Exploration &amp; Production</div>
-                  <p>Confirmed deterministic trend WEAKENING; rotation score 23.15; 5-bar score change -1.11; 20-bar score change -71.3. Current raw condition ROTATION_OUT is pending 1/3 observations.</p>
-                  <div class='related'>Related: SPY, XLE</div>
+                  <div class="mini-title">Developed Pacific Asia Deteriorates to 63-Bar Score Low</div>
+                  <p>VPL is in a confirmed WEAKENING state with its rotation score declining to a 63-bar score low of 33.75. The ETF displays a score_change_20 of -33.12 points and a score_change_5 of -17.50 points, with signal_rs20_pct_points of -1.35% and signal_rs63_pct_points of -1.93%.</p>
+                  <div class='related'>Related: EPP, VGK</div>
                 </article>
                 
                 <article class="mini-card">
                   <div class="mini-head">
-                    <strong>EPP</strong>
-                    <span>medium</span>
+                    <strong>KRE</strong>
+                    <span>high</span>
                   </div>
-                  <div class="mini-title">Weakening: Pacific ex-Japan</div>
-                  <p>Confirmed deterministic trend WEAKENING; rotation score 31.87; 5-bar score change -25.0; 20-bar score change -60.0.</p>
-                  <div class='related'>Related: ACWX, VEA</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
-                    <strong>IXC</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Weakening: Global Energy</div>
-                  <p>Confirmed deterministic trend WEAKENING; rotation score 26.5; 5-bar score change -17.0; 20-bar score change -59.5.</p>
-                  <div class='related'>Related: ACWI, XLE</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
-                    <strong>XLE</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Weakening: Energy</div>
-                  <p>Confirmed deterministic trend WEAKENING; rotation score 23.18; 5-bar score change -10.45; 20-bar score change -55.91.</p>
-                  <div class='related'>Related: SPY, IXC</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
-                    <strong>EWA</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Weakening: Australia</div>
-                  <p>Confirmed deterministic trend WEAKENING; rotation score 30.24; 5-bar score change -16.46; 20-bar score change -47.68.</p>
-                  <div class='related'>Related: ACWX, VPL</div>
+                  <div class="mini-title">Regional Banks Display Sharp Momentum Weakening</div>
+                  <p>KRE holds a confirmed WEAKENING state with a rotation score of 24.17, recording a 20-bar score decline of -28.61 points and a 5-bar decline of -22.31 points. Relative strength is negative across horizons with signal_rs20_pct_points of -3.62% and signal_rs63_pct_points of -3.68%. A pending raw state of ROTATION_OUT is active at 1/3 observation bars.</p>
+                  <div class='related'>Related: KBE, XLF</div>
                 </article>
                 </div></section>
   <section><h2>Rotation out</h2><div class='mini-grid'>
                 <article class="mini-card">
                   <div class="mini-head">
-                    <strong>OIH</strong>
-                    <span>medium</span>
+                    <strong>ARGT</strong>
+                    <span>high</span>
                   </div>
-                  <div class="mini-title">Rotation out: Oil Services</div>
-                  <p>Confirmed deterministic trend ROTATION_OUT; rotation score 22.41; 5-bar score change -2.04; 20-bar score change -59.81.</p>
-                  <div class='related'>Related: SPY, XLE</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
-                    <strong>EWT</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Rotation out: Taiwan</div>
-                  <p>Confirmed deterministic trend ROTATION_OUT; rotation score 18.41; 5-bar score change -3.78; 20-bar score change -39.63.</p>
-                  <div class='related'>Related: ACWX, AAXJ</div>
+                  <div class="mini-title">Argentina Holds Lowest Cross-Sectional Score Globally</div>
+                  <p>ARGT is in a confirmed ROTATION_OUT state (state age 20 bars) and ranks lowest in the global country universe with a score of 14.39. Relative strength metrics are deeply negative, with signal_rs20_pct_points at -8.82% and signal_rs63_pct_points at -21.63%.</p>
+                  <div class='related'>Related: ILF</div>
                 </article>
                 
                 <article class="mini-card">
                   <div class="mini-head">
                     <strong>XLK</strong>
-                    <span>medium</span>
+                    <span>high</span>
                   </div>
-                  <div class="mini-title">Rotation out: Information Technology</div>
-                  <p>Confirmed deterministic trend ROTATION_OUT; rotation score 19.55; 5-bar score change -8.18; 20-bar score change -26.36.</p>
-                  <div class='related'>Related: SPY, IXN</div>
+                  <div class="mini-title">Information Technology Trailing Broad Market Benchmarks</div>
+                  <p>XLK remains in a confirmed ROTATION_OUT state ranking 11th of 11 in U.S. Sectors with a score of 16.36. It demonstrates negative relative performance across horizons, citing signal_rs20_pct_points of -4.86% and signal_rs63_pct_points of -7.21%.</p>
+                  <div class='related'>Related: CIBR, IXN</div>
                 </article>
                 
                 <article class="mini-card">
                   <div class="mini-head">
-                    <strong>SMH</strong>
-                    <span>medium</span>
+                    <strong>XOP</strong>
+                    <span>high</span>
                   </div>
-                  <div class="mini-title">Rotation out: Semiconductors</div>
-                  <p>Confirmed deterministic trend ROTATION_OUT; rotation score 19.81; 5-bar score change -8.15; 20-bar score change -19.63.</p>
-                  <div class='related'>Related: SPY, XLK</div>
-                </article>
-                
-                <article class="mini-card">
-                  <div class="mini-head">
-                    <strong>EMXC</strong>
-                    <span>medium</span>
-                  </div>
-                  <div class="mini-title">Rotation out: Emerging markets ex-China</div>
-                  <p>Confirmed deterministic trend ROTATION_OUT; rotation score 47.14; 5-bar score change 30.0; 20-bar score change 24.29. Current raw condition NEUTRAL is pending 1/3 observations.</p>
-                  <div class='related'>Related: ACWX</div>
+                  <div class="mini-title">Oil &amp; Gas Exploration Enters Confirmed Rotation Out State</div>
+                  <p>XOP transitioned to a confirmed ROTATION_OUT state with a score of 19.38. It experienced a severe 20-bar score drop of -42.29 points, with signal_rs20_pct_points at -5.78% and signal_rs63_pct_points at -5.05%.</p>
+                  <div class='related'>Related: OIH, XLE</div>
                 </article>
                 </div></section>
 
@@ -699,28 +609,28 @@ th { color:var(--muted); font-size:13px; }
       <div class="insight-card">
         <h3>Absolute weakness and CMF extremes</h3>
         <div class="attention-subhead">Lowest current cross-sectional scores</div>
-        <ul class="insight-list"><li><strong>XME</strong> — score 16.3, ROTATION_OUT; 20-bar Δ -7.4; CMF20 -0.213</li><li><strong>EWT</strong> — score 18.4, ROTATION_OUT; 20-bar Δ -39.6; CMF20 -0.221</li><li><strong>ARGT</strong> — score 19.4, ROTATION_OUT; 20-bar Δ -11.6; CMF20 -0.189</li><li><strong>XLK</strong> — score 19.5, ROTATION_OUT; 20-bar Δ -26.4; CMF20 -0.230</li><li><strong>SMH</strong> — score 19.8, ROTATION_OUT; 20-bar Δ -19.6; CMF20 -0.175</li></ul>
+        <ul class="insight-list"><li><strong>ARGT</strong> — score 14.4, ROTATION_OUT; 20-bar Δ -8.2; CMF20 -0.221</li><li><strong>XME</strong> — score 14.8, ROTATION_OUT; 20-bar Δ 0.7; CMF20 -0.130</li><li><strong>AFK</strong> — score 15.0, NEUTRAL; 20-bar Δ -27.5; CMF20 -0.181</li><li><strong>XLK</strong> — score 16.4, ROTATION_OUT; 20-bar Δ -11.4; CMF20 -0.157</li><li><strong>XOP</strong> — score 19.4, ROTATION_OUT; 20-bar Δ -42.3; CMF20 -0.222</li></ul>
         <div class="attention-subhead">Extreme CMF20 (|CMF20| ≥ 0.40)</div>
-        <ul class="insight-list"><li><strong>EWO</strong> — CMF20 -0.574, score 21.1, NEUTRAL</li><li><strong>EFNL</strong> — CMF20 -0.464, score 21.0, WEAKENING</li><li><strong>EIS</strong> — CMF20 -0.419, score 28.0, ROTATION_OUT</li></ul>
+        <ul class="insight-list"><li><strong>EWO</strong> — CMF20 -0.574, score 21.1, NEUTRAL</li><li><strong>EFNL</strong> — CMF20 -0.429, score 21.8, WEAKENING</li></ul>
       </div>
       <div class="insight-card">
         <h3>63-bar score extremes</h3>
         <div class="attention-subhead">At 63-bar highs</div>
-        <ul class="insight-list"><li><strong>PEJ</strong> — latest 88.0 equals its 63-bar high (range 10.0–88.0)</li><li><strong>RXI</strong> — latest 69.0 equals its 63-bar high (range 10.5–69.0)</li><li><strong>EWQ</strong> — latest 68.9 equals its 63-bar high (range 18.8–68.9)</li></ul>
+        <ul class="insight-list"><li><strong>UAE</strong> — latest 97.7 equals its 63-bar high (range 36.8–97.7)</li><li><strong>RXI</strong> — latest 85.8 equals its 63-bar high (range 10.5–85.8)</li><li><strong>XLU</strong> — latest 78.9 equals its 63-bar high (range 19.5–78.9)</li><li><strong>KSA</strong> — latest 71.7 equals its 63-bar high (range 22.9–71.7)</li><li><strong>EWQ</strong> — latest 68.9 equals its 63-bar high (range 18.8–68.9)</li></ul>
         <div class="attention-subhead">At 63-bar lows</div>
-        <ul class="insight-list"><li><strong>EWT</strong> — latest 18.4 equals its 63-bar low (range 18.4–93.5)</li><li><strong>EFNL</strong> — latest 21.0 equals its 63-bar low (range 21.0–73.9)</li><li><strong>XLE</strong> — latest 23.2 equals its 63-bar low (range 23.2–100.0)</li><li><strong>EWA</strong> — latest 30.2 equals its 63-bar low (range 30.2–79.9)</li><li><strong>EPP</strong> — latest 31.9 equals its 63-bar low (range 31.9–93.1)</li></ul>
+        <ul class="insight-list"><li><strong>AFK</strong> — latest 15.0 equals its 63-bar low (range 15.0–94.4)</li><li><strong>IHF</strong> — latest 28.1 equals its 63-bar low (range 28.1–85.2)</li><li><strong>VPL</strong> — latest 33.8 equals its 63-bar low (range 33.8–81.9)</li></ul>
       </div>
       <div class="insight-card">
         <h3>Sector divergences</h3>
-        <ul class="insight-list"><li><strong>Health Care</strong> — XPH 20-bar Δ 26.9 vs IHF -25.0 (51.9-point divergence); XLV is WEAKENING at score 61.8</li><li><strong>Information Technology</strong> — CIBR 20-bar Δ 15.7 vs SKYY -29.6 (45.4-point divergence); XLK is ROTATION_OUT at score 19.5</li></ul>
+        <ul class="insight-list"><li><strong>Health Care</strong> — XBI 20-bar Δ 34.1 vs IHF -52.6 (86.7-point divergence); XLV is WEAKENING at score 69.1</li></ul>
       </div>
       <div class="insight-card">
         <h3>Pair signal / rotation-state tensions</h3>
-        <ul class="insight-list"><li><strong>RSP</strong> — PAIR_LEADING versus SPY, while its pair-mode rotation state is WEAKENING; 20/63-bar pair spreads 2.7% / 3.8%</li></ul>
+        <ul class="insight-list"><li><strong>RSP</strong> — PAIR_LEADING versus SPY, while its pair-mode rotation state is WEAKENING; 20/63-bar pair spreads 2.2% / 4.1%</li></ul>
       </div>
       <div class="insight-card">
         <h3>Pending trend confirmations</h3>
-        <ul class="insight-list"><li><strong>ILF</strong> — confirmed WEAKENING; current raw condition EMERGING is pending 2/3; score 68.1, 5-bar Δ 50.6</li><li><strong>EWZ</strong> — confirmed ROTATION_OUT; current raw condition EMERGING is pending 2/3; score 62.3, 5-bar Δ 41.5</li><li><strong>EZA</strong> — confirmed WEAKENING; current raw condition NEUTRAL is pending 2/3; score 39.4, 5-bar Δ 17.6</li><li><strong>MDY</strong> — confirmed NEUTRAL; current raw condition PERSISTENT_LEADER is pending 2/3; score 90.0, 5-bar Δ 13.3</li><li><strong>XLU</strong> — confirmed EMERGING; current raw condition NEUTRAL is pending 2/3; score 55.5, 5-bar Δ -11.4</li><li><strong>IXN</strong> — confirmed WEAKENING; current raw condition ROTATION_OUT is pending 2/3; score 23.0, 5-bar Δ -10.0</li><li><strong>EWU</strong> — confirmed WEAKENING; current raw condition REACCELERATING is pending 2/3; score 60.4, 5-bar Δ 7.2</li><li><strong>IYT</strong> — confirmed EMERGING; current raw condition NEUTRAL is pending 2/3; score 54.2, 5-bar Δ -4.5</li><li><strong>EWD</strong> — confirmed PERSISTENT_LEADER; current raw condition NEUTRAL is pending 2/3; score 54.8, 5-bar Δ 4.5</li><li><strong>KBE</strong> — confirmed NEUTRAL; current raw condition WEAKENING is pending 2/3; score 36.3, 5-bar Δ -3.7</li><li><strong>EFNL</strong> — confirmed WEAKENING; current raw condition ROTATION_OUT is pending 2/3; score 21.0, 5-bar Δ -3.3</li><li><strong>EWL</strong> — confirmed PERSISTENT_LEADER; current raw condition REACCELERATING is pending 2/3; score 68.8, 5-bar Δ 2.1</li></ul>
+        <ul class="insight-list"><li><strong>ILF</strong> — confirmed WEAKENING; current raw condition NEUTRAL is pending 2/3; score 52.1, 5-bar Δ 27.8</li><li><strong>EXI</strong> — confirmed NEUTRAL; current raw condition EMERGING is pending 2/3; score 64.2, 5-bar Δ 21.2</li><li><strong>EWZ</strong> — confirmed ROTATION_OUT; current raw condition NEUTRAL is pending 2/3; score 41.5, 5-bar Δ 16.1</li><li><strong>EIS</strong> — confirmed ROTATION_OUT; current raw condition NEUTRAL is pending 2/3; score 35.0, 5-bar Δ 15.9</li><li><strong>IWD</strong> — confirmed PERSISTENT_LEADER; current raw condition WEAKENING is pending 2/3; score 66.0, 5-bar Δ -13.5</li><li><strong>IGV</strong> — confirmed WEAKENING; current raw condition NEUTRAL is pending 2/3; score 50.2, 5-bar Δ 13.2</li><li><strong>AFK</strong> — confirmed NEUTRAL; current raw condition ROTATION_OUT is pending 2/3; score 15.0, 5-bar Δ -13.1</li><li><strong>GREK</strong> — confirmed WEAKENING; current raw condition NEUTRAL is pending 2/3; score 58.9, 5-bar Δ 8.9</li><li><strong>EPU</strong> — confirmed ROTATION_OUT; current raw condition NEUTRAL is pending 2/3; score 22.3, 5-bar Δ 8.1</li><li><strong>XLF</strong> — confirmed NEUTRAL; current raw condition WEAKENING is pending 2/3; score 48.2, 5-bar Δ -6.4</li><li><strong>EWD</strong> — confirmed PERSISTENT_LEADER; current raw condition NEUTRAL is pending 2/3; score 54.8, 5-bar Δ 4.5</li><li><strong>KIE</strong> — confirmed PERSISTENT_LEADER; current raw condition WEAKENING is pending 2/3; score 80.6, 5-bar Δ -4.0</li></ul>
       </div>
       <div class="insight-card">
         <h3>Pending pair confirmations</h3>
@@ -734,11 +644,11 @@ th { color:var(--muted); font-size:13px; }
     <div class="split">
       <div class="insight-card">
         <h3>Cross-market confirmations</h3>
-        <ul class="insight-list"><li class='muted'>No cross-market confirmations supplied.</li></ul>
+        <ul class="insight-list"><li>Middle East equity strength is mutually confirmed across national markets, with UAE (PERSISTENT_LEADER, score 97.73) and Qatar (EMERGING, score 85.79) displaying strong 20-bar relative strength of +19.87% and +14.50% respectively.</li><li>Defensive equity preference is confirmed globally and domestically, with Global Consumer Staples (KXI, PERSISTENT_LEADER, score 88.50) and U.S. Consumer Staples (XLP, PERSISTENT_LEADER, score 87.27) maintaining positive relative strength on both 20-bar (+4.00% and +4.98%) and 63-bar (+12.44% and +10.95%) horizons.</li></ul>
       </div>
       <div class="insight-card">
         <h3>Risks / conflicts</h3>
-        <ul class="insight-list"><li>Rotation scores are comparative signals, not forecasts.</li><li>ETF trading volume is not the same as ETF net creations/redemptions.</li></ul>
+        <ul class="insight-list"><li>Health Care exhibits extreme internal sector divergence of 86.69 points: Biotechnology (XBI) is an improver with a 20-bar score change of +34.07, whereas Health Care Providers (IHF) is a deteriorator with a 20-bar score change of -52.62, while parent XLV sits in a confirmed WEAKENING state.</li><li>S&amp;P 500 Equal Weight (RSP) displays pair-state tension: it maintains a PAIR_LEADING signal with a 20-bar pair spread of +2.25% versus paired_ticker SPY, yet RSP&#x27;s standalone confirmed trend state is WEAKENING due to broader cross-sectional score decay.</li><li>Multiple leaders face pending trend downgrades awaiting full 3-observation confirmation, including KIE (confirmed PERSISTENT_LEADER, pending WEAKENING for 2/3 days) and IWD (confirmed PERSISTENT_LEADER, pending WEAKENING for 2/3 days).</li></ul>
       </div>
     </div>
   </section>
@@ -763,41 +673,31 @@ th { color:var(--muted); font-size:13px; }
         <thead><tr><th>Ticker</th><th>Exposure</th><th>Score</th><th>20-bar Δ</th><th>RS20</th><th>Confirmed Trend</th></tr></thead>
         <tbody>
                 <tr>
-                  <td><strong>IHI</strong></td>
-                  <td>Medical Devices</td>
-                  <td>93.7</td>
-                  <td>25.1</td>
-                  <td>7.9%</td>
-                  <td><span class='badge good'>PERSISTENT_LEADER</span></td>
-                </tr>
-                
-
-                <tr>
                   <td><strong>UAE</strong></td>
                   <td>United Arab Emirates</td>
-                  <td>93.5</td>
-                  <td>42.3</td>
-                  <td>22.1%</td>
+                  <td>97.7</td>
+                  <td>49.9</td>
+                  <td>19.9%</td>
                   <td><span class='badge good'>PERSISTENT_LEADER</span></td>
                 </tr>
                 
 
                 <tr>
-                  <td><strong>MDY</strong></td>
-                  <td>S&amp;P MidCap 400</td>
-                  <td>90.0</td>
-                  <td>10.0</td>
-                  <td>1.8%</td>
-                  <td><span class='badge neutral'>NEUTRAL</span><div class='pending-line'>Current: <span class='good'>PERSISTENT_LEADER</span> · 2/3</div></td>
+                  <td><strong>CIBR</strong></td>
+                  <td>Cybersecurity</td>
+                  <td>89.8</td>
+                  <td>43.9</td>
+                  <td>6.2%</td>
+                  <td><span class='badge good2'>EMERGING</span></td>
                 </tr>
                 
 
                 <tr>
-                  <td><strong>KIE</strong></td>
-                  <td>Insurance</td>
-                  <td>89.8</td>
-                  <td>10.4</td>
-                  <td>5.8%</td>
+                  <td><strong>INDA</strong></td>
+                  <td>India</td>
+                  <td>88.6</td>
+                  <td>20.3</td>
+                  <td>9.8%</td>
                   <td><span class='badge good'>PERSISTENT_LEADER</span></td>
                 </tr>
                 
@@ -813,32 +713,22 @@ th { color:var(--muted); font-size:13px; }
                 
 
                 <tr>
-                  <td><strong>PEJ</strong></td>
-                  <td>Leisure &amp; Entertainment</td>
-                  <td>88.0</td>
-                  <td>23.0</td>
-                  <td>5.8%</td>
-                  <td><span class='badge good'>ACCELERATING</span><div class='pending-line'>Current: <span class='good2'>EMERGING</span> · 1/3</div></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>INDA</strong></td>
-                  <td>India</td>
-                  <td>87.5</td>
-                  <td>33.6</td>
-                  <td>14.9%</td>
-                  <td><span class='badge good'>PERSISTENT_LEADER</span></td>
-                </tr>
-                
-
-                <tr>
                   <td><strong>XLP</strong></td>
                   <td>Consumer Staples</td>
-                  <td>86.4</td>
-                  <td>12.3</td>
+                  <td>87.3</td>
+                  <td>8.6</td>
                   <td>5.0%</td>
                   <td><span class='badge good'>PERSISTENT_LEADER</span></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>RXI</strong></td>
+                  <td>Global Consumer Discretionary</td>
+                  <td>85.8</td>
+                  <td>50.3</td>
+                  <td>3.5%</td>
+                  <td><span class='badge good2'>EMERGING</span></td>
                 </tr>
                 
 
@@ -853,41 +743,11 @@ th { color:var(--muted); font-size:13px; }
                 
 
                 <tr>
-                  <td><strong>XLRE</strong></td>
-                  <td>Real Estate</td>
-                  <td>78.9</td>
-                  <td>33.6</td>
-                  <td>4.2%</td>
-                  <td><span class='badge good2'>EMERGING</span></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>VNQ</strong></td>
-                  <td>U.S. Real Estate / REITs</td>
-                  <td>77.7</td>
-                  <td>18.7</td>
-                  <td>4.3%</td>
-                  <td><span class='badge good'>PERSISTENT_LEADER</span></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>REZ</strong></td>
-                  <td>Residential &amp; Multisector Real Estate</td>
-                  <td>77.4</td>
-                  <td>33.9</td>
-                  <td>7.2%</td>
-                  <td><span class='badge good'>PERSISTENT_LEADER</span></td>
-                </tr>
-                
-
-                <tr>
                   <td><strong>XBI</strong></td>
                   <td>Biotechnology</td>
-                  <td>77.4</td>
-                  <td>25.0</td>
-                  <td>5.8%</td>
+                  <td>85.0</td>
+                  <td>34.1</td>
+                  <td>7.4%</td>
                   <td><span class='badge good2'>EMERGING</span></td>
                 </tr>
                 
@@ -895,9 +755,29 @@ th { color:var(--muted); font-size:13px; }
                 <tr>
                   <td><strong>VGK</strong></td>
                   <td>Developed Europe</td>
-                  <td>73.8</td>
-                  <td>9.4</td>
-                  <td>0.5%</td>
+                  <td>84.3</td>
+                  <td>13.0</td>
+                  <td>0.2%</td>
+                  <td><span class='badge good'>PERSISTENT_LEADER</span></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>MDY</strong></td>
+                  <td>S&amp;P MidCap 400</td>
+                  <td>84.2</td>
+                  <td>-15.8</td>
+                  <td>1.0%</td>
+                  <td><span class='badge good'>PERSISTENT_LEADER</span><div class='pending-line'>Current: <span class='good2'>REACCELERATING</span> · 1/3</div></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>REZ</strong></td>
+                  <td>Residential &amp; Multisector Real Estate</td>
+                  <td>81.3</td>
+                  <td>19.4</td>
+                  <td>3.9%</td>
                   <td><span class='badge good'>PERSISTENT_LEADER</span></td>
                 </tr>
                 
@@ -905,10 +785,40 @@ th { color:var(--muted); font-size:13px; }
                 <tr>
                   <td><strong>EFA</strong></td>
                   <td>EAFE developed, large/mid</td>
-                  <td>72.1</td>
-                  <td>-4.3</td>
-                  <td>0.1%</td>
+                  <td>80.7</td>
+                  <td>14.3</td>
+                  <td>0.3%</td>
                   <td><span class='badge good'>PERSISTENT_LEADER</span></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>KIE</strong></td>
+                  <td>Insurance</td>
+                  <td>80.6</td>
+                  <td>-3.4</td>
+                  <td>3.0%</td>
+                  <td><span class='badge good'>PERSISTENT_LEADER</span><div class='pending-line'>Current: <span class='warn'>WEAKENING</span> · 2/3</div></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>XLU</strong></td>
+                  <td>Utilities</td>
+                  <td>78.9</td>
+                  <td>27.0</td>
+                  <td>4.6%</td>
+                  <td><span class='badge neutral'>NEUTRAL</span><div class='pending-line'>Current: <span class='good2'>EMERGING</span> · 1/3</div></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>PEJ</strong></td>
+                  <td>Leisure &amp; Entertainment</td>
+                  <td>76.9</td>
+                  <td>-0.2</td>
+                  <td>4.4%</td>
+                  <td><span class='badge good'>ACCELERATING</span><div class='pending-line'>Current: <span class='neutral'>NEUTRAL</span> · 1/3</div></td>
                 </tr>
                 </tbody>
       </table>
@@ -932,92 +842,72 @@ th { color:var(--muted); font-size:13px; }
                 
 
                 <tr>
-                  <td><strong>EWZ</strong></td>
-                  <td>Brazil</td>
-                  <td>62.3</td>
-                  <td>46.3</td>
-                  <td>5.4%</td>
-                  <td><span class='badge bad'>ROTATION_OUT</span><div class='pending-line'>Current: <span class='good2'>EMERGING</span> · 2/3</div></td>
+                  <td><strong>RXI</strong></td>
+                  <td>Global Consumer Discretionary</td>
+                  <td>85.8</td>
+                  <td>50.3</td>
+                  <td>3.5%</td>
+                  <td><span class='badge good2'>EMERGING</span></td>
                 </tr>
                 
 
                 <tr>
                   <td><strong>UAE</strong></td>
                   <td>United Arab Emirates</td>
-                  <td>93.5</td>
-                  <td>42.3</td>
-                  <td>22.1%</td>
+                  <td>97.7</td>
+                  <td>49.9</td>
+                  <td>19.9%</td>
                   <td><span class='badge good'>PERSISTENT_LEADER</span></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>ILF</strong></td>
-                  <td>Latin America large caps</td>
-                  <td>68.1</td>
-                  <td>41.2</td>
-                  <td>1.7%</td>
-                  <td><span class='badge warn'>WEAKENING</span><div class='pending-line'>Current: <span class='good2'>EMERGING</span> · 2/3</div></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>XLC</strong></td>
-                  <td>Communication Services</td>
-                  <td>55.5</td>
-                  <td>40.9</td>
-                  <td>12.4%</td>
-                  <td><span class='badge neutral'>NEUTRAL</span></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>RXI</strong></td>
-                  <td>Global Consumer Discretionary</td>
-                  <td>69.0</td>
-                  <td>38.5</td>
-                  <td>5.8%</td>
-                  <td><span class='badge good2'>EMERGING</span></td>
                 </tr>
                 
 
                 <tr>
                   <td><strong>EIDO</strong></td>
                   <td>Indonesia</td>
-                  <td>52.9</td>
-                  <td>35.7</td>
-                  <td>11.7%</td>
+                  <td>59.2</td>
+                  <td>45.0</td>
+                  <td>14.7%</td>
                   <td><span class='badge neutral'>NEUTRAL</span></td>
                 </tr>
                 
 
                 <tr>
-                  <td><strong>REZ</strong></td>
-                  <td>Residential &amp; Multisector Real Estate</td>
-                  <td>77.4</td>
-                  <td>33.9</td>
-                  <td>7.2%</td>
-                  <td><span class='badge good'>PERSISTENT_LEADER</span></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>XLRE</strong></td>
-                  <td>Real Estate</td>
-                  <td>78.9</td>
-                  <td>33.6</td>
-                  <td>4.2%</td>
+                  <td><strong>KSA</strong></td>
+                  <td>Saudi Arabia</td>
+                  <td>71.7</td>
+                  <td>44.7</td>
+                  <td>5.5%</td>
                   <td><span class='badge good2'>EMERGING</span></td>
                 </tr>
                 
 
                 <tr>
-                  <td><strong>INDA</strong></td>
-                  <td>India</td>
-                  <td>87.5</td>
-                  <td>33.6</td>
-                  <td>14.9%</td>
-                  <td><span class='badge good'>PERSISTENT_LEADER</span></td>
+                  <td><strong>CIBR</strong></td>
+                  <td>Cybersecurity</td>
+                  <td>89.8</td>
+                  <td>43.9</td>
+                  <td>6.2%</td>
+                  <td><span class='badge good2'>EMERGING</span></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>IYZ</strong></td>
+                  <td>Telecommunications</td>
+                  <td>43.8</td>
+                  <td>34.7</td>
+                  <td>7.1%</td>
+                  <td><span class='badge neutral'>NEUTRAL</span></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>XBI</strong></td>
+                  <td>Biotechnology</td>
+                  <td>85.0</td>
+                  <td>34.1</td>
+                  <td>7.4%</td>
+                  <td><span class='badge good2'>EMERGING</span></td>
                 </tr>
                 
 
@@ -1032,32 +922,32 @@ th { color:var(--muted); font-size:13px; }
                 
 
                 <tr>
-                  <td><strong>KSA</strong></td>
-                  <td>Saudi Arabia</td>
-                  <td>68.9</td>
-                  <td>30.4</td>
-                  <td>6.5%</td>
-                  <td><span class='badge neutral'>NEUTRAL</span><div class='pending-line'>Current: <span class='good2'>EMERGING</span> · 1/3</div></td>
+                  <td><strong>THD</strong></td>
+                  <td>Thailand</td>
+                  <td>57.9</td>
+                  <td>29.5</td>
+                  <td>-1.2%</td>
+                  <td><span class='badge neutral'>NEUTRAL</span></td>
                 </tr>
                 
 
                 <tr>
                   <td><strong>VWO</strong></td>
                   <td>Emerging markets, broad</td>
-                  <td>62.9</td>
-                  <td>29.3</td>
-                  <td>2.1%</td>
+                  <td>67.1</td>
+                  <td>28.6</td>
+                  <td>0.9%</td>
                   <td><span class='badge neutral'>NEUTRAL</span><div class='pending-line'>Current: <span class='good2'>EMERGING</span> · 1/3</div></td>
                 </tr>
                 
 
                 <tr>
-                  <td><strong>ECH</strong></td>
-                  <td>Chile</td>
-                  <td>47.0</td>
-                  <td>28.9</td>
-                  <td>3.8%</td>
-                  <td><span class='badge neutral'>NEUTRAL</span></td>
+                  <td><strong>XLU</strong></td>
+                  <td>Utilities</td>
+                  <td>78.9</td>
+                  <td>27.0</td>
+                  <td>4.6%</td>
+                  <td><span class='badge neutral'>NEUTRAL</span><div class='pending-line'>Current: <span class='good2'>EMERGING</span> · 1/3</div></td>
                 </tr>
                 
 
@@ -1068,6 +958,26 @@ th { color:var(--muted); font-size:13px; }
                   <td>26.9</td>
                   <td>7.1%</td>
                   <td><span class='badge good2'>EMERGING</span></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>EXI</strong></td>
+                  <td>Global Industrials</td>
+                  <td>64.2</td>
+                  <td>26.7</td>
+                  <td>1.0%</td>
+                  <td><span class='badge neutral'>NEUTRAL</span><div class='pending-line'>Current: <span class='good2'>EMERGING</span> · 2/3</div></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>ILF</strong></td>
+                  <td>Latin America large caps</td>
+                  <td>52.1</td>
+                  <td>25.9</td>
+                  <td>-0.1%</td>
+                  <td><span class='badge warn'>WEAKENING</span><div class='pending-line'>Current: <span class='neutral'>NEUTRAL</span> · 2/3</div></td>
                 </tr>
                 </tbody>
       </table>
@@ -1081,91 +991,61 @@ th { color:var(--muted); font-size:13px; }
         <thead><tr><th>Ticker</th><th>Exposure</th><th>Score</th><th>20-bar Δ</th><th>RS20</th><th>Confirmed Trend</th></tr></thead>
         <tbody>
                 <tr>
-                  <td><strong>XOP</strong></td>
-                  <td>Oil &amp; Gas Exploration &amp; Production</td>
-                  <td>23.1</td>
-                  <td>-71.3</td>
-                  <td>-12.6%</td>
-                  <td><span class='badge warn'>WEAKENING</span><div class='pending-line'>Current: <span class='bad'>ROTATION_OUT</span> · 1/3</div></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>EPP</strong></td>
-                  <td>Pacific ex-Japan</td>
-                  <td>31.9</td>
-                  <td>-60.0</td>
-                  <td>-1.8%</td>
+                  <td><strong>IHF</strong></td>
+                  <td>Health Care Providers</td>
+                  <td>28.1</td>
+                  <td>-52.6</td>
+                  <td>-4.0%</td>
                   <td><span class='badge warn'>WEAKENING</span></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>OIH</strong></td>
-                  <td>Oil Services</td>
-                  <td>22.4</td>
-                  <td>-59.8</td>
-                  <td>-9.7%</td>
-                  <td><span class='badge bad'>ROTATION_OUT</span></td>
                 </tr>
                 
 
                 <tr>
                   <td><strong>IXC</strong></td>
                   <td>Global Energy</td>
-                  <td>26.5</td>
-                  <td>-59.5</td>
-                  <td>-8.8%</td>
+                  <td>40.0</td>
+                  <td>-45.0</td>
+                  <td>-3.1%</td>
                   <td><span class='badge warn'>WEAKENING</span></td>
                 </tr>
                 
 
                 <tr>
-                  <td><strong>XLE</strong></td>
-                  <td>Energy</td>
-                  <td>23.2</td>
-                  <td>-55.9</td>
-                  <td>-8.1%</td>
-                  <td><span class='badge warn'>WEAKENING</span></td>
-                </tr>
-                
-
-                <tr>
-                  <td><strong>EWA</strong></td>
-                  <td>Australia</td>
-                  <td>30.2</td>
-                  <td>-47.7</td>
-                  <td>-2.5%</td>
-                  <td><span class='badge warn'>WEAKENING</span></td>
+                  <td><strong>XOP</strong></td>
+                  <td>Oil &amp; Gas Exploration &amp; Production</td>
+                  <td>19.4</td>
+                  <td>-42.3</td>
+                  <td>-5.8%</td>
+                  <td><span class='badge bad'>ROTATION_OUT</span></td>
                 </tr>
                 
 
                 <tr>
                   <td><strong>ENOR</strong></td>
                   <td>Norway</td>
-                  <td>33.2</td>
-                  <td>-46.3</td>
-                  <td>-5.3%</td>
+                  <td>42.7</td>
+                  <td>-40.9</td>
+                  <td>-2.7%</td>
                   <td><span class='badge warn'>WEAKENING</span></td>
                 </tr>
                 
 
                 <tr>
-                  <td><strong>EWT</strong></td>
-                  <td>Taiwan</td>
-                  <td>18.4</td>
-                  <td>-39.6</td>
-                  <td>-7.2%</td>
-                  <td><span class='badge bad'>ROTATION_OUT</span></td>
+                  <td><strong>XLB</strong></td>
+                  <td>Materials</td>
+                  <td>40.5</td>
+                  <td>-36.4</td>
+                  <td>0.0%</td>
+                  <td><span class='badge warn'>WEAKENING</span><div class='pending-line'>Current: <span class='neutral'>NEUTRAL</span> · 1/3</div></td>
                 </tr>
                 
 
                 <tr>
-                  <td><strong>EWC</strong></td>
-                  <td>Canada</td>
-                  <td>44.3</td>
-                  <td>-37.4</td>
-                  <td>-2.0%</td>
+                  <td><strong>EPP</strong></td>
+                  <td>Pacific ex-Japan</td>
+                  <td>53.6</td>
+                  <td>-34.6</td>
+                  <td>-0.2%</td>
                   <td><span class='badge warn'>WEAKENING</span></td>
                 </tr>
                 
@@ -1176,6 +1056,36 @@ th { color:var(--muted); font-size:13px; }
                   <td>33.8</td>
                   <td>-33.1</td>
                   <td>-1.3%</td>
+                  <td><span class='badge warn'>WEAKENING</span></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>KRE</strong></td>
+                  <td>Regional Banks</td>
+                  <td>24.2</td>
+                  <td>-28.6</td>
+                  <td>-3.6%</td>
+                  <td><span class='badge warn'>WEAKENING</span><div class='pending-line'>Current: <span class='bad'>ROTATION_OUT</span> · 1/3</div></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>AFK</strong></td>
+                  <td>Africa</td>
+                  <td>15.0</td>
+                  <td>-27.5</td>
+                  <td>-3.1%</td>
+                  <td><span class='badge neutral'>NEUTRAL</span><div class='pending-line'>Current: <span class='bad'>ROTATION_OUT</span> · 2/3</div></td>
+                </tr>
+                
+
+                <tr>
+                  <td><strong>KBE</strong></td>
+                  <td>Banks</td>
+                  <td>30.6</td>
+                  <td>-26.8</td>
+                  <td>-2.7%</td>
                   <td><span class='badge warn'>WEAKENING</span></td>
                 </tr>
                 </tbody>
@@ -1189,7 +1099,7 @@ th { color:var(--muted); font-size:13px; }
       <table>
         <thead><tr><th>Ticker</th><th>Exposure</th><th>Pair</th><th>Score</th><th>20-bar spread</th><th>63-bar spread</th><th>Confirmed Pair Signal</th><th>Confirmed Trend</th></tr></thead>
         <tbody>
-          <tr><td><strong>IWD</strong></td><td>U.S. large-cap value</td><td>IWF</td><td>78.9</td><td>4.7%</td><td>9.5%</td><td><span class='badge good'>PAIR_LEADING</span></td><td><span class='badge good'>PERSISTENT_LEADER</span><div class='pending-line'>Current: <span class='good2'>REACCELERATING</span> · 1/3</div></td></tr><tr><td><strong>IWF</strong></td><td>U.S. large-cap growth</td><td>IWD</td><td>26.8</td><td>-4.7%</td><td>-9.5%</td><td><span class='badge bad'>PAIR_LAGGING</span></td><td><span class='badge bad'>ROTATION_OUT</span><div class='pending-line'>Current: <span class='neutral'>NEUTRAL</span> · 1/3</div></td></tr><tr><td><strong>REET</strong></td><td>Global REITs</td><td>XLRE</td><td>47.4</td><td>-0.3%</td><td>-2.1%</td><td><span class='badge bad'>PAIR_LAGGING</span></td><td><span class='badge neutral'>NEUTRAL</span></td></tr><tr><td><strong>RSP</strong></td><td>S&amp;P 500 equal weight</td><td>SPY</td><td>61.1</td><td>2.7%</td><td>3.8%</td><td><span class='badge good'>PAIR_LEADING</span></td><td><span class='badge warn'>WEAKENING</span></td></tr>
+          <tr><td><strong>IWD</strong></td><td>U.S. large-cap value</td><td>IWF</td><td>66.0</td><td>3.9%</td><td>8.2%</td><td><span class='badge good'>PAIR_LEADING</span></td><td><span class='badge good'>PERSISTENT_LEADER</span><div class='pending-line'>Current: <span class='warn'>WEAKENING</span> · 2/3</div></td></tr><tr><td><strong>IWF</strong></td><td>U.S. large-cap growth</td><td>IWD</td><td>13.7</td><td>-3.9%</td><td>-8.2%</td><td><span class='badge bad'>PAIR_LAGGING</span></td><td><span class='badge bad'>ROTATION_OUT</span></td></tr><tr><td><strong>REET</strong></td><td>Global REITs</td><td>XLRE</td><td>40.4</td><td>-0.0%</td><td>-2.1%</td><td><span class='badge bad'>PAIR_LAGGING</span></td><td><span class='badge neutral'>NEUTRAL</span></td></tr><tr><td><strong>RSP</strong></td><td>S&amp;P 500 equal weight</td><td>SPY</td><td>55.7</td><td>2.2%</td><td>4.1%</td><td><span class='badge good'>PAIR_LEADING</span></td><td><span class='badge warn'>WEAKENING</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -1201,8 +1111,8 @@ th { color:var(--muted); font-size:13px; }
 </main>
 
 <script>
-const series = {"QAT": [{"date": "2026-09-01", "score": 23.29}, {"date": "2026-09-02", "score": 19.15}, {"date": "2026-09-03", "score": 35.73}, {"date": "2026-09-04", "score": 18.54}, {"date": "2026-09-08", "score": 22.8}, {"date": "2026-09-09", "score": 25.0}, {"date": "2026-09-10", "score": 35.98}, {"date": "2026-09-11", "score": 30.24}, {"date": "2026-09-14", "score": 30.0}, {"date": "2026-09-15", "score": 34.27}, {"date": "2026-09-16", "score": 39.02}, {"date": "2026-09-17", "score": 37.07}, {"date": "2026-09-18", "score": 38.17}, {"date": "2026-09-21", "score": 50.98}, {"date": "2026-09-22", "score": 29.88}, {"date": "2026-09-23", "score": 36.71}, {"date": "2026-09-24", "score": 32.93}, {"date": "2026-09-25", "score": 28.05}, {"date": "2026-09-28", "score": 27.44}, {"date": "2026-09-29", "score": 28.9}, {"date": "2026-09-30", "score": 29.63}, {"date": "2026-10-01", "score": 38.29}, {"date": "2026-10-02", "score": 30.12}, {"date": "2026-10-05", "score": 40.0}, {"date": "2026-10-06", "score": 12.07}, {"date": "2026-10-07", "score": 14.51}, {"date": "2026-10-08", "score": 31.46}, {"date": "2026-10-09", "score": 14.88}, {"date": "2026-10-12", "score": 21.1}, {"date": "2026-10-13", "score": 21.95}, {"date": "2026-10-14", "score": 17.93}, {"date": "2026-10-15", "score": 9.02}, {"date": "2026-10-16", "score": 23.9}, {"date": "2026-10-19", "score": 19.88}, {"date": "2026-10-20", "score": 17.68}, {"date": "2026-10-21", "score": 13.9}, {"date": "2026-10-22", "score": 8.66}, {"date": "2026-10-23", "score": 26.1}, {"date": "2026-10-26", "score": 35.73}, {"date": "2026-10-27", "score": 49.63}, {"date": "2026-10-28", "score": 46.22}, {"date": "2026-10-29", "score": 32.44}, {"date": "2026-10-30", "score": 30.49}, {"date": "2026-11-02", "score": 65.37}, {"date": "2026-11-03", "score": 62.68}, {"date": "2026-11-04", "score": 67.56}, {"date": "2026-11-05", "score": 71.59}, {"date": "2026-11-06", "score": 59.63}, {"date": "2026-11-09", "score": 62.74}, {"date": "2026-11-10", "score": 78.84}, {"date": "2026-11-11", "score": 72.38}, {"date": "2026-11-12", "score": 59.63}, {"date": "2026-11-13", "score": 57.68}, {"date": "2026-11-16", "score": 66.28}, {"date": "2026-11-17", "score": 87.38}, {"date": "2026-11-18", "score": 72.26}, {"date": "2026-11-19", "score": 64.15}, {"date": "2026-11-20", "score": 67.8}, {"date": "2026-11-23", "score": 65.24}, {"date": "2026-11-24", "score": 74.21}, {"date": "2026-11-25", "score": 69.09}, {"date": "2026-11-27", "score": 69.09}, {"date": "2026-11-30", "score": 85.79}], "RXI": [{"date": "2026-09-01", "score": 20.0}, {"date": "2026-09-02", "score": 38.5}, {"date": "2026-09-03", "score": 32.5}, {"date": "2026-09-04", "score": 31.0}, {"date": "2026-09-08", "score": 22.0}, {"date": "2026-09-09", "score": 18.0}, {"date": "2026-09-10", "score": 27.5}, {"date": "2026-09-11", "score": 26.5}, {"date": "2026-09-14", "score": 31.5}, {"date": "2026-09-15", "score": 30.0}, {"date": "2026-09-16", "score": 10.5}, {"date": "2026-09-17", "score": 11.5}, {"date": "2026-09-18", "score": 21.5}, {"date": "2026-09-21", "score": 27.0}, {"date": "2026-09-22", "score": 24.5}, {"date": "2026-09-23", "score": 28.5}, {"date": "2026-09-24", "score": 29.5}, {"date": "2026-09-25", "score": 28.0}, {"date": "2026-09-28", "score": 11.5}, {"date": "2026-09-29", "score": 35.0}, {"date": "2026-09-30", "score": 32.5}, {"date": "2026-10-01", "score": 26.0}, {"date": "2026-10-02", "score": 27.5}, {"date": "2026-10-05", "score": 22.0}, {"date": "2026-10-06", "score": 35.0}, {"date": "2026-10-07", "score": 26.5}, {"date": "2026-10-08", "score": 30.0}, {"date": "2026-10-09", "score": 31.0}, {"date": "2026-10-12", "score": 20.0}, {"date": "2026-10-13", "score": 38.5}, {"date": "2026-10-14", "score": 28.0}, {"date": "2026-10-15", "score": 43.0}, {"date": "2026-10-16", "score": 44.5}, {"date": "2026-10-19", "score": 40.0}, {"date": "2026-10-20", "score": 35.0}, {"date": "2026-10-21", "score": 35.0}, {"date": "2026-10-22", "score": 38.0}, {"date": "2026-10-23", "score": 35.5}, {"date": "2026-10-26", "score": 35.5}, {"date": "2026-10-27", "score": 35.5}, {"date": "2026-10-28", "score": 35.5}, {"date": "2026-10-29", "score": 28.0}, {"date": "2026-10-30", "score": 30.5}, {"date": "2026-11-02", "score": 33.0}, {"date": "2026-11-03", "score": 35.5}, {"date": "2026-11-04", "score": 55.0}, {"date": "2026-11-05", "score": 49.0}, {"date": "2026-11-06", "score": 49.0}, {"date": "2026-11-09", "score": 57.0}, {"date": "2026-11-10", "score": 53.0}, {"date": "2026-11-11", "score": 50.5}, {"date": "2026-11-12", "score": 44.5}, {"date": "2026-11-13", "score": 65.5}, {"date": "2026-11-16", "score": 62.5}, {"date": "2026-11-17", "score": 48.0}, {"date": "2026-11-18", "score": 63.5}, {"date": "2026-11-19", "score": 65.0}, {"date": "2026-11-20", "score": 57.5}, {"date": "2026-11-23", "score": 68.5}, {"date": "2026-11-24", "score": 46.0}, {"date": "2026-11-25", "score": 60.5}, {"date": "2026-11-27", "score": 62.5}, {"date": "2026-11-30", "score": 69.0}], "XLRE": [{"date": "2026-09-01", "score": 54.09}, {"date": "2026-09-02", "score": 47.73}, {"date": "2026-09-03", "score": 37.27}, {"date": "2026-09-04", "score": 29.55}, {"date": "2026-09-08", "score": 34.09}, {"date": "2026-09-09", "score": 48.18}, {"date": "2026-09-10", "score": 31.82}, {"date": "2026-09-11", "score": 37.73}, {"date": "2026-09-14", "score": 33.18}, {"date": "2026-09-15", "score": 36.36}, {"date": "2026-09-16", "score": 40.45}, {"date": "2026-09-17", "score": 45.0}, {"date": "2026-09-18", "score": 35.91}, {"date": "2026-09-21", "score": 38.64}, {"date": "2026-09-22", "score": 29.09}, {"date": "2026-09-23", "score": 35.0}, {"date": "2026-09-24", "score": 25.0}, {"date": "2026-09-25", "score": 29.09}, {"date": "2026-09-28", "score": 43.18}, {"date": "2026-09-29", "score": 30.45}, {"date": "2026-09-30", "score": 26.82}, {"date": "2026-10-01", "score": 33.18}, {"date": "2026-10-02", "score": 26.36}, {"date": "2026-10-05", "score": 31.36}, {"date": "2026-10-06", "score": 26.82}, {"date": "2026-10-07", "score": 28.64}, {"date": "2026-10-08", "score": 17.73}, {"date": "2026-10-09", "score": 31.36}, {"date": "2026-10-12", "score": 37.73}, {"date": "2026-10-13", "score": 19.09}, {"date": "2026-10-14", "score": 15.45}, {"date": "2026-10-15", "score": 23.18}, {"date": "2026-10-16", "score": 26.36}, {"date": "2026-10-19", "score": 30.45}, {"date": "2026-10-20", "score": 26.36}, {"date": "2026-10-21", "score": 26.36}, {"date": "2026-10-22", "score": 38.18}, {"date": "2026-10-23", "score": 41.36}, {"date": "2026-10-26", "score": 47.95}, {"date": "2026-10-27", "score": 26.82}, {"date": "2026-10-28", "score": 35.0}, {"date": "2026-10-29", "score": 36.59}, {"date": "2026-10-30", "score": 45.23}, {"date": "2026-11-02", "score": 47.5}, {"date": "2026-11-03", "score": 54.32}, {"date": "2026-11-04", "score": 58.86}, {"date": "2026-11-05", "score": 58.86}, {"date": "2026-11-06", "score": 69.32}, {"date": "2026-11-09", "score": 77.05}, {"date": "2026-11-10", "score": 69.77}, {"date": "2026-11-11", "score": 55.68}, {"date": "2026-11-12", "score": 65.68}, {"date": "2026-11-13", "score": 56.59}, {"date": "2026-11-16", "score": 62.5}, {"date": "2026-11-17", "score": 59.32}, {"date": "2026-11-18", "score": 72.5}, {"date": "2026-11-19", "score": 60.0}, {"date": "2026-11-20", "score": 62.27}, {"date": "2026-11-23", "score": 61.36}, {"date": "2026-11-24", "score": 78.86}, {"date": "2026-11-25", "score": 80.23}, {"date": "2026-11-27", "score": 73.41}, {"date": "2026-11-30", "score": 78.86}], "XPH": [{"date": "2026-09-01", "score": 81.48}, {"date": "2026-09-02", "score": 89.44}, {"date": "2026-09-03", "score": 68.33}, {"date": "2026-09-04", "score": 69.63}, {"date": "2026-09-08", "score": 74.26}, {"date": "2026-09-09", "score": 67.59}, {"date": "2026-09-10", "score": 70.0}, {"date": "2026-09-11", "score": 75.37}, {"date": "2026-09-14", "score": 60.74}, {"date": "2026-09-15", "score": 45.93}, {"date": "2026-09-16", "score": 37.41}, {"date": "2026-09-17", "score": 37.41}, {"date": "2026-09-18", "score": 54.81}, {"date": "2026-09-21", "score": 41.48}, {"date": "2026-09-22", "score": 44.07}, {"date": "2026-09-23", "score": 30.74}, {"date": "2026-09-24", "score": 36.85}, {"date": "2026-09-25", "score": 29.07}, {"date": "2026-09-28", "score": 62.59}, {"date": "2026-09-29", "score": 43.52}, {"date": "2026-09-30", "score": 42.22}, {"date": "2026-10-01", "score": 43.7}, {"date": "2026-10-02", "score": 41.48}, {"date": "2026-10-05", "score": 32.04}, {"date": "2026-10-06", "score": 31.67}, {"date": "2026-10-07", "score": 28.33}, {"date": "2026-10-08", "score": 22.22}, {"date": "2026-10-09", "score": 30.0}, {"date": "2026-10-12", "score": 38.52}, {"date": "2026-10-13", "score": 16.67}, {"date": "2026-10-14", "score": 19.44}, {"date": "2026-10-15", "score": 19.26}, {"date": "2026-10-16", "score": 22.59}, {"date": "2026-10-19", "score": 15.0}, {"date": "2026-10-20", "score": 26.11}, {"date": "2026-10-21", "score": 21.67}, {"date": "2026-10-22", "score": 26.48}, {"date": "2026-10-23", "score": 17.59}, {"date": "2026-10-26", "score": 15.19}, {"date": "2026-10-27", "score": 17.22}, {"date": "2026-10-28", "score": 19.63}, {"date": "2026-10-29", "score": 36.11}, {"date": "2026-10-30", "score": 44.26}, {"date": "2026-11-02", "score": 43.33}, {"date": "2026-11-03", "score": 45.0}, {"date": "2026-11-04", "score": 28.33}, {"date": "2026-11-05", "score": 30.19}, {"date": "2026-11-06", "score": 41.67}, {"date": "2026-11-09", "score": 64.07}, {"date": "2026-11-10", "score": 69.07}, {"date": "2026-11-11", "score": 56.11}, {"date": "2026-11-12", "score": 56.85}, {"date": "2026-11-13", "score": 59.07}, {"date": "2026-11-16", "score": 43.7}, {"date": "2026-11-17", "score": 33.89}, {"date": "2026-11-18", "score": 49.26}, {"date": "2026-11-19", "score": 52.59}, {"date": "2026-11-20", "score": 42.04}, {"date": "2026-11-23", "score": 47.96}, {"date": "2026-11-24", "score": 63.52}, {"date": "2026-11-25", "score": 73.89}, {"date": "2026-11-27", "score": 71.85}, {"date": "2026-11-30", "score": 71.11}], "XBI": [{"date": "2026-09-01", "score": 84.44}, {"date": "2026-09-02", "score": 86.67}, {"date": "2026-09-03", "score": 80.37}, {"date": "2026-09-04", "score": 80.19}, {"date": "2026-09-08", "score": 91.11}, {"date": "2026-09-09", "score": 81.11}, {"date": "2026-09-10", "score": 84.63}, {"date": "2026-09-11", "score": 87.22}, {"date": "2026-09-14", "score": 71.48}, {"date": "2026-09-15", "score": 68.15}, {"date": "2026-09-16", "score": 66.67}, {"date": "2026-09-17", "score": 68.7}, {"date": "2026-09-18", "score": 69.07}, {"date": "2026-09-21", "score": 69.26}, {"date": "2026-09-22", "score": 76.3}, {"date": "2026-09-23", "score": 61.48}, {"date": "2026-09-24", "score": 62.59}, {"date": "2026-09-25", "score": 50.19}, {"date": "2026-09-28", "score": 63.52}, {"date": "2026-09-29", "score": 68.15}, {"date": "2026-09-30", "score": 66.85}, {"date": "2026-10-01", "score": 52.04}, {"date": "2026-10-02", "score": 50.93}, {"date": "2026-10-05", "score": 49.63}, {"date": "2026-10-06", "score": 39.63}, {"date": "2026-10-07", "score": 37.78}, {"date": "2026-10-08", "score": 44.63}, {"date": "2026-10-09", "score": 62.59}, {"date": "2026-10-12", "score": 42.59}, {"date": "2026-10-13", "score": 37.41}, {"date": "2026-10-14", "score": 39.63}, {"date": "2026-10-15", "score": 39.07}, {"date": "2026-10-16", "score": 30.37}, {"date": "2026-10-19", "score": 42.59}, {"date": "2026-10-20", "score": 51.11}, {"date": "2026-10-21", "score": 46.11}, {"date": "2026-10-22", "score": 44.44}, {"date": "2026-10-23", "score": 40.56}, {"date": "2026-10-26", "score": 36.11}, {"date": "2026-10-27", "score": 47.96}, {"date": "2026-10-28", "score": 51.11}, {"date": "2026-10-29", "score": 60.93}, {"date": "2026-10-30", "score": 52.41}, {"date": "2026-11-02", "score": 40.93}, {"date": "2026-11-03", "score": 50.93}, {"date": "2026-11-04", "score": 61.48}, {"date": "2026-11-05", "score": 48.52}, {"date": "2026-11-06", "score": 57.22}, {"date": "2026-11-09", "score": 59.26}, {"date": "2026-11-10", "score": 60.93}, {"date": "2026-11-11", "score": 66.11}, {"date": "2026-11-12", "score": 59.63}, {"date": "2026-11-13", "score": 62.04}, {"date": "2026-11-16", "score": 55.0}, {"date": "2026-11-17", "score": 41.48}, {"date": "2026-11-18", "score": 33.7}, {"date": "2026-11-19", "score": 50.37}, {"date": "2026-11-20", "score": 38.15}, {"date": "2026-11-23", "score": 47.04}, {"date": "2026-11-24", "score": 75.56}, {"date": "2026-11-25", "score": 69.81}, {"date": "2026-11-27", "score": 77.96}, {"date": "2026-11-30", "score": 77.41}], "PEJ": [{"date": "2026-09-01", "score": 47.96}, {"date": "2026-09-02", "score": 61.48}, {"date": "2026-09-03", "score": 37.22}, {"date": "2026-09-04", "score": 39.81}, {"date": "2026-09-08", "score": 36.67}, {"date": "2026-09-09", "score": 36.11}, {"date": "2026-09-10", "score": 17.96}, {"date": "2026-09-11", "score": 18.89}, {"date": "2026-09-14", "score": 24.26}, {"date": "2026-09-15", "score": 35.56}, {"date": "2026-09-16", "score": 22.04}, {"date": "2026-09-17", "score": 31.3}, {"date": "2026-09-18", "score": 13.52}, {"date": "2026-09-21", "score": 22.59}, {"date": "2026-09-22", "score": 10.0}, {"date": "2026-09-23", "score": 17.96}, {"date": "2026-09-24", "score": 21.67}, {"date": "2026-09-25", "score": 20.0}, {"date": "2026-09-28", "score": 24.44}, {"date": "2026-09-29", "score": 41.3}, {"date": "2026-09-30", "score": 35.37}, {"date": "2026-10-01", "score": 27.78}, {"date": "2026-10-02", "score": 41.85}, {"date": "2026-10-05", "score": 59.63}, {"date": "2026-10-06", "score": 48.33}, {"date": "2026-10-07", "score": 49.63}, {"date": "2026-10-08", "score": 51.11}, {"date": "2026-10-09", "score": 47.41}, {"date": "2026-10-12", "score": 46.67}, {"date": "2026-10-13", "score": 53.89}, {"date": "2026-10-14", "score": 52.96}, {"date": "2026-10-15", "score": 68.33}, {"date": "2026-10-16", "score": 69.44}, {"date": "2026-10-19", "score": 69.44}, {"date": "2026-10-20", "score": 71.67}, {"date": "2026-10-21", "score": 76.48}, {"date": "2026-10-22", "score": 65.74}, {"date": "2026-10-23", "score": 62.78}, {"date": "2026-10-26", "score": 68.15}, {"date": "2026-10-27", "score": 55.93}, {"date": "2026-10-28", "score": 60.0}, {"date": "2026-10-29", "score": 69.07}, {"date": "2026-10-30", "score": 65.0}, {"date": "2026-11-02", "score": 81.48}, {"date": "2026-11-03", "score": 77.04}, {"date": "2026-11-04", "score": 76.48}, {"date": "2026-11-05", "score": 74.63}, {"date": "2026-11-06", "score": 83.7}, {"date": "2026-11-09", "score": 87.78}, {"date": "2026-11-10", "score": 81.67}, {"date": "2026-11-11", "score": 67.59}, {"date": "2026-11-12", "score": 59.63}, {"date": "2026-11-13", "score": 58.89}, {"date": "2026-11-16", "score": 62.04}, {"date": "2026-11-17", "score": 63.89}, {"date": "2026-11-18", "score": 76.3}, {"date": "2026-11-19", "score": 79.44}, {"date": "2026-11-20", "score": 65.0}, {"date": "2026-11-23", "score": 74.81}, {"date": "2026-11-24", "score": 74.26}, {"date": "2026-11-25", "score": 71.67}, {"date": "2026-11-27", "score": 69.44}, {"date": "2026-11-30", "score": 87.96}], "IHI": [{"date": "2026-09-01", "score": 54.26}, {"date": "2026-09-02", "score": 56.3}, {"date": "2026-09-03", "score": 53.52}, {"date": "2026-09-04", "score": 42.59}, {"date": "2026-09-08", "score": 36.85}, {"date": "2026-09-09", "score": 27.59}, {"date": "2026-09-10", "score": 28.52}, {"date": "2026-09-11", "score": 27.04}, {"date": "2026-09-14", "score": 32.96}, {"date": "2026-09-15", "score": 47.96}, {"date": "2026-09-16", "score": 35.37}, {"date": "2026-09-17", "score": 37.59}, {"date": "2026-09-18", "score": 36.3}, {"date": "2026-09-21", "score": 38.89}, {"date": "2026-09-22", "score": 38.33}, {"date": "2026-09-23", "score": 42.78}, {"date": "2026-09-24", "score": 45.19}, {"date": "2026-09-25", "score": 55.37}, {"date": "2026-09-28", "score": 47.78}, {"date": "2026-09-29", "score": 56.48}, {"date": "2026-09-30", "score": 60.19}, {"date": "2026-10-01", "score": 49.26}, {"date": "2026-10-02", "score": 48.15}, {"date": "2026-10-05", "score": 62.96}, {"date": "2026-10-06", "score": 55.56}, {"date": "2026-10-07", "score": 54.44}, {"date": "2026-10-08", "score": 53.89}, {"date": "2026-10-09", "score": 59.26}, {"date": "2026-10-12", "score": 65.56}, {"date": "2026-10-13", "score": 73.33}, {"date": "2026-10-14", "score": 66.85}, {"date": "2026-10-15", "score": 76.2}, {"date": "2026-10-16", "score": 73.52}, {"date": "2026-10-19", "score": 68.7}, {"date": "2026-10-20", "score": 76.76}, {"date": "2026-10-21", "score": 68.15}, {"date": "2026-10-22", "score": 69.54}, {"date": "2026-10-23", "score": 68.98}, {"date": "2026-10-26", "score": 72.5}, {"date": "2026-10-27", "score": 53.06}, {"date": "2026-10-28", "score": 59.54}, {"date": "2026-10-29", "score": 73.24}, {"date": "2026-10-30", "score": 68.61}, {"date": "2026-11-02", "score": 81.57}, {"date": "2026-11-03", "score": 78.98}, {"date": "2026-11-04", "score": 91.76}, {"date": "2026-11-05", "score": 87.5}, {"date": "2026-11-06", "score": 78.43}, {"date": "2026-11-09", "score": 75.83}, {"date": "2026-11-10", "score": 73.33}, {"date": "2026-11-11", "score": 76.67}, {"date": "2026-11-12", "score": 82.41}, {"date": "2026-11-13", "score": 85.37}, {"date": "2026-11-16", "score": 78.7}, {"date": "2026-11-17", "score": 80.74}, {"date": "2026-11-18", "score": 84.81}, {"date": "2026-11-19", "score": 86.3}, {"date": "2026-11-20", "score": 79.44}, {"date": "2026-11-23", "score": 85.56}, {"date": "2026-11-24", "score": 88.15}, {"date": "2026-11-25", "score": 94.81}, {"date": "2026-11-27", "score": 84.44}, {"date": "2026-11-30", "score": 93.7}], "UAE": [{"date": "2026-09-01", "score": 35.98}, {"date": "2026-09-02", "score": 31.95}, {"date": "2026-09-03", "score": 47.93}, {"date": "2026-09-04", "score": 36.83}, {"date": "2026-09-08", "score": 53.41}, {"date": "2026-09-09", "score": 57.44}, {"date": "2026-09-10", "score": 53.17}, {"date": "2026-09-11", "score": 65.98}, {"date": "2026-09-14", "score": 60.73}, {"date": "2026-09-15", "score": 66.71}, {"date": "2026-09-16", "score": 65.49}, {"date": "2026-09-17", "score": 58.41}, {"date": "2026-09-18", "score": 69.27}, {"date": "2026-09-21", "score": 66.22}, {"date": "2026-09-22", "score": 69.02}, {"date": "2026-09-23", "score": 70.24}, {"date": "2026-09-24", "score": 80.61}, {"date": "2026-09-25", "score": 84.63}, {"date": "2026-09-28", "score": 85.61}, {"date": "2026-09-29", "score": 83.78}, {"date": "2026-09-30", "score": 94.63}, {"date": "2026-10-01", "score": 87.44}, {"date": "2026-10-02", "score": 81.83}, {"date": "2026-10-05", "score": 82.56}, {"date": "2026-10-06", "score": 73.78}, {"date": "2026-10-07", "score": 78.05}, {"date": "2026-10-08", "score": 65.61}, {"date": "2026-10-09", "score": 71.46}, {"date": "2026-10-12", "score": 51.1}, {"date": "2026-10-13", "score": 53.05}, {"date": "2026-10-14", "score": 56.95}, {"date": "2026-10-15", "score": 56.59}, {"date": "2026-10-16", "score": 60.98}, {"date": "2026-10-19", "score": 64.51}, {"date": "2026-10-20", "score": 62.2}, {"date": "2026-10-21", "score": 61.34}, {"date": "2026-10-22", "score": 56.46}, {"date": "2026-10-23", "score": 49.15}, {"date": "2026-10-26", "score": 47.93}, {"date": "2026-10-27", "score": 66.34}, {"date": "2026-10-28", "score": 50.61}, {"date": "2026-10-29", "score": 45.37}, {"date": "2026-10-30", "score": 51.22}, {"date": "2026-11-02", "score": 58.17}, {"date": "2026-11-03", "score": 47.8}, {"date": "2026-11-04", "score": 76.71}, {"date": "2026-11-05", "score": 64.88}, {"date": "2026-11-06", "score": 71.46}, {"date": "2026-11-09", "score": 78.29}, {"date": "2026-11-10", "score": 73.9}, {"date": "2026-11-11", "score": 83.29}, {"date": "2026-11-12", "score": 95.61}, {"date": "2026-11-13", "score": 86.34}, {"date": "2026-11-16", "score": 90.61}, {"date": "2026-11-17", "score": 89.15}, {"date": "2026-11-18", "score": 85.37}, {"date": "2026-11-19", "score": 92.68}, {"date": "2026-11-20", "score": 93.9}, {"date": "2026-11-23", "score": 90.24}, {"date": "2026-11-24", "score": 93.9}, {"date": "2026-11-25", "score": 97.44}, {"date": "2026-11-27", "score": 90.61}, {"date": "2026-11-30", "score": 93.54}]};
-const crossAssetSeries = {"GLD": [{"date": "2026-09-01", "rs63": -4.24}, {"date": "2026-09-02", "rs63": -2.96}, {"date": "2026-09-03", "rs63": -2.64}, {"date": "2026-09-04", "rs63": -2.04}, {"date": "2026-09-08", "rs63": -3.27}, {"date": "2026-09-09", "rs63": -0.49}, {"date": "2026-09-10", "rs63": 1.08}, {"date": "2026-09-11", "rs63": -0.64}, {"date": "2026-09-14", "rs63": -1.21}, {"date": "2026-09-15", "rs63": -1.2}, {"date": "2026-09-16", "rs63": -2.24}, {"date": "2026-09-17", "rs63": -0.67}, {"date": "2026-09-18", "rs63": 1.37}, {"date": "2026-09-21", "rs63": -0.58}, {"date": "2026-09-22", "rs63": 0.34}, {"date": "2026-09-23", "rs63": 2.39}, {"date": "2026-09-24", "rs63": 1.28}, {"date": "2026-09-25", "rs63": -0.78}, {"date": "2026-09-28", "rs63": -1.05}, {"date": "2026-09-29", "rs63": 1.35}, {"date": "2026-09-30", "rs63": 0.25}, {"date": "2026-10-01", "rs63": -1.61}, {"date": "2026-10-02", "rs63": -3.22}, {"date": "2026-10-05", "rs63": -3.34}, {"date": "2026-10-06", "rs63": -2.69}, {"date": "2026-10-07", "rs63": -4.26}, {"date": "2026-10-08", "rs63": -2.34}, {"date": "2026-10-09", "rs63": 0.57}, {"date": "2026-10-12", "rs63": -1.06}, {"date": "2026-10-13", "rs63": -0.83}, {"date": "2026-10-14", "rs63": 0.25}, {"date": "2026-10-15", "rs63": -0.21}, {"date": "2026-10-16", "rs63": 0.81}, {"date": "2026-10-19", "rs63": -1.38}, {"date": "2026-10-20", "rs63": -3.54}, {"date": "2026-10-21", "rs63": -2.99}, {"date": "2026-10-22", "rs63": -4.42}, {"date": "2026-10-23", "rs63": -5.22}, {"date": "2026-10-26", "rs63": -3.98}, {"date": "2026-10-27", "rs63": -5.45}, {"date": "2026-10-28", "rs63": -5.35}, {"date": "2026-10-29", "rs63": -4.04}, {"date": "2026-10-30", "rs63": -4.28}, {"date": "2026-11-02", "rs63": -1.09}, {"date": "2026-11-03", "rs63": -6.03}, {"date": "2026-11-04", "rs63": -4.43}, {"date": "2026-11-05", "rs63": -0.8}, {"date": "2026-11-06", "rs63": -2.81}, {"date": "2026-11-09", "rs63": -3.27}, {"date": "2026-11-10", "rs63": -6.1}, {"date": "2026-11-11", "rs63": -6.39}, {"date": "2026-11-12", "rs63": -9.37}, {"date": "2026-11-13", "rs63": -10.21}, {"date": "2026-11-16", "rs63": -8.1}, {"date": "2026-11-17", "rs63": -10.3}, {"date": "2026-11-18", "rs63": -13.83}, {"date": "2026-11-19", "rs63": -14.55}, {"date": "2026-11-20", "rs63": -14.91}, {"date": "2026-11-23", "rs63": -16.74}, {"date": "2026-11-24", "rs63": -16.81}, {"date": "2026-11-25", "rs63": -15.69}, {"date": "2026-11-27", "rs63": -13.12}, {"date": "2026-11-30", "rs63": -14.46}], "SLV": [{"date": "2026-09-01", "rs63": -15.36}, {"date": "2026-09-02", "rs63": -12.49}, {"date": "2026-09-03", "rs63": -11.99}, {"date": "2026-09-04", "rs63": -7.54}, {"date": "2026-09-08", "rs63": -7.47}, {"date": "2026-09-09", "rs63": -0.81}, {"date": "2026-09-10", "rs63": -5.01}, {"date": "2026-09-11", "rs63": -8.3}, {"date": "2026-09-14", "rs63": -10.1}, {"date": "2026-09-15", "rs63": -9.96}, {"date": "2026-09-16", "rs63": -10.76}, {"date": "2026-09-17", "rs63": -5.89}, {"date": "2026-09-18", "rs63": -1.55}, {"date": "2026-09-21", "rs63": -2.95}, {"date": "2026-09-22", "rs63": 3.28}, {"date": "2026-09-23", "rs63": 7.35}, {"date": "2026-09-24", "rs63": 5.31}, {"date": "2026-09-25", "rs63": 3.05}, {"date": "2026-09-28", "rs63": 0.73}, {"date": "2026-09-29", "rs63": 1.17}, {"date": "2026-09-30", "rs63": -0.78}, {"date": "2026-10-01", "rs63": -2.83}, {"date": "2026-10-02", "rs63": -5.14}, {"date": "2026-10-05", "rs63": -2.65}, {"date": "2026-10-06", "rs63": 0.18}, {"date": "2026-10-07", "rs63": -4.24}, {"date": "2026-10-08", "rs63": -3.7}, {"date": "2026-10-09", "rs63": 0.84}, {"date": "2026-10-12", "rs63": -1.53}, {"date": "2026-10-13", "rs63": -0.88}, {"date": "2026-10-14", "rs63": -3.11}, {"date": "2026-10-15", "rs63": -1.85}, {"date": "2026-10-16", "rs63": -2.07}, {"date": "2026-10-19", "rs63": -5.59}, {"date": "2026-10-20", "rs63": -6.49}, {"date": "2026-10-21", "rs63": -4.61}, {"date": "2026-10-22", "rs63": -9.82}, {"date": "2026-10-23", "rs63": -11.03}, {"date": "2026-10-26", "rs63": -9.44}, {"date": "2026-10-27", "rs63": -10.81}, {"date": "2026-10-28", "rs63": -12.69}, {"date": "2026-10-29", "rs63": -12.95}, {"date": "2026-10-30", "rs63": -14.97}, {"date": "2026-11-02", "rs63": -13.11}, {"date": "2026-11-03", "rs63": -18.27}, {"date": "2026-11-04", "rs63": -15.58}, {"date": "2026-11-05", "rs63": -13.41}, {"date": "2026-11-06", "rs63": -16.46}, {"date": "2026-11-09", "rs63": -15.7}, {"date": "2026-11-10", "rs63": -18.62}, {"date": "2026-11-11", "rs63": -17.71}, {"date": "2026-11-12", "rs63": -20.61}, {"date": "2026-11-13", "rs63": -23.79}, {"date": "2026-11-16", "rs63": -22.86}, {"date": "2026-11-17", "rs63": -24.42}, {"date": "2026-11-18", "rs63": -29.98}, {"date": "2026-11-19", "rs63": -30.52}, {"date": "2026-11-20", "rs63": -31.14}, {"date": "2026-11-23", "rs63": -32.1}, {"date": "2026-11-24", "rs63": -34.24}, {"date": "2026-11-25", "rs63": -34.07}, {"date": "2026-11-27", "rs63": -29.26}, {"date": "2026-11-30", "rs63": -31.26}], "URA": [{"date": "2026-09-01", "rs63": -18.3}, {"date": "2026-09-02", "rs63": -13.76}, {"date": "2026-09-03", "rs63": -11.5}, {"date": "2026-09-04", "rs63": -3.04}, {"date": "2026-09-08", "rs63": -0.44}, {"date": "2026-09-09", "rs63": 2.5}, {"date": "2026-09-10", "rs63": 1.52}, {"date": "2026-09-11", "rs63": -6.76}, {"date": "2026-09-14", "rs63": -10.16}, {"date": "2026-09-15", "rs63": -13.69}, {"date": "2026-09-16", "rs63": -14.33}, {"date": "2026-09-17", "rs63": -12.57}, {"date": "2026-09-18", "rs63": -15.08}, {"date": "2026-09-21", "rs63": -12.33}, {"date": "2026-09-22", "rs63": -9.72}, {"date": "2026-09-23", "rs63": -11.08}, {"date": "2026-09-24", "rs63": -11.7}, {"date": "2026-09-25", "rs63": -12.22}, {"date": "2026-09-28", "rs63": -12.23}, {"date": "2026-09-29", "rs63": -10.96}, {"date": "2026-09-30", "rs63": -10.23}, {"date": "2026-10-01", "rs63": -11.25}, {"date": "2026-10-02", "rs63": -12.02}, {"date": "2026-10-05", "rs63": -7.62}, {"date": "2026-10-06", "rs63": -4.44}, {"date": "2026-10-07", "rs63": -9.36}, {"date": "2026-10-08", "rs63": -13.03}, {"date": "2026-10-09", "rs63": -8.65}, {"date": "2026-10-12", "rs63": -12.97}, {"date": "2026-10-13", "rs63": -11.94}, {"date": "2026-10-14", "rs63": -11.9}, {"date": "2026-10-15", "rs63": -10.83}, {"date": "2026-10-16", "rs63": -11.49}, {"date": "2026-10-19", "rs63": -15.06}, {"date": "2026-10-20", "rs63": -17.28}, {"date": "2026-10-21", "rs63": -18.56}, {"date": "2026-10-22", "rs63": -18.18}, {"date": "2026-10-23", "rs63": -18.48}, {"date": "2026-10-26", "rs63": -15.35}, {"date": "2026-10-27", "rs63": -10.2}, {"date": "2026-10-28", "rs63": -12.37}, {"date": "2026-10-29", "rs63": -11.82}, {"date": "2026-10-30", "rs63": -17.34}, {"date": "2026-11-02", "rs63": -20.25}, {"date": "2026-11-03", "rs63": -21.18}, {"date": "2026-11-04", "rs63": -24.33}, {"date": "2026-11-05", "rs63": -26.05}, {"date": "2026-11-06", "rs63": -22.48}, {"date": "2026-11-09", "rs63": -21.9}, {"date": "2026-11-10", "rs63": -23.98}, {"date": "2026-11-11", "rs63": -23.58}, {"date": "2026-11-12", "rs63": -25.74}, {"date": "2026-11-13", "rs63": -27.51}, {"date": "2026-11-16", "rs63": -26.87}, {"date": "2026-11-17", "rs63": -28.73}, {"date": "2026-11-18", "rs63": -28.88}, {"date": "2026-11-19", "rs63": -31.49}, {"date": "2026-11-20", "rs63": -31.94}, {"date": "2026-11-23", "rs63": -35.61}, {"date": "2026-11-24", "rs63": -36.62}, {"date": "2026-11-25", "rs63": -35.89}, {"date": "2026-11-27", "rs63": -30.89}, {"date": "2026-11-30", "rs63": -30.22}], "CPER": [{"date": "2026-09-01", "rs63": -4.32}, {"date": "2026-09-02", "rs63": -1.43}, {"date": "2026-09-03", "rs63": -1.93}, {"date": "2026-09-04", "rs63": 0.22}, {"date": "2026-09-08", "rs63": 1.36}, {"date": "2026-09-09", "rs63": 2.64}, {"date": "2026-09-10", "rs63": -1.24}, {"date": "2026-09-11", "rs63": -3.25}, {"date": "2026-09-14", "rs63": -6.1}, {"date": "2026-09-15", "rs63": -3.07}, {"date": "2026-09-16", "rs63": -3.18}, {"date": "2026-09-17", "rs63": -0.55}, {"date": "2026-09-18", "rs63": 1.27}, {"date": "2026-09-21", "rs63": 0.62}, {"date": "2026-09-22", "rs63": 5.33}, {"date": "2026-09-23", "rs63": 6.87}, {"date": "2026-09-24", "rs63": 5.19}, {"date": "2026-09-25", "rs63": 2.71}, {"date": "2026-09-28", "rs63": 3.0}, {"date": "2026-09-29", "rs63": 3.24}, {"date": "2026-09-30", "rs63": 4.39}, {"date": "2026-10-01", "rs63": 3.12}, {"date": "2026-10-02", "rs63": 1.74}, {"date": "2026-10-05", "rs63": 2.72}, {"date": "2026-10-06", "rs63": 3.21}, {"date": "2026-10-07", "rs63": 1.81}, {"date": "2026-10-08", "rs63": 1.1}, {"date": "2026-10-09", "rs63": 2.06}, {"date": "2026-10-12", "rs63": 1.67}, {"date": "2026-10-13", "rs63": 1.38}, {"date": "2026-10-14", "rs63": 1.43}, {"date": "2026-10-15", "rs63": -0.06}, {"date": "2026-10-16", "rs63": -0.3}, {"date": "2026-10-19", "rs63": -2.59}, {"date": "2026-10-20", "rs63": -1.88}, {"date": "2026-10-21", "rs63": -1.59}, {"date": "2026-10-22", "rs63": -3.33}, {"date": "2026-10-23", "rs63": -2.33}, {"date": "2026-10-26", "rs63": -0.8}, {"date": "2026-10-27", "rs63": -1.34}, {"date": "2026-10-28", "rs63": -1.87}, {"date": "2026-10-29", "rs63": -2.82}, {"date": "2026-10-30", "rs63": -1.63}, {"date": "2026-11-02", "rs63": 0.33}, {"date": "2026-11-03", "rs63": -3.97}, {"date": "2026-11-04", "rs63": -5.34}, {"date": "2026-11-05", "rs63": -1.39}, {"date": "2026-11-06", "rs63": -1.6}, {"date": "2026-11-09", "rs63": -2.37}, {"date": "2026-11-10", "rs63": -3.02}, {"date": "2026-11-11", "rs63": -3.24}, {"date": "2026-11-12", "rs63": -4.69}, {"date": "2026-11-13", "rs63": -6.84}, {"date": "2026-11-16", "rs63": -4.7}, {"date": "2026-11-17", "rs63": -4.11}, {"date": "2026-11-18", "rs63": -9.33}, {"date": "2026-11-19", "rs63": -9.3}, {"date": "2026-11-20", "rs63": -8.42}, {"date": "2026-11-23", "rs63": -11.59}, {"date": "2026-11-24", "rs63": -12.93}, {"date": "2026-11-25", "rs63": -11.86}, {"date": "2026-11-27", "rs63": -11.06}, {"date": "2026-11-30", "rs63": -13.34}], "REMX": [{"date": "2026-09-01", "rs63": -25.98}, {"date": "2026-09-02", "rs63": -24.12}, {"date": "2026-09-03", "rs63": -24.01}, {"date": "2026-09-04", "rs63": -19.29}, {"date": "2026-09-08", "rs63": -16.11}, {"date": "2026-09-09", "rs63": -16.99}, {"date": "2026-09-10", "rs63": -19.67}, {"date": "2026-09-11", "rs63": -27.96}, {"date": "2026-09-14", "rs63": -30.67}, {"date": "2026-09-15", "rs63": -30.11}, {"date": "2026-09-16", "rs63": -30.9}, {"date": "2026-09-17", "rs63": -31.24}, {"date": "2026-09-18", "rs63": -29.98}, {"date": "2026-09-21", "rs63": -31.94}, {"date": "2026-09-22", "rs63": -28.39}, {"date": "2026-09-23", "rs63": -29.14}, {"date": "2026-09-24", "rs63": -29.71}, {"date": "2026-09-25", "rs63": -29.04}, {"date": "2026-09-28", "rs63": -28.94}, {"date": "2026-09-29", "rs63": -29.38}, {"date": "2026-09-30", "rs63": -29.21}, {"date": "2026-10-01", "rs63": -30.24}, {"date": "2026-10-02", "rs63": -28.63}, {"date": "2026-10-05", "rs63": -25.5}, {"date": "2026-10-06", "rs63": -24.69}, {"date": "2026-10-07", "rs63": -26.33}, {"date": "2026-10-08", "rs63": -26.82}, {"date": "2026-10-09", "rs63": -24.24}, {"date": "2026-10-12", "rs63": -30.24}, {"date": "2026-10-13", "rs63": -28.38}, {"date": "2026-10-14", "rs63": -26.6}, {"date": "2026-10-15", "rs63": -27.39}, {"date": "2026-10-16", "rs63": -25.47}, {"date": "2026-10-19", "rs63": -28.52}, {"date": "2026-10-20", "rs63": -26.97}, {"date": "2026-10-21", "rs63": -28.23}, {"date": "2026-10-22", "rs63": -27.21}, {"date": "2026-10-23", "rs63": -28.2}, {"date": "2026-10-26", "rs63": -25.34}, {"date": "2026-10-27", "rs63": -21.86}, {"date": "2026-10-28", "rs63": -22.6}, {"date": "2026-10-29", "rs63": -23.38}, {"date": "2026-10-30", "rs63": -26.07}, {"date": "2026-11-02", "rs63": -27.47}, {"date": "2026-11-03", "rs63": -29.61}, {"date": "2026-11-04", "rs63": -29.56}, {"date": "2026-11-05", "rs63": -29.44}, {"date": "2026-11-06", "rs63": -29.83}, {"date": "2026-11-09", "rs63": -27.9}, {"date": "2026-11-10", "rs63": -30.02}, {"date": "2026-11-11", "rs63": -28.13}, {"date": "2026-11-12", "rs63": -32.99}, {"date": "2026-11-13", "rs63": -34.5}, {"date": "2026-11-16", "rs63": -35.18}, {"date": "2026-11-17", "rs63": -35.01}, {"date": "2026-11-18", "rs63": -36.15}, {"date": "2026-11-19", "rs63": -38.84}, {"date": "2026-11-20", "rs63": -37.84}, {"date": "2026-11-23", "rs63": -37.7}, {"date": "2026-11-24", "rs63": -38.04}, {"date": "2026-11-25", "rs63": -37.91}, {"date": "2026-11-27", "rs63": -36.23}, {"date": "2026-11-30", "rs63": -36.56}]};
+const series = {"UAE": [{"date": "2026-09-03", "score": 47.93}, {"date": "2026-09-04", "score": 36.83}, {"date": "2026-09-08", "score": 53.41}, {"date": "2026-09-09", "score": 57.44}, {"date": "2026-09-10", "score": 53.17}, {"date": "2026-09-11", "score": 65.98}, {"date": "2026-09-14", "score": 60.73}, {"date": "2026-09-15", "score": 66.71}, {"date": "2026-09-16", "score": 65.49}, {"date": "2026-09-17", "score": 58.41}, {"date": "2026-09-18", "score": 69.27}, {"date": "2026-09-21", "score": 66.22}, {"date": "2026-09-22", "score": 69.02}, {"date": "2026-09-23", "score": 70.24}, {"date": "2026-09-24", "score": 80.61}, {"date": "2026-09-25", "score": 84.63}, {"date": "2026-09-28", "score": 85.61}, {"date": "2026-09-29", "score": 83.78}, {"date": "2026-09-30", "score": 94.63}, {"date": "2026-10-01", "score": 87.44}, {"date": "2026-10-02", "score": 81.83}, {"date": "2026-10-05", "score": 82.56}, {"date": "2026-10-06", "score": 73.78}, {"date": "2026-10-07", "score": 78.05}, {"date": "2026-10-08", "score": 65.61}, {"date": "2026-10-09", "score": 71.46}, {"date": "2026-10-12", "score": 51.1}, {"date": "2026-10-13", "score": 53.05}, {"date": "2026-10-14", "score": 56.95}, {"date": "2026-10-15", "score": 56.59}, {"date": "2026-10-16", "score": 60.98}, {"date": "2026-10-19", "score": 64.51}, {"date": "2026-10-20", "score": 62.2}, {"date": "2026-10-21", "score": 61.34}, {"date": "2026-10-22", "score": 56.46}, {"date": "2026-10-23", "score": 49.15}, {"date": "2026-10-26", "score": 47.93}, {"date": "2026-10-27", "score": 66.34}, {"date": "2026-10-28", "score": 50.61}, {"date": "2026-10-29", "score": 45.37}, {"date": "2026-10-30", "score": 51.22}, {"date": "2026-11-02", "score": 58.17}, {"date": "2026-11-03", "score": 47.8}, {"date": "2026-11-04", "score": 76.71}, {"date": "2026-11-05", "score": 64.88}, {"date": "2026-11-06", "score": 71.46}, {"date": "2026-11-09", "score": 78.29}, {"date": "2026-11-10", "score": 73.9}, {"date": "2026-11-11", "score": 83.29}, {"date": "2026-11-12", "score": 95.61}, {"date": "2026-11-13", "score": 86.34}, {"date": "2026-11-16", "score": 90.61}, {"date": "2026-11-17", "score": 89.15}, {"date": "2026-11-18", "score": 85.37}, {"date": "2026-11-19", "score": 92.68}, {"date": "2026-11-20", "score": 93.9}, {"date": "2026-11-23", "score": 90.24}, {"date": "2026-11-24", "score": 93.9}, {"date": "2026-11-25", "score": 97.44}, {"date": "2026-11-27", "score": 90.61}, {"date": "2026-11-30", "score": 93.54}, {"date": "2026-12-01", "score": 96.97}, {"date": "2026-12-02", "score": 97.73}], "CIBR": [{"date": "2026-09-03", "score": 55.56}, {"date": "2026-09-04", "score": 55.74}, {"date": "2026-09-08", "score": 45.74}, {"date": "2026-09-09", "score": 55.0}, {"date": "2026-09-10", "score": 51.85}, {"date": "2026-09-11", "score": 53.7}, {"date": "2026-09-14", "score": 88.7}, {"date": "2026-09-15", "score": 87.78}, {"date": "2026-09-16", "score": 90.74}, {"date": "2026-09-17", "score": 93.7}, {"date": "2026-09-18", "score": 90.74}, {"date": "2026-09-21", "score": 96.11}, {"date": "2026-09-22", "score": 89.81}, {"date": "2026-09-23", "score": 92.96}, {"date": "2026-09-24", "score": 84.26}, {"date": "2026-09-25", "score": 83.15}, {"date": "2026-09-28", "score": 80.74}, {"date": "2026-09-29", "score": 89.63}, {"date": "2026-09-30", "score": 93.15}, {"date": "2026-10-01", "score": 90.19}, {"date": "2026-10-02", "score": 93.15}, {"date": "2026-10-05", "score": 92.78}, {"date": "2026-10-06", "score": 95.37}, {"date": "2026-10-07", "score": 85.74}, {"date": "2026-10-08", "score": 82.22}, {"date": "2026-10-09", "score": 92.59}, {"date": "2026-10-12", "score": 90.19}, {"date": "2026-10-13", "score": 87.96}, {"date": "2026-10-14", "score": 80.74}, {"date": "2026-10-15", "score": 81.85}, {"date": "2026-10-16", "score": 69.44}, {"date": "2026-10-19", "score": 60.93}, {"date": "2026-10-20", "score": 61.11}, {"date": "2026-10-21", "score": 57.41}, {"date": "2026-10-22", "score": 63.52}, {"date": "2026-10-23", "score": 80.93}, {"date": "2026-10-26", "score": 82.78}, {"date": "2026-10-27", "score": 75.56}, {"date": "2026-10-28", "score": 65.93}, {"date": "2026-10-29", "score": 67.59}, {"date": "2026-10-30", "score": 53.7}, {"date": "2026-11-02", "score": 41.85}, {"date": "2026-11-03", "score": 45.93}, {"date": "2026-11-04", "score": 29.44}, {"date": "2026-11-05", "score": 35.93}, {"date": "2026-11-06", "score": 26.3}, {"date": "2026-11-09", "score": 22.96}, {"date": "2026-11-10", "score": 26.11}, {"date": "2026-11-11", "score": 33.52}, {"date": "2026-11-12", "score": 35.19}, {"date": "2026-11-13", "score": 45.37}, {"date": "2026-11-16", "score": 34.44}, {"date": "2026-11-17", "score": 44.81}, {"date": "2026-11-18", "score": 68.33}, {"date": "2026-11-19", "score": 70.56}, {"date": "2026-11-20", "score": 59.63}, {"date": "2026-11-23", "score": 59.44}, {"date": "2026-11-24", "score": 57.22}, {"date": "2026-11-25", "score": 34.63}, {"date": "2026-11-27", "score": 50.93}, {"date": "2026-11-30", "score": 69.44}, {"date": "2026-12-01", "score": 83.54}, {"date": "2026-12-02", "score": 89.79}], "INDA": [{"date": "2026-09-03", "score": 26.22}, {"date": "2026-09-04", "score": 33.9}, {"date": "2026-09-08", "score": 31.59}, {"date": "2026-09-09", "score": 19.76}, {"date": "2026-09-10", "score": 25.12}, {"date": "2026-09-11", "score": 31.34}, {"date": "2026-09-14", "score": 30.24}, {"date": "2026-09-15", "score": 32.32}, {"date": "2026-09-16", "score": 34.39}, {"date": "2026-09-17", "score": 28.05}, {"date": "2026-09-18", "score": 35.12}, {"date": "2026-09-21", "score": 34.88}, {"date": "2026-09-22", "score": 30.98}, {"date": "2026-09-23", "score": 32.32}, {"date": "2026-09-24", "score": 32.8}, {"date": "2026-09-25", "score": 31.34}, {"date": "2026-09-28", "score": 32.93}, {"date": "2026-09-29", "score": 30.24}, {"date": "2026-09-30", "score": 27.44}, {"date": "2026-10-01", "score": 21.22}, {"date": "2026-10-02", "score": 22.2}, {"date": "2026-10-05", "score": 26.83}, {"date": "2026-10-06", "score": 36.71}, {"date": "2026-10-07", "score": 35.98}, {"date": "2026-10-08", "score": 37.93}, {"date": "2026-10-09", "score": 26.22}, {"date": "2026-10-12", "score": 34.02}, {"date": "2026-10-13", "score": 49.27}, {"date": "2026-10-14", "score": 60.24}, {"date": "2026-10-15", "score": 69.27}, {"date": "2026-10-16", "score": 57.8}, {"date": "2026-10-19", "score": 59.63}, {"date": "2026-10-20", "score": 63.41}, {"date": "2026-10-21", "score": 54.02}, {"date": "2026-10-22", "score": 63.41}, {"date": "2026-10-23", "score": 55.49}, {"date": "2026-10-26", "score": 54.39}, {"date": "2026-10-27", "score": 44.27}, {"date": "2026-10-28", "score": 44.88}, {"date": "2026-10-29", "score": 47.2}, {"date": "2026-10-30", "score": 53.9}, {"date": "2026-11-02", "score": 66.83}, {"date": "2026-11-03", "score": 68.29}, {"date": "2026-11-04", "score": 76.28}, {"date": "2026-11-05", "score": 84.94}, {"date": "2026-11-06", "score": 84.09}, {"date": "2026-11-09", "score": 75.55}, {"date": "2026-11-10", "score": 74.33}, {"date": "2026-11-11", "score": 78.48}, {"date": "2026-11-12", "score": 73.6}, {"date": "2026-11-13", "score": 89.09}, {"date": "2026-11-16", "score": 85.06}, {"date": "2026-11-17", "score": 89.45}, {"date": "2026-11-18", "score": 84.45}, {"date": "2026-11-19", "score": 82.62}, {"date": "2026-11-20", "score": 88.6}, {"date": "2026-11-23", "score": 92.99}, {"date": "2026-11-24", "score": 85.3}, {"date": "2026-11-25", "score": 95.06}, {"date": "2026-11-27", "score": 93.84}, {"date": "2026-11-30", "score": 87.5}, {"date": "2026-12-01", "score": 84.62}, {"date": "2026-12-02", "score": 88.56}], "KXI": [{"date": "2026-09-01", "score": 69.0}, {"date": "2026-09-02", "score": 56.5}, {"date": "2026-09-03", "score": 58.0}, {"date": "2026-09-04", "score": 44.0}, {"date": "2026-09-08", "score": 52.5}, {"date": "2026-09-09", "score": 36.0}, {"date": "2026-09-10", "score": 39.0}, {"date": "2026-09-11", "score": 33.5}, {"date": "2026-09-14", "score": 45.5}, {"date": "2026-09-15", "score": 58.0}, {"date": "2026-09-16", "score": 48.5}, {"date": "2026-09-17", "score": 43.5}, {"date": "2026-09-18", "score": 46.5}, {"date": "2026-09-21", "score": 43.0}, {"date": "2026-09-22", "score": 31.0}, {"date": "2026-09-23", "score": 39.5}, {"date": "2026-09-24", "score": 44.5}, {"date": "2026-09-25", "score": 43.5}, {"date": "2026-09-28", "score": 44.5}, {"date": "2026-09-29", "score": 43.5}, {"date": "2026-09-30", "score": 41.5}, {"date": "2026-10-01", "score": 35.5}, {"date": "2026-10-02", "score": 42.0}, {"date": "2026-10-05", "score": 34.0}, {"date": "2026-10-06", "score": 36.0}, {"date": "2026-10-07", "score": 49.0}, {"date": "2026-10-08", "score": 49.5}, {"date": "2026-10-09", "score": 53.5}, {"date": "2026-10-12", "score": 69.0}, {"date": "2026-10-13", "score": 61.5}, {"date": "2026-10-14", "score": 70.5}, {"date": "2026-10-15", "score": 66.0}, {"date": "2026-10-16", "score": 76.0}, {"date": "2026-10-19", "score": 76.5}, {"date": "2026-10-20", "score": 79.5}, {"date": "2026-10-21", "score": 78.0}, {"date": "2026-10-22", "score": 86.5}, {"date": "2026-10-23", "score": 79.5}, {"date": "2026-10-26", "score": 77.0}, {"date": "2026-10-27", "score": 82.5}, {"date": "2026-10-28", "score": 73.0}, {"date": "2026-10-29", "score": 72.0}, {"date": "2026-10-30", "score": 72.5}, {"date": "2026-11-02", "score": 80.5}, {"date": "2026-11-03", "score": 83.0}, {"date": "2026-11-04", "score": 81.0}, {"date": "2026-11-05", "score": 83.0}, {"date": "2026-11-06", "score": 87.5}, {"date": "2026-11-09", "score": 89.5}, {"date": "2026-11-10", "score": 83.5}, {"date": "2026-11-11", "score": 76.5}, {"date": "2026-11-12", "score": 72.5}, {"date": "2026-11-13", "score": 81.5}, {"date": "2026-11-16", "score": 70.0}, {"date": "2026-11-17", "score": 81.0}, {"date": "2026-11-18", "score": 84.5}, {"date": "2026-11-19", "score": 80.5}, {"date": "2026-11-20", "score": 91.5}, {"date": "2026-11-23", "score": 77.0}, {"date": "2026-11-24", "score": 86.5}, {"date": "2026-11-25", "score": 97.0}, {"date": "2026-11-27", "score": 93.0}, {"date": "2026-11-30", "score": 88.5}], "XLP": [{"date": "2026-09-03", "score": 67.27}, {"date": "2026-09-04", "score": 64.55}, {"date": "2026-09-08", "score": 58.64}, {"date": "2026-09-09", "score": 53.64}, {"date": "2026-09-10", "score": 46.82}, {"date": "2026-09-11", "score": 48.18}, {"date": "2026-09-14", "score": 51.82}, {"date": "2026-09-15", "score": 65.0}, {"date": "2026-09-16", "score": 44.55}, {"date": "2026-09-17", "score": 40.0}, {"date": "2026-09-18", "score": 42.73}, {"date": "2026-09-21", "score": 35.0}, {"date": "2026-09-22", "score": 45.0}, {"date": "2026-09-23", "score": 40.91}, {"date": "2026-09-24", "score": 43.18}, {"date": "2026-09-25", "score": 39.55}, {"date": "2026-09-28", "score": 52.27}, {"date": "2026-09-29", "score": 55.45}, {"date": "2026-09-30", "score": 41.82}, {"date": "2026-10-01", "score": 35.45}, {"date": "2026-10-02", "score": 41.82}, {"date": "2026-10-05", "score": 39.55}, {"date": "2026-10-06", "score": 50.91}, {"date": "2026-10-07", "score": 45.0}, {"date": "2026-10-08", "score": 67.27}, {"date": "2026-10-09", "score": 64.55}, {"date": "2026-10-12", "score": 75.0}, {"date": "2026-10-13", "score": 66.82}, {"date": "2026-10-14", "score": 79.55}, {"date": "2026-10-15", "score": 80.91}, {"date": "2026-10-16", "score": 84.55}, {"date": "2026-10-19", "score": 90.0}, {"date": "2026-10-20", "score": 85.91}, {"date": "2026-10-21", "score": 70.45}, {"date": "2026-10-22", "score": 90.0}, {"date": "2026-10-23", "score": 80.91}, {"date": "2026-10-26", "score": 71.82}, {"date": "2026-10-27", "score": 66.82}, {"date": "2026-10-28", "score": 70.0}, {"date": "2026-10-29", "score": 73.18}, {"date": "2026-10-30", "score": 74.09}, {"date": "2026-11-02", "score": 80.91}, {"date": "2026-11-03", "score": 78.64}, {"date": "2026-11-04", "score": 71.36}, {"date": "2026-11-05", "score": 78.18}, {"date": "2026-11-06", "score": 81.82}, {"date": "2026-11-09", "score": 66.36}, {"date": "2026-11-10", "score": 70.91}, {"date": "2026-11-11", "score": 71.36}, {"date": "2026-11-12", "score": 69.09}, {"date": "2026-11-13", "score": 80.0}, {"date": "2026-11-16", "score": 76.36}, {"date": "2026-11-17", "score": 83.18}, {"date": "2026-11-18", "score": 89.55}, {"date": "2026-11-19", "score": 80.45}, {"date": "2026-11-20", "score": 92.27}, {"date": "2026-11-23", "score": 88.64}, {"date": "2026-11-24", "score": 92.27}, {"date": "2026-11-25", "score": 86.82}, {"date": "2026-11-27", "score": 85.91}, {"date": "2026-11-30", "score": 86.36}, {"date": "2026-12-01", "score": 72.27}, {"date": "2026-12-02", "score": 87.27}], "XBI": [{"date": "2026-09-03", "score": 80.37}, {"date": "2026-09-04", "score": 80.19}, {"date": "2026-09-08", "score": 91.11}, {"date": "2026-09-09", "score": 81.11}, {"date": "2026-09-10", "score": 84.63}, {"date": "2026-09-11", "score": 87.22}, {"date": "2026-09-14", "score": 71.48}, {"date": "2026-09-15", "score": 68.15}, {"date": "2026-09-16", "score": 66.67}, {"date": "2026-09-17", "score": 68.7}, {"date": "2026-09-18", "score": 69.07}, {"date": "2026-09-21", "score": 69.26}, {"date": "2026-09-22", "score": 76.3}, {"date": "2026-09-23", "score": 61.48}, {"date": "2026-09-24", "score": 62.59}, {"date": "2026-09-25", "score": 50.19}, {"date": "2026-09-28", "score": 63.52}, {"date": "2026-09-29", "score": 68.15}, {"date": "2026-09-30", "score": 66.85}, {"date": "2026-10-01", "score": 52.04}, {"date": "2026-10-02", "score": 50.93}, {"date": "2026-10-05", "score": 49.63}, {"date": "2026-10-06", "score": 39.63}, {"date": "2026-10-07", "score": 37.78}, {"date": "2026-10-08", "score": 44.63}, {"date": "2026-10-09", "score": 62.59}, {"date": "2026-10-12", "score": 42.59}, {"date": "2026-10-13", "score": 37.41}, {"date": "2026-10-14", "score": 39.63}, {"date": "2026-10-15", "score": 39.07}, {"date": "2026-10-16", "score": 30.37}, {"date": "2026-10-19", "score": 42.59}, {"date": "2026-10-20", "score": 51.11}, {"date": "2026-10-21", "score": 46.11}, {"date": "2026-10-22", "score": 44.44}, {"date": "2026-10-23", "score": 40.56}, {"date": "2026-10-26", "score": 36.11}, {"date": "2026-10-27", "score": 47.96}, {"date": "2026-10-28", "score": 51.11}, {"date": "2026-10-29", "score": 60.93}, {"date": "2026-10-30", "score": 52.41}, {"date": "2026-11-02", "score": 40.93}, {"date": "2026-11-03", "score": 50.93}, {"date": "2026-11-04", "score": 61.48}, {"date": "2026-11-05", "score": 48.52}, {"date": "2026-11-06", "score": 57.22}, {"date": "2026-11-09", "score": 59.26}, {"date": "2026-11-10", "score": 60.93}, {"date": "2026-11-11", "score": 66.11}, {"date": "2026-11-12", "score": 59.63}, {"date": "2026-11-13", "score": 62.04}, {"date": "2026-11-16", "score": 55.0}, {"date": "2026-11-17", "score": 41.48}, {"date": "2026-11-18", "score": 33.7}, {"date": "2026-11-19", "score": 50.37}, {"date": "2026-11-20", "score": 38.15}, {"date": "2026-11-23", "score": 47.04}, {"date": "2026-11-24", "score": 75.56}, {"date": "2026-11-25", "score": 69.81}, {"date": "2026-11-27", "score": 77.96}, {"date": "2026-11-30", "score": 77.41}, {"date": "2026-12-01", "score": 75.42}, {"date": "2026-12-02", "score": 85.0}], "IHF": [{"date": "2026-09-03", "score": 75.37}, {"date": "2026-09-04", "score": 71.11}, {"date": "2026-09-08", "score": 73.89}, {"date": "2026-09-09", "score": 69.44}, {"date": "2026-09-10", "score": 60.19}, {"date": "2026-09-11", "score": 61.11}, {"date": "2026-09-14", "score": 72.78}, {"date": "2026-09-15", "score": 82.41}, {"date": "2026-09-16", "score": 64.26}, {"date": "2026-09-17", "score": 60.74}, {"date": "2026-09-18", "score": 58.15}, {"date": "2026-09-21", "score": 60.37}, {"date": "2026-09-22", "score": 61.48}, {"date": "2026-09-23", "score": 56.85}, {"date": "2026-09-24", "score": 57.22}, {"date": "2026-09-25", "score": 75.74}, {"date": "2026-09-28", "score": 74.44}, {"date": "2026-09-29", "score": 60.93}, {"date": "2026-09-30", "score": 50.37}, {"date": "2026-10-01", "score": 50.37}, {"date": "2026-10-02", "score": 51.85}, {"date": "2026-10-05", "score": 70.19}, {"date": "2026-10-06", "score": 65.37}, {"date": "2026-10-07", "score": 56.67}, {"date": "2026-10-08", "score": 66.11}, {"date": "2026-10-09", "score": 67.41}, {"date": "2026-10-12", "score": 74.81}, {"date": "2026-10-13", "score": 74.81}, {"date": "2026-10-14", "score": 73.7}, {"date": "2026-10-15", "score": 84.81}, {"date": "2026-10-16", "score": 79.81}, {"date": "2026-10-19", "score": 71.85}, {"date": "2026-10-20", "score": 68.89}, {"date": "2026-10-21", "score": 72.41}, {"date": "2026-10-22", "score": 85.19}, {"date": "2026-10-23", "score": 67.78}, {"date": "2026-10-26", "score": 81.67}, {"date": "2026-10-27", "score": 77.59}, {"date": "2026-10-28", "score": 70.19}, {"date": "2026-10-29", "score": 72.04}, {"date": "2026-10-30", "score": 65.74}, {"date": "2026-11-02", "score": 72.59}, {"date": "2026-11-03", "score": 80.74}, {"date": "2026-11-04", "score": 72.78}, {"date": "2026-11-05", "score": 79.07}, {"date": "2026-11-06", "score": 78.33}, {"date": "2026-11-09", "score": 67.04}, {"date": "2026-11-10", "score": 63.89}, {"date": "2026-11-11", "score": 67.96}, {"date": "2026-11-12", "score": 61.11}, {"date": "2026-11-13", "score": 62.96}, {"date": "2026-11-16", "score": 68.89}, {"date": "2026-11-17", "score": 71.67}, {"date": "2026-11-18", "score": 58.7}, {"date": "2026-11-19", "score": 46.3}, {"date": "2026-11-20", "score": 54.07}, {"date": "2026-11-23", "score": 45.74}, {"date": "2026-11-24", "score": 47.41}, {"date": "2026-11-25", "score": 55.93}, {"date": "2026-11-27", "score": 45.56}, {"date": "2026-11-30", "score": 40.74}, {"date": "2026-12-01", "score": 36.25}, {"date": "2026-12-02", "score": 28.12}], "XLK": [{"date": "2026-09-03", "score": 47.27}, {"date": "2026-09-04", "score": 65.45}, {"date": "2026-09-08", "score": 80.0}, {"date": "2026-09-09", "score": 75.0}, {"date": "2026-09-10", "score": 66.82}, {"date": "2026-09-11", "score": 79.55}, {"date": "2026-09-14", "score": 75.45}, {"date": "2026-09-15", "score": 55.0}, {"date": "2026-09-16", "score": 80.0}, {"date": "2026-09-17", "score": 89.09}, {"date": "2026-09-18", "score": 79.55}, {"date": "2026-09-21", "score": 89.09}, {"date": "2026-09-22", "score": 91.82}, {"date": "2026-09-23", "score": 77.27}, {"date": "2026-09-24", "score": 78.64}, {"date": "2026-09-25", "score": 86.82}, {"date": "2026-09-28", "score": 88.18}, {"date": "2026-09-29", "score": 78.64}, {"date": "2026-09-30", "score": 88.18}, {"date": "2026-10-01", "score": 92.27}, {"date": "2026-10-02", "score": 95.91}, {"date": "2026-10-05", "score": 88.64}, {"date": "2026-10-06", "score": 85.0}, {"date": "2026-10-07", "score": 86.82}, {"date": "2026-10-08", "score": 92.27}, {"date": "2026-10-09", "score": 86.82}, {"date": "2026-10-12", "score": 88.64}, {"date": "2026-10-13", "score": 88.64}, {"date": "2026-10-14", "score": 85.91}, {"date": "2026-10-15", "score": 77.73}, {"date": "2026-10-16", "score": 51.36}, {"date": "2026-10-19", "score": 48.18}, {"date": "2026-10-20", "score": 41.36}, {"date": "2026-10-21", "score": 46.36}, {"date": "2026-10-22", "score": 39.09}, {"date": "2026-10-23", "score": 40.0}, {"date": "2026-10-26", "score": 41.36}, {"date": "2026-10-27", "score": 52.73}, {"date": "2026-10-28", "score": 44.09}, {"date": "2026-10-29", "score": 37.27}, {"date": "2026-10-30", "score": 45.91}, {"date": "2026-11-02", "score": 28.18}, {"date": "2026-11-03", "score": 27.73}, {"date": "2026-11-04", "score": 20.91}, {"date": "2026-11-05", "score": 26.36}, {"date": "2026-11-06", "score": 28.64}, {"date": "2026-11-09", "score": 31.82}, {"date": "2026-11-10", "score": 19.09}, {"date": "2026-11-11", "score": 31.36}, {"date": "2026-11-12", "score": 30.0}, {"date": "2026-11-13", "score": 19.09}, {"date": "2026-11-16", "score": 19.09}, {"date": "2026-11-17", "score": 24.55}, {"date": "2026-11-18", "score": 20.45}, {"date": "2026-11-19", "score": 24.09}, {"date": "2026-11-20", "score": 27.73}, {"date": "2026-11-23", "score": 30.45}, {"date": "2026-11-24", "score": 22.27}, {"date": "2026-11-25", "score": 24.09}, {"date": "2026-11-27", "score": 13.18}, {"date": "2026-11-30", "score": 19.55}, {"date": "2026-12-01", "score": 19.09}, {"date": "2026-12-02", "score": 16.36}]};
+const crossAssetSeries = {"GLD": [{"date": "2026-09-03", "rs63": -2.64}, {"date": "2026-09-04", "rs63": -2.04}, {"date": "2026-09-08", "rs63": -3.27}, {"date": "2026-09-09", "rs63": -0.49}, {"date": "2026-09-10", "rs63": 1.08}, {"date": "2026-09-11", "rs63": -0.64}, {"date": "2026-09-14", "rs63": -1.21}, {"date": "2026-09-15", "rs63": -1.2}, {"date": "2026-09-16", "rs63": -2.24}, {"date": "2026-09-17", "rs63": -0.67}, {"date": "2026-09-18", "rs63": 1.37}, {"date": "2026-09-21", "rs63": -0.58}, {"date": "2026-09-22", "rs63": 0.34}, {"date": "2026-09-23", "rs63": 2.39}, {"date": "2026-09-24", "rs63": 1.28}, {"date": "2026-09-25", "rs63": -0.78}, {"date": "2026-09-28", "rs63": -1.05}, {"date": "2026-09-29", "rs63": 1.35}, {"date": "2026-09-30", "rs63": 0.25}, {"date": "2026-10-01", "rs63": -1.61}, {"date": "2026-10-02", "rs63": -3.22}, {"date": "2026-10-05", "rs63": -3.34}, {"date": "2026-10-06", "rs63": -2.69}, {"date": "2026-10-07", "rs63": -4.26}, {"date": "2026-10-08", "rs63": -2.34}, {"date": "2026-10-09", "rs63": 0.57}, {"date": "2026-10-12", "rs63": -1.06}, {"date": "2026-10-13", "rs63": -0.83}, {"date": "2026-10-14", "rs63": 0.25}, {"date": "2026-10-15", "rs63": -0.21}, {"date": "2026-10-16", "rs63": 0.81}, {"date": "2026-10-19", "rs63": -1.38}, {"date": "2026-10-20", "rs63": -3.54}, {"date": "2026-10-21", "rs63": -2.99}, {"date": "2026-10-22", "rs63": -4.42}, {"date": "2026-10-23", "rs63": -5.22}, {"date": "2026-10-26", "rs63": -3.98}, {"date": "2026-10-27", "rs63": -5.45}, {"date": "2026-10-28", "rs63": -5.35}, {"date": "2026-10-29", "rs63": -4.04}, {"date": "2026-10-30", "rs63": -4.28}, {"date": "2026-11-02", "rs63": -1.09}, {"date": "2026-11-03", "rs63": -6.03}, {"date": "2026-11-04", "rs63": -4.43}, {"date": "2026-11-05", "rs63": -0.8}, {"date": "2026-11-06", "rs63": -2.81}, {"date": "2026-11-09", "rs63": -3.27}, {"date": "2026-11-10", "rs63": -6.1}, {"date": "2026-11-11", "rs63": -6.39}, {"date": "2026-11-12", "rs63": -9.37}, {"date": "2026-11-13", "rs63": -10.21}, {"date": "2026-11-16", "rs63": -8.1}, {"date": "2026-11-17", "rs63": -10.3}, {"date": "2026-11-18", "rs63": -13.83}, {"date": "2026-11-19", "rs63": -14.55}, {"date": "2026-11-20", "rs63": -14.91}, {"date": "2026-11-23", "rs63": -16.74}, {"date": "2026-11-24", "rs63": -16.81}, {"date": "2026-11-25", "rs63": -15.69}, {"date": "2026-11-27", "rs63": -13.12}, {"date": "2026-11-30", "rs63": -14.46}, {"date": "2026-12-01", "rs63": -13.93}, {"date": "2026-12-02", "rs63": -13.99}], "SLV": [{"date": "2026-09-03", "rs63": -11.99}, {"date": "2026-09-04", "rs63": -7.54}, {"date": "2026-09-08", "rs63": -7.47}, {"date": "2026-09-09", "rs63": -0.81}, {"date": "2026-09-10", "rs63": -5.01}, {"date": "2026-09-11", "rs63": -8.3}, {"date": "2026-09-14", "rs63": -10.1}, {"date": "2026-09-15", "rs63": -9.96}, {"date": "2026-09-16", "rs63": -10.76}, {"date": "2026-09-17", "rs63": -5.89}, {"date": "2026-09-18", "rs63": -1.55}, {"date": "2026-09-21", "rs63": -2.95}, {"date": "2026-09-22", "rs63": 3.28}, {"date": "2026-09-23", "rs63": 7.35}, {"date": "2026-09-24", "rs63": 5.31}, {"date": "2026-09-25", "rs63": 3.05}, {"date": "2026-09-28", "rs63": 0.73}, {"date": "2026-09-29", "rs63": 1.17}, {"date": "2026-09-30", "rs63": -0.78}, {"date": "2026-10-01", "rs63": -2.83}, {"date": "2026-10-02", "rs63": -5.14}, {"date": "2026-10-05", "rs63": -2.65}, {"date": "2026-10-06", "rs63": 0.18}, {"date": "2026-10-07", "rs63": -4.24}, {"date": "2026-10-08", "rs63": -3.7}, {"date": "2026-10-09", "rs63": 0.84}, {"date": "2026-10-12", "rs63": -1.53}, {"date": "2026-10-13", "rs63": -0.88}, {"date": "2026-10-14", "rs63": -3.11}, {"date": "2026-10-15", "rs63": -1.85}, {"date": "2026-10-16", "rs63": -2.07}, {"date": "2026-10-19", "rs63": -5.59}, {"date": "2026-10-20", "rs63": -6.49}, {"date": "2026-10-21", "rs63": -4.61}, {"date": "2026-10-22", "rs63": -9.82}, {"date": "2026-10-23", "rs63": -11.03}, {"date": "2026-10-26", "rs63": -9.44}, {"date": "2026-10-27", "rs63": -10.81}, {"date": "2026-10-28", "rs63": -12.69}, {"date": "2026-10-29", "rs63": -12.95}, {"date": "2026-10-30", "rs63": -14.97}, {"date": "2026-11-02", "rs63": -13.11}, {"date": "2026-11-03", "rs63": -18.27}, {"date": "2026-11-04", "rs63": -15.58}, {"date": "2026-11-05", "rs63": -13.41}, {"date": "2026-11-06", "rs63": -16.46}, {"date": "2026-11-09", "rs63": -15.7}, {"date": "2026-11-10", "rs63": -18.62}, {"date": "2026-11-11", "rs63": -17.71}, {"date": "2026-11-12", "rs63": -20.61}, {"date": "2026-11-13", "rs63": -23.79}, {"date": "2026-11-16", "rs63": -22.86}, {"date": "2026-11-17", "rs63": -24.42}, {"date": "2026-11-18", "rs63": -29.98}, {"date": "2026-11-19", "rs63": -30.52}, {"date": "2026-11-20", "rs63": -31.14}, {"date": "2026-11-23", "rs63": -32.1}, {"date": "2026-11-24", "rs63": -34.24}, {"date": "2026-11-25", "rs63": -34.07}, {"date": "2026-11-27", "rs63": -29.26}, {"date": "2026-11-30", "rs63": -31.26}, {"date": "2026-12-01", "rs63": -29.89}, {"date": "2026-12-02", "rs63": -29.12}], "URA": [{"date": "2026-09-03", "rs63": -11.5}, {"date": "2026-09-04", "rs63": -3.04}, {"date": "2026-09-08", "rs63": -0.44}, {"date": "2026-09-09", "rs63": 2.5}, {"date": "2026-09-10", "rs63": 1.52}, {"date": "2026-09-11", "rs63": -6.76}, {"date": "2026-09-14", "rs63": -10.16}, {"date": "2026-09-15", "rs63": -13.69}, {"date": "2026-09-16", "rs63": -14.33}, {"date": "2026-09-17", "rs63": -12.57}, {"date": "2026-09-18", "rs63": -15.08}, {"date": "2026-09-21", "rs63": -12.33}, {"date": "2026-09-22", "rs63": -9.72}, {"date": "2026-09-23", "rs63": -11.08}, {"date": "2026-09-24", "rs63": -11.7}, {"date": "2026-09-25", "rs63": -12.22}, {"date": "2026-09-28", "rs63": -12.23}, {"date": "2026-09-29", "rs63": -10.96}, {"date": "2026-09-30", "rs63": -10.23}, {"date": "2026-10-01", "rs63": -11.25}, {"date": "2026-10-02", "rs63": -12.02}, {"date": "2026-10-05", "rs63": -7.62}, {"date": "2026-10-06", "rs63": -4.44}, {"date": "2026-10-07", "rs63": -9.36}, {"date": "2026-10-08", "rs63": -13.03}, {"date": "2026-10-09", "rs63": -8.65}, {"date": "2026-10-12", "rs63": -12.97}, {"date": "2026-10-13", "rs63": -11.94}, {"date": "2026-10-14", "rs63": -11.9}, {"date": "2026-10-15", "rs63": -10.83}, {"date": "2026-10-16", "rs63": -11.49}, {"date": "2026-10-19", "rs63": -15.06}, {"date": "2026-10-20", "rs63": -17.28}, {"date": "2026-10-21", "rs63": -18.56}, {"date": "2026-10-22", "rs63": -18.18}, {"date": "2026-10-23", "rs63": -18.48}, {"date": "2026-10-26", "rs63": -15.35}, {"date": "2026-10-27", "rs63": -10.2}, {"date": "2026-10-28", "rs63": -12.37}, {"date": "2026-10-29", "rs63": -11.82}, {"date": "2026-10-30", "rs63": -17.34}, {"date": "2026-11-02", "rs63": -20.25}, {"date": "2026-11-03", "rs63": -21.18}, {"date": "2026-11-04", "rs63": -24.33}, {"date": "2026-11-05", "rs63": -26.05}, {"date": "2026-11-06", "rs63": -22.48}, {"date": "2026-11-09", "rs63": -21.9}, {"date": "2026-11-10", "rs63": -23.98}, {"date": "2026-11-11", "rs63": -23.58}, {"date": "2026-11-12", "rs63": -25.74}, {"date": "2026-11-13", "rs63": -27.51}, {"date": "2026-11-16", "rs63": -26.87}, {"date": "2026-11-17", "rs63": -28.73}, {"date": "2026-11-18", "rs63": -28.88}, {"date": "2026-11-19", "rs63": -31.49}, {"date": "2026-11-20", "rs63": -31.94}, {"date": "2026-11-23", "rs63": -35.61}, {"date": "2026-11-24", "rs63": -36.62}, {"date": "2026-11-25", "rs63": -35.89}, {"date": "2026-11-27", "rs63": -30.89}, {"date": "2026-11-30", "rs63": -30.22}, {"date": "2026-12-01", "rs63": -27.87}, {"date": "2026-12-02", "rs63": -27.59}], "CPER": [{"date": "2026-09-03", "rs63": -1.93}, {"date": "2026-09-04", "rs63": 0.22}, {"date": "2026-09-08", "rs63": 1.36}, {"date": "2026-09-09", "rs63": 2.64}, {"date": "2026-09-10", "rs63": -1.24}, {"date": "2026-09-11", "rs63": -3.25}, {"date": "2026-09-14", "rs63": -6.1}, {"date": "2026-09-15", "rs63": -3.07}, {"date": "2026-09-16", "rs63": -3.18}, {"date": "2026-09-17", "rs63": -0.55}, {"date": "2026-09-18", "rs63": 1.27}, {"date": "2026-09-21", "rs63": 0.62}, {"date": "2026-09-22", "rs63": 5.33}, {"date": "2026-09-23", "rs63": 6.87}, {"date": "2026-09-24", "rs63": 5.19}, {"date": "2026-09-25", "rs63": 2.71}, {"date": "2026-09-28", "rs63": 3.0}, {"date": "2026-09-29", "rs63": 3.24}, {"date": "2026-09-30", "rs63": 4.39}, {"date": "2026-10-01", "rs63": 3.12}, {"date": "2026-10-02", "rs63": 1.74}, {"date": "2026-10-05", "rs63": 2.72}, {"date": "2026-10-06", "rs63": 3.21}, {"date": "2026-10-07", "rs63": 1.81}, {"date": "2026-10-08", "rs63": 1.1}, {"date": "2026-10-09", "rs63": 2.06}, {"date": "2026-10-12", "rs63": 1.67}, {"date": "2026-10-13", "rs63": 1.38}, {"date": "2026-10-14", "rs63": 1.43}, {"date": "2026-10-15", "rs63": -0.06}, {"date": "2026-10-16", "rs63": -0.3}, {"date": "2026-10-19", "rs63": -2.59}, {"date": "2026-10-20", "rs63": -1.88}, {"date": "2026-10-21", "rs63": -1.59}, {"date": "2026-10-22", "rs63": -3.33}, {"date": "2026-10-23", "rs63": -2.33}, {"date": "2026-10-26", "rs63": -0.8}, {"date": "2026-10-27", "rs63": -1.34}, {"date": "2026-10-28", "rs63": -1.87}, {"date": "2026-10-29", "rs63": -2.82}, {"date": "2026-10-30", "rs63": -1.63}, {"date": "2026-11-02", "rs63": 0.33}, {"date": "2026-11-03", "rs63": -3.97}, {"date": "2026-11-04", "rs63": -5.34}, {"date": "2026-11-05", "rs63": -1.39}, {"date": "2026-11-06", "rs63": -1.6}, {"date": "2026-11-09", "rs63": -2.37}, {"date": "2026-11-10", "rs63": -3.02}, {"date": "2026-11-11", "rs63": -3.24}, {"date": "2026-11-12", "rs63": -4.69}, {"date": "2026-11-13", "rs63": -6.84}, {"date": "2026-11-16", "rs63": -4.7}, {"date": "2026-11-17", "rs63": -4.11}, {"date": "2026-11-18", "rs63": -9.33}, {"date": "2026-11-19", "rs63": -9.3}, {"date": "2026-11-20", "rs63": -8.42}, {"date": "2026-11-23", "rs63": -11.59}, {"date": "2026-11-24", "rs63": -12.93}, {"date": "2026-11-25", "rs63": -11.86}, {"date": "2026-11-27", "rs63": -11.06}, {"date": "2026-11-30", "rs63": -13.34}, {"date": "2026-12-01", "rs63": -12.41}, {"date": "2026-12-02", "rs63": -12.05}], "REMX": [{"date": "2026-09-03", "rs63": -24.01}, {"date": "2026-09-04", "rs63": -19.29}, {"date": "2026-09-08", "rs63": -16.11}, {"date": "2026-09-09", "rs63": -16.99}, {"date": "2026-09-10", "rs63": -19.67}, {"date": "2026-09-11", "rs63": -27.96}, {"date": "2026-09-14", "rs63": -30.67}, {"date": "2026-09-15", "rs63": -30.11}, {"date": "2026-09-16", "rs63": -30.9}, {"date": "2026-09-17", "rs63": -31.24}, {"date": "2026-09-18", "rs63": -29.98}, {"date": "2026-09-21", "rs63": -31.94}, {"date": "2026-09-22", "rs63": -28.39}, {"date": "2026-09-23", "rs63": -29.14}, {"date": "2026-09-24", "rs63": -29.71}, {"date": "2026-09-25", "rs63": -29.04}, {"date": "2026-09-28", "rs63": -28.94}, {"date": "2026-09-29", "rs63": -29.38}, {"date": "2026-09-30", "rs63": -29.21}, {"date": "2026-10-01", "rs63": -30.24}, {"date": "2026-10-02", "rs63": -28.63}, {"date": "2026-10-05", "rs63": -25.5}, {"date": "2026-10-06", "rs63": -24.69}, {"date": "2026-10-07", "rs63": -26.33}, {"date": "2026-10-08", "rs63": -26.82}, {"date": "2026-10-09", "rs63": -24.24}, {"date": "2026-10-12", "rs63": -30.24}, {"date": "2026-10-13", "rs63": -28.38}, {"date": "2026-10-14", "rs63": -26.6}, {"date": "2026-10-15", "rs63": -27.39}, {"date": "2026-10-16", "rs63": -25.47}, {"date": "2026-10-19", "rs63": -28.52}, {"date": "2026-10-20", "rs63": -26.97}, {"date": "2026-10-21", "rs63": -28.23}, {"date": "2026-10-22", "rs63": -27.21}, {"date": "2026-10-23", "rs63": -28.2}, {"date": "2026-10-26", "rs63": -25.34}, {"date": "2026-10-27", "rs63": -21.86}, {"date": "2026-10-28", "rs63": -22.6}, {"date": "2026-10-29", "rs63": -23.38}, {"date": "2026-10-30", "rs63": -26.07}, {"date": "2026-11-02", "rs63": -27.47}, {"date": "2026-11-03", "rs63": -29.61}, {"date": "2026-11-04", "rs63": -29.56}, {"date": "2026-11-05", "rs63": -29.44}, {"date": "2026-11-06", "rs63": -29.83}, {"date": "2026-11-09", "rs63": -27.9}, {"date": "2026-11-10", "rs63": -30.02}, {"date": "2026-11-11", "rs63": -28.13}, {"date": "2026-11-12", "rs63": -32.99}, {"date": "2026-11-13", "rs63": -34.5}, {"date": "2026-11-16", "rs63": -35.18}, {"date": "2026-11-17", "rs63": -35.01}, {"date": "2026-11-18", "rs63": -36.15}, {"date": "2026-11-19", "rs63": -38.84}, {"date": "2026-11-20", "rs63": -37.84}, {"date": "2026-11-23", "rs63": -37.7}, {"date": "2026-11-24", "rs63": -38.04}, {"date": "2026-11-25", "rs63": -37.91}, {"date": "2026-11-27", "rs63": -36.23}, {"date": "2026-11-30", "rs63": -36.56}, {"date": "2026-12-01", "rs63": -34.27}, {"date": "2026-12-02", "rs63": -33.21}]};
 
 function makeRelativeSparkline(points) {
   const width = 360, height = 80, pad = 7;
