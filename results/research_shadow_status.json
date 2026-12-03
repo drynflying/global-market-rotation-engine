@@ -2,21 +2,21 @@
   "status": "ok",
   "prediction": {
     "model_version": "PATH_RISK_V1_2026-08-12",
-    "market_date": "2026-12-02",
-    "eligible_rows": 91,
-    "feature_complete_rows": 91,
-    "appended_rows": 91,
+    "market_date": "2026-12-03",
+    "eligible_rows": 92,
+    "feature_complete_rows": 92,
+    "appended_rows": 92,
     "skipped_existing_rows": 0,
-    "patch6_top20_rows": 22,
-    "universal_low_trust_rows": 15,
-    "universal_veto_rows": 2,
-    "challenger_low_trust_rows": 15,
-    "challenger_veto_rows": 2
+    "patch6_top20_rows": 23,
+    "universal_low_trust_rows": 17,
+    "universal_veto_rows": 5,
+    "challenger_low_trust_rows": 17,
+    "challenger_veto_rows": 6
   },
   "outcomes": {
-    "prediction_rows": 5505,
-    "matured_21": 3406,
-    "matured_63": 1395,
+    "prediction_rows": 5597,
+    "matured_21": 3512,
+    "matured_63": 1491,
     "matured_84": 0,
     "matured_126": 0
   },
