@@ -7,7 +7,7 @@
     "status": "not_due",
     "recommendation_date": "2026-12-03",
     "week_ending_date": "2026-12-04",
-    "gate_reason": "not_weekly_capture_window",
+    "gate_reason": "friday_before_post_close_buffer",
     "action_count": 0,
     "appended_rows": 0
   },
