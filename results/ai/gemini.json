@@ -1,11 +1,193 @@
 {
   "provider": "gemini",
-  "status": "error",
-  "model": null,
-  "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "status": "success",
+  "model": "gemini-3.6-flash",
+  "error": null,
   "validation": {
-    "status": "not_run",
-    "validator_version": "v1.2.8"
+    "status": "passed",
+    "validator_version": "v1.2.8",
+    "checks": {
+      "ticker_grounding": true,
+      "confirmed_state_category_consistency": true,
+      "pair_semantics": true,
+      "language_guardrails": true,
+      "numeric_evidence": true,
+      "horizon_precision": true,
+      "mixed_horizon_disclosure": true,
+      "deterministic_conflict_coverage": true
+    },
+    "attempt_count": 1,
+    "retry_used": false
   },
-  "analysis": null
+  "analysis": {
+    "headline": "Thematic Technology, Pharmaceuticals, and Mid-Caps Lead Mid-Horizon Rotation while Financials and Broad Growth Deteriorate",
+    "market_regime": "Broad market consolidation with pronounced sub-industry dispersion; mid-cap equities and defensive themes show relative strength while broad growth, tech benchmarks, and financial sub-sectors weaken.",
+    "executive_summary": "Deterministically confirmed ETF rotation metrics highlight robust momentum in cybersecurity (CIBR, rotation score 95.56), mid-cap U.S. equities (MDY, score 97.50), and pharmaceuticals (XPH, reaching a 63-bar score high of 82.04). Emerging strength is also visible in utilities (XLU, score 76.14). Conversely, broad technology (XLK, score 23.64) and financial industries (KBE at 24.44 and IYG at 27.96, the latter reaching a 63-bar score low) remain in weakening or rotation-out states. Paired relationships demonstrate persistent structural tensions, as equal-weight RSP (70.73) and value IWD (67.29) maintain pair leadership over cap-weighted SPY and growth IWF despite both holding confirmed WEAKENING trend states.",
+    "emerging_rotations": [
+      {
+        "ticker": "CIBR",
+        "title": "Cybersecurity Signals Strong Momentum Shift",
+        "explanation": "CIBR holds a confirmed EMERGING trend state with a rotation score of 95.56 (ranking 1st of 27 in US Industry/Theme). Relative strength is strong across both horizons with signal_rs20_pct_points at 23.15 and signal_rs63_pct_points at 23.08, supported by a 5-bar score change of 44.63 and a 20-bar score change of 59.63.",
+        "confidence": "high",
+        "related_tickers": [
+          "XLK",
+          "IXN"
+        ]
+      },
+      {
+        "ticker": "XLU",
+        "title": "U.S. Utilities Enters Emerging Leadership",
+        "explanation": "XLU established a confirmed EMERGING state with a rotation score of 76.14 (ranking 1st of 11 in US Sectors). Its relative strength is aligned across horizons with signal_rs20_pct_points at 3.23 and signal_rs63_pct_points at 9.08, accompanied by a 20-bar score change of 24.32.",
+        "confidence": "high",
+        "related_tickers": [
+          "JXI"
+        ]
+      }
+    ],
+    "accelerating_rotations": [
+      {
+        "ticker": "PEJ",
+        "title": "Leisure & Entertainment Accelerates Leadership",
+        "explanation": "PEJ maintains a confirmed ACCELERATING trend state with a rotation score of 78.33. Short-term and long-term relative strength are positive at 5.23 signal_rs20_pct_points and 12.63 signal_rs63_pct_points respectively, backed by a 5-bar score change of 8.89 and a pending PERSISTENT_LEADER raw condition (1/3 observations).",
+        "confidence": "high",
+        "related_tickers": [
+          "XLY"
+        ]
+      }
+    ],
+    "persistent_leaders": [
+      {
+        "ticker": "MDY",
+        "title": "S&P MidCap 400 Sustains Top Broad Market Leadership",
+        "explanation": "MDY holds a confirmed PERSISTENT_LEADER state at the top of cross-sectional rankings with a score of 97.50. Positive relative strength is confirmed across horizons with signal_rs20_pct_points of 3.12 and signal_rs63_pct_points of 2.63, supported by a 5-bar score change of 20.83.",
+        "confidence": "high",
+        "related_tickers": [
+          "ITOT",
+          "SPY",
+          "IWM"
+        ]
+      },
+      {
+        "ticker": "XPH",
+        "title": "Pharmaceuticals Reaches 63-Bar Score High",
+        "explanation": "XPH reached a new 63-bar score high of 82.04 in a confirmed PERSISTENT_LEADER state. Performance is supported by 12.00 signal_rs20_pct_points and 3.63 signal_rs63_pct_points, driven by a 20-bar score improvement of 51.85.",
+        "confidence": "high",
+        "related_tickers": [
+          "XLV",
+          "IHF"
+        ]
+      }
+    ],
+    "reaccelerating_rotations": [],
+    "weakening_rotations": [
+      {
+        "ticker": "XLF",
+        "title": "Financial Sector Broadly Weakens Across Horizons",
+        "explanation": "XLF holds a confirmed WEAKENING trend state with a rotation score of 36.82 after a 20-bar score deterioration of -32.27. Relative strength indicators reflect mixed and divergent horizons, as short-term relative strength is negative (signal_rs20_pct_points of -1.15) while 63-bar relative strength remains positive (signal_rs63_pct_points of 2.74).",
+        "confidence": "high",
+        "related_tickers": [
+          "IXG",
+          "KBE",
+          "KRE",
+          "IYG"
+        ]
+      },
+      {
+        "ticker": "EZA",
+        "title": "South Africa Shows Severe Short and Long Horizon Deterioration",
+        "explanation": "EZA is in a confirmed WEAKENING state with a rotation score of 22.32 following a 20-bar score decline of -45.49. Both horizons show negative relative strength with signal_rs20_pct_points at -7.78 and signal_rs63_pct_points at -5.50, carrying a pending ROTATION_OUT raw condition (1/3 observations).",
+        "confidence": "high",
+        "related_tickers": [
+          "AFK"
+        ]
+      }
+    ],
+    "rotation_out": [
+      {
+        "ticker": "ARGT",
+        "title": "Argentina Trailing at Lowest Overall Score",
+        "explanation": "ARGT resides in a confirmed ROTATION_OUT state with the dataset's lowest rotation score of 9.39. Relative strength is deeply negative across both horizons, with signal_rs20_pct_points at -6.15 and signal_rs63_pct_points at -19.53, accompanied by a 5-bar score change of -13.66.",
+        "confidence": "high",
+        "related_tickers": [
+          "ILF"
+        ]
+      },
+      {
+        "ticker": "XLK",
+        "title": "Information Technology Sector Lags Broad Market",
+        "explanation": "XLK is in a confirmed ROTATION_OUT state with a score of 23.64. Relative strength is negative across both horizons, with signal_rs20_pct_points at -0.30 and signal_rs63_pct_points at -8.80. A 5-bar score change of 10.45 reflects an unconfirmed pending raw shift to NEUTRAL (1/3 observations).",
+        "confidence": "medium",
+        "related_tickers": [
+          "CIBR",
+          "IXN"
+        ]
+      }
+    ],
+    "geographic_rotations": [
+      {
+        "ticker": "INDA",
+        "title": "India Holds Dominant Leadership in Country Equities",
+        "explanation": "INDA maintains a confirmed PERSISTENT_LEADER state with a rotation score of 85.98 (ranking 1st of 41 in ex-US Country). Relative leadership is positive across horizons with signal_rs20_pct_points of 5.42 and signal_rs63_pct_points of 14.01, maintaining a 24-bar leader zone streak.",
+        "confidence": "high",
+        "related_tickers": [
+          "AAXJ",
+          "ACWX"
+        ]
+      },
+      {
+        "ticker": "VPL",
+        "title": "Developed Pacific Region Exhibits Mixed Horizon Signals",
+        "explanation": "VPL holds a confirmed WEAKENING state with a rotation score of 70.62 (ranking 1st of 8 in ex-US Region). Relative strength across horizons is mixed and split, as 20-bar relative strength is positive (signal_rs20_pct_points of 3.21) while 63-bar relative strength is negative (signal_rs63_pct_points of -2.12). A 5-bar score change of 28.75 supports a pending EMERGING raw condition (2/3 observations).",
+        "confidence": "medium",
+        "related_tickers": [
+          "EWJ",
+          "VEA"
+        ]
+      }
+    ],
+    "pair_relationships": [
+      {
+        "ticker": "IWD",
+        "title": "Large-Cap Value Retains Pair Leadership vs Growth Despite State Weakening",
+        "explanation": "IWD maintains a confirmed PAIR_LEADING signal versus paired ticker IWF, though its relative strength indicators demonstrate mixed and divergent horizons: 20-bar relative strength and pair spread stand at -0.12 percentage points, whereas 63-bar relative strength and pair spread stand at 11.00 percentage points. IWD carries a confirmed WEAKENING trend state with a rotation score of 67.29 and a pending PAIR_MIXED raw signal (1/3 observations).",
+        "confidence": "high",
+        "related_tickers": [
+          "IWF"
+        ]
+      },
+      {
+        "ticker": "RSP",
+        "title": "Equal-Weight S&P 500 Outperforms Cap-Weight SPY Across Spreads",
+        "explanation": "RSP holds a confirmed PAIR_LEADING signal versus paired ticker SPY, supported by positive spreads across both horizons: pair_spread_20_pct_points of 2.01 and pair_spread_63_pct_points of 5.97. Despite a confirmed WEAKENING trend state (score 70.73), a 5-bar score change of 6.83 drives a pending REACCELERATING raw condition (1/3 observations).",
+        "confidence": "high",
+        "related_tickers": [
+          "SPY"
+        ]
+      }
+    ],
+    "cross_market_confirmations": [
+      "Industrial sector relative strength shows cross-market confirmation, with U.S. sector XLI (score 70.91, pending EMERGING 2/3 observations) and global sector EXI (score 70.56, pending EMERGING 2/3 observations) both setting 63-bar score highs.",
+      "Utilities sector relative strength shows cross-market alignment, supported by U.S. leader XLU (EMERGING state, score 76.14) and global benchmark JXI (score 74.72, 2.57 signal_rs20_pct_points and 10.57 signal_rs63_pct_points)."
+    ],
+    "risks_or_conflicts": [
+      "In the Health Care sector, a severe 91.3-point sector divergence exists between improver XPH (20-bar score change of 51.85) and deteriorator IHF (20-bar score change of -39.44), while broader sector benchmark XLV remains in a confirmed WEAKENING state.",
+      "Pair-state tension exists for IWD versus paired ticker IWF: IWD holds a confirmed WEAKENING trend state (rotation score 67.29) yet retains a confirmed PAIR_LEADING signal versus IWF due to a 63-bar pair spread of 11.00 percentage points, even as its short-term 20-bar pair spread turned negative (-0.12 percentage points).",
+      "Pair-state tension exists for RSP versus paired ticker SPY: RSP holds a confirmed WEAKENING trend state (rotation score 70.73) while maintaining a confirmed PAIR_LEADING signal versus SPY backed by positive relative performance spreads of 2.01 percentage points over 20 bars and 5.97 percentage points over 63 bars."
+    ],
+    "dashboard_focus_tickers": [
+      "CIBR",
+      "XPH",
+      "MDY",
+      "INDA",
+      "XLU",
+      "PEJ",
+      "XLF",
+      "IWD",
+      "RSP",
+      "VPL",
+      "ARGT",
+      "EZA"
+    ],
+    "methodology_note": "Interpretation uses Python-confirmed trend states that require 3 consecutive daily observations before a new raw condition becomes canonical. Raw conditions remain available as pending early warnings. Evidence also uses deterministic 5-bar score changes, 20- and 63-bar relative strength or pair spreads, persistence metrics, and Python-calculated attention flags including 63-bar rotation-score extrema and material cross-market conflicts. ETF volume and CMF are treated as market-participation indicators, not fund-flow data."
+  }
 }
