@@ -2,7 +2,7 @@
 
 **This report contains only predictions issued after the R4 inception date.**
 
-- Latest market date: 2026-12-03
+- Latest market date: 2026-12-04
 - Latest completed prospective anchor: 2026-11-30
 - Immutable prediction rows: 2,672
 - Immutable matured outcome rows: 668
