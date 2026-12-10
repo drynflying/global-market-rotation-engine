@@ -1,6 +1,6 @@
 {
   "research_patch": "R4",
-  "generated_at_utc": "2026-12-09T07:41:03.351370+00:00",
+  "generated_at_utc": "2026-12-10T11:16:54.339762+00:00",
   "prospective_only": true,
   "historical_reoptimization": false,
   "by_horizon": {
@@ -10,7 +10,7 @@
       "evidence_status": "EARLY",
       "ranking": {
         "ridge": {
-          "mean_ic": -0.09761127752276437,
+          "mean_ic": -0.09761127752276434,
           "ic_ci_low": null,
           "ic_ci_high": null,
           "mean_top_decile_mean_rel_return": -0.02428836006291764,
@@ -83,7 +83,7 @@
       "evidence_status": "INSUFFICIENT",
       "ranking": {
         "ridge": {
-          "mean_ic": -0.4845635750873467,
+          "mean_ic": -0.4845635750873468,
           "ic_ci_low": null,
           "ic_ci_high": null,
           "mean_top_decile_mean_rel_return": -0.0963560555752001,
