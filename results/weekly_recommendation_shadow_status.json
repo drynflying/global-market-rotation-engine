@@ -5,16 +5,16 @@
   "dashboard_effect": "none",
   "capture": {
     "status": "not_due",
-    "recommendation_date": "2026-12-09",
+    "recommendation_date": "2026-12-10",
     "week_ending_date": "2026-12-11",
-    "gate_reason": "not_weekly_capture_window",
+    "gate_reason": "friday_before_post_close_buffer",
     "action_count": 0,
     "appended_rows": 0
   },
   "outcomes": {
     "action_rows": 17,
     "matured_21": 9,
-    "matured_63": 7,
+    "matured_63": 9,
     "matured_84": 0,
     "matured_126": 0
   },
