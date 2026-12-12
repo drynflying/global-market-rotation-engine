@@ -4,15 +4,17 @@
   "shadow_only": true,
   "dashboard_effect": "none",
   "capture": {
-    "status": "not_due",
-    "recommendation_date": "2026-12-10",
-    "week_ending_date": "2026-12-11",
-    "gate_reason": "friday_before_post_close_buffer",
-    "action_count": 0,
-    "appended_rows": 0
+    "status": "recorded",
+    "recommendation_date": "2026-12-11",
+    "appended_rows": 2,
+    "action_count": 2,
+    "selectable_finalists": 5,
+    "provider": "gemini",
+    "provider_model": "gemini-3.6-flash",
+    "gate_reason": "weekend_recovery_for_friday_close"
   },
   "outcomes": {
-    "action_rows": 17,
+    "action_rows": 19,
     "matured_21": 9,
     "matured_63": 9,
     "matured_84": 0,

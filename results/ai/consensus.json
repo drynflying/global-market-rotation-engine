@@ -3,7 +3,7 @@
   "mode": "single_provider",
   "items": [
     {
-      "ticker": "XRT",
+      "ticker": "XLRE",
       "dominant_assessment": "WEAKENING",
       "agreement_count": 1,
       "provider_count": 1,
@@ -19,52 +19,8 @@
         {
           "provider": "gemini",
           "assessment": "WEAKENING",
-          "title": "Retail Industry Mixed-Horizon Weakening",
+          "title": "Real Estate Confirmed Weakening with Pending Reacceleration Warning",
           "confidence": "medium"
-        }
-      ]
-    },
-    {
-      "ticker": "XLU",
-      "dominant_assessment": "EMERGING",
-      "agreement_count": 1,
-      "provider_count": 1,
-      "agreement_ratio": 1.0,
-      "providers_mentioning": [
-        "gemini"
-      ],
-      "assessment_counts": {
-        "EMERGING": 1
-      },
-      "conflict": false,
-      "votes": [
-        {
-          "provider": "gemini",
-          "assessment": "EMERGING",
-          "title": "U.S. Utilities Sector Emerging Shift",
-          "confidence": "high"
-        }
-      ]
-    },
-    {
-      "ticker": "XLP",
-      "dominant_assessment": "PERSISTENT_LEADER",
-      "agreement_count": 1,
-      "provider_count": 1,
-      "agreement_ratio": 1.0,
-      "providers_mentioning": [
-        "gemini"
-      ],
-      "assessment_counts": {
-        "PERSISTENT_LEADER": 1
-      },
-      "conflict": false,
-      "votes": [
-        {
-          "provider": "gemini",
-          "assessment": "PERSISTENT_LEADER",
-          "title": "U.S. Consumer Staples Sustained Sector Leadership",
-          "confidence": "high"
         }
       ]
     },
@@ -85,29 +41,7 @@
         {
           "provider": "gemini",
           "assessment": "ROTATION_OUT",
-          "title": "U.S. Information Technology Sector Rotation Out",
-          "confidence": "high"
-        }
-      ]
-    },
-    {
-      "ticker": "XLF",
-      "dominant_assessment": "WEAKENING",
-      "agreement_count": 1,
-      "provider_count": 1,
-      "agreement_ratio": 1.0,
-      "providers_mentioning": [
-        "gemini"
-      ],
-      "assessment_counts": {
-        "WEAKENING": 1
-      },
-      "conflict": false,
-      "votes": [
-        {
-          "provider": "gemini",
-          "assessment": "WEAKENING",
-          "title": "U.S. Financials Broad Score Deterioration",
+          "title": "Information Technology Sustains Rotation Out Trend",
           "confidence": "high"
         }
       ]
@@ -129,8 +63,8 @@
         {
           "provider": "gemini",
           "assessment": "EMERGING",
-          "title": "U.S. Communication Services Emerging Momentum",
-          "confidence": "medium"
+          "title": "Communication Services Confirms Emerging Trend",
+          "confidence": "high"
         }
       ]
     },
@@ -151,14 +85,14 @@
         {
           "provider": "gemini",
           "assessment": "EMERGING",
-          "title": "Developed Pacific Emerging Relative Improvement",
+          "title": "Developed Pacific Displays Emerging Trend with Horizon Divergence",
           "confidence": "medium"
         }
       ]
     },
     {
-      "ticker": "SMH",
-      "dominant_assessment": "ROTATION_OUT",
+      "ticker": "UAE",
+      "dominant_assessment": "PERSISTENT_LEADER",
       "agreement_count": 1,
       "provider_count": 1,
       "agreement_ratio": 1.0,
@@ -166,21 +100,21 @@
         "gemini"
       ],
       "assessment_counts": {
-        "ROTATION_OUT": 1
+        "PERSISTENT_LEADER": 1
       },
       "conflict": false,
       "votes": [
         {
           "provider": "gemini",
-          "assessment": "ROTATION_OUT",
-          "title": "Semiconductors Broad Relative Downtrend",
+          "assessment": "PERSISTENT_LEADER",
+          "title": "United Arab Emirates Retains Global Country Leadership",
           "confidence": "high"
         }
       ]
     },
     {
-      "ticker": "IYZ",
-      "dominant_assessment": "EMERGING",
+      "ticker": "RSP",
+      "dominant_assessment": "REACCELERATING",
       "agreement_count": 1,
       "provider_count": 1,
       "agreement_ratio": 1.0,
@@ -188,15 +122,59 @@
         "gemini"
       ],
       "assessment_counts": {
-        "EMERGING": 1
+        "REACCELERATING": 1
       },
       "conflict": false,
       "votes": [
         {
           "provider": "gemini",
-          "assessment": "EMERGING",
-          "title": "Telecommunications Industry Emerging Score Gain",
+          "assessment": "REACCELERATING",
+          "title": "Equal-Weight S&P 500 Holds Reaccelerating Status vs Cap-Weight",
           "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "ticker": "REET",
+      "dominant_assessment": "PAIR",
+      "agreement_count": 1,
+      "provider_count": 1,
+      "agreement_ratio": 1.0,
+      "providers_mentioning": [
+        "gemini"
+      ],
+      "assessment_counts": {
+        "PAIR": 1
+      },
+      "conflict": false,
+      "votes": [
+        {
+          "provider": "gemini",
+          "assessment": "PAIR",
+          "title": "Global REITs Lag US Real Estate in Direct Pair Spread",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "ticker": "PEJ",
+      "dominant_assessment": "PERSISTENT_LEADER",
+      "agreement_count": 1,
+      "provider_count": 1,
+      "agreement_ratio": 1.0,
+      "providers_mentioning": [
+        "gemini"
+      ],
+      "assessment_counts": {
+        "PERSISTENT_LEADER": 1
+      },
+      "conflict": false,
+      "votes": [
+        {
+          "provider": "gemini",
+          "assessment": "PERSISTENT_LEADER",
+          "title": "Leisure & Entertainment Reaches 63-Bar Score High",
+          "confidence": "high"
         }
       ]
     },
@@ -217,13 +195,57 @@
         {
           "provider": "gemini",
           "assessment": "PAIR",
-          "title": "Value Outperforming Growth Spread",
+          "title": "US Large Value Leads Growth Pair Spread Despite Cross-Sectional Weakening State",
           "confidence": "high"
         }
       ]
     },
     {
-      "ticker": "EWG",
+      "ticker": "ITA",
+      "dominant_assessment": "EMERGING",
+      "agreement_count": 1,
+      "provider_count": 1,
+      "agreement_ratio": 1.0,
+      "providers_mentioning": [
+        "gemini"
+      ],
+      "assessment_counts": {
+        "EMERGING": 1
+      },
+      "conflict": false,
+      "votes": [
+        {
+          "provider": "gemini",
+          "assessment": "EMERGING",
+          "title": "Aerospace & Defense Achieves 63-Bar Score High",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "ticker": "INDA",
+      "dominant_assessment": "GEOGRAPHIC",
+      "agreement_count": 1,
+      "provider_count": 1,
+      "agreement_ratio": 1.0,
+      "providers_mentioning": [
+        "gemini"
+      ],
+      "assessment_counts": {
+        "GEOGRAPHIC": 1
+      },
+      "conflict": false,
+      "votes": [
+        {
+          "provider": "gemini",
+          "assessment": "GEOGRAPHIC",
+          "title": "India Shows Strong Persistent Leadership in Emerging Asia",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "ticker": "EWW",
       "dominant_assessment": "WEAKENING",
       "agreement_count": 1,
       "provider_count": 1,
@@ -239,13 +261,13 @@
         {
           "provider": "gemini",
           "assessment": "WEAKENING",
-          "title": "Germany Mixed-Horizon Score Reduction",
-          "confidence": "medium"
+          "title": "Mexico Touches 63-Bar Score Low in Weakening Trend",
+          "confidence": "high"
         }
       ]
     },
     {
-      "ticker": "EFNL",
+      "ticker": "EWT",
       "dominant_assessment": "ROTATION_OUT",
       "agreement_count": 1,
       "provider_count": 1,
@@ -261,8 +283,30 @@
         {
           "provider": "gemini",
           "assessment": "ROTATION_OUT",
-          "title": "Finland Multihorizon Underperformance and Score Low",
+          "title": "Taiwan Records 63-Bar Score Low in Rotation Out State",
           "confidence": "high"
+        }
+      ]
+    },
+    {
+      "ticker": "ECH",
+      "dominant_assessment": "GEOGRAPHIC",
+      "agreement_count": 1,
+      "provider_count": 1,
+      "agreement_ratio": 1.0,
+      "providers_mentioning": [
+        "gemini"
+      ],
+      "assessment_counts": {
+        "GEOGRAPHIC": 1
+      },
+      "conflict": false,
+      "votes": [
+        {
+          "provider": "gemini",
+          "assessment": "GEOGRAPHIC",
+          "title": "Chile Reaches 63-Bar Score High Amid Horizon Split",
+          "confidence": "medium"
         }
       ]
     },
@@ -283,94 +327,7 @@
         {
           "provider": "gemini",
           "assessment": "PERSISTENT_LEADER",
-          "title": "Cybersecurity High-Level Score Softening",
-          "confidence": "high"
-        }
-      ]
-    },
-    {
-      "ticker": "VGK",
-      "dominant_assessment": "PERSISTENT_LEADER",
-      "agreement_count": 1,
-      "provider_count": 1,
-      "agreement_ratio": 1.0,
-      "providers_mentioning": [
-        "gemini"
-      ],
-      "assessment_counts": {
-        "PERSISTENT_LEADER": 1,
-        "GEOGRAPHIC": 1
-      },
-      "conflict": true,
-      "votes": [
-        {
-          "provider": "gemini",
-          "assessment": "PERSISTENT_LEADER",
-          "title": "Developed Europe Regional Leadership",
-          "confidence": "high"
-        },
-        {
-          "provider": "gemini",
-          "assessment": "GEOGRAPHIC",
-          "title": "Developed Europe Region Outperforming Broad Benchmarks",
-          "confidence": "high"
-        }
-      ]
-    },
-    {
-      "ticker": "RSP",
-      "dominant_assessment": "REACCELERATING",
-      "agreement_count": 1,
-      "provider_count": 1,
-      "agreement_ratio": 1.0,
-      "providers_mentioning": [
-        "gemini"
-      ],
-      "assessment_counts": {
-        "REACCELERATING": 1,
-        "PAIR": 1
-      },
-      "conflict": true,
-      "votes": [
-        {
-          "provider": "gemini",
-          "assessment": "REACCELERATING",
-          "title": "Equal Weight S&P 500 Confirmed Reacceleration",
-          "confidence": "medium"
-        },
-        {
-          "provider": "gemini",
-          "assessment": "PAIR",
-          "title": "Equal Weight Outperforming Cap Weight Benchmark",
-          "confidence": "high"
-        }
-      ]
-    },
-    {
-      "ticker": "INDA",
-      "dominant_assessment": "PERSISTENT_LEADER",
-      "agreement_count": 1,
-      "provider_count": 1,
-      "agreement_ratio": 1.0,
-      "providers_mentioning": [
-        "gemini"
-      ],
-      "assessment_counts": {
-        "PERSISTENT_LEADER": 1,
-        "GEOGRAPHIC": 1
-      },
-      "conflict": true,
-      "votes": [
-        {
-          "provider": "gemini",
-          "assessment": "PERSISTENT_LEADER",
-          "title": "India Maintains Top Country Group Rank",
-          "confidence": "high"
-        },
-        {
-          "provider": "gemini",
-          "assessment": "GEOGRAPHIC",
-          "title": "India Emerging Market Leadership Shift",
+          "title": "Cybersecurity Maintains Strong Long-Horizon Leadership",
           "confidence": "high"
         }
       ]
