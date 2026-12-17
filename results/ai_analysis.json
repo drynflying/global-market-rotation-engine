@@ -1,270 +1,707 @@
 {
-  "headline": "Quantitative rotation dashboard",
-  "market_regime": "AI interpretation unavailable",
-  "executive_summary": "The quantitative dashboard remains available using deterministic rotation calculations. AI interpretation was withheld because no requested provider produced output that passed the required grounding checks. The underlying quantitative calculations are unaffected.",
+  "headline": "ETF Rotation Analysis: Tech Sub-sectors and Emerging Markets Gains Contrast Broad Sector Weakness and Energy Extrema",
+  "market_regime": "Selective Leadership in Communication Services and Niche Themes Amid Broad Sector and Geographic Weakening",
+  "executive_summary": "The rotation analysis shows strong leadership concentration in specific thematic areas, notably Cybersecurity (CIBR, score 86.11) and Communication Services (IYZ, score 83.61; XLC, score 73.64). Concurrently, cyclical sectors such as Energy face severe pressure, with XLE dropping to a 63-bar score low of 10.45. Geographic performance is split, led by Middle Eastern country funds like UAE (score 91.83), while broad foreign benchmark EFA displays a confirmed WEAKENING state (score 50.0). Important sector divergences exist within Industrials and Health Care, alongside style tensions between equal-weight and cap-weight US equities.",
   "emerging_rotations": [
     {
       "ticker": "IYZ",
-      "title": "Emerging: Telecommunications",
-      "explanation": "Confirmed deterministic trend EMERGING; rotation score 69.62; 5-bar score change -0.29; 20-bar score change 49.43.",
-      "confidence": "medium",
+      "title": "Telecommunications Shows Strong Emerging Momentum",
+      "explanation": "IYZ holds a confirmed EMERGING trend state with a rotation score of 83.61, marking its 63-bar score high. It experienced a 5-bar score change of 6.85 and a 20-bar score change of 57.5, supported by positive 20-bar relative strength of 14.55 percentage points and 63-bar relative strength of 8.21 percentage points.",
+      "confidence": "high",
       "related_tickers": [
-        "SPY",
         "XLC"
       ]
     },
     {
-      "ticker": "ECH",
-      "title": "Emerging: Chile",
-      "explanation": "Confirmed deterministic trend EMERGING; rotation score 66.81; 5-bar score change 26.07; 20-bar score change 37.42.",
-      "confidence": "medium",
-      "related_tickers": [
-        "ACWX",
-        "ILF"
-      ]
-    },
-    {
       "ticker": "XLC",
-      "title": "Emerging: Communication Services",
-      "explanation": "Confirmed deterministic trend EMERGING; rotation score 56.36; 5-bar score change -19.32; 20-bar score change 35.0. Current raw condition NEUTRAL is pending 2/3 observations.",
-      "confidence": "medium",
+      "title": "Communication Services Confirms Emerging Sector Rotation",
+      "explanation": "XLC carries a confirmed EMERGING trend state with a rotation score of 73.64, ranking 1st in the US Sector group. It recorded a 20-bar score change of 46.82 and a 5-bar score change of 5.23, backed by a 20-bar relative strength of 8.32 percentage points and a 63-bar relative strength of 5.65 percentage points.",
+      "confidence": "high",
       "related_tickers": [
-        "SPY",
+        "IYZ",
         "IXP"
-      ]
-    },
-    {
-      "ticker": "VPL",
-      "title": "Emerging: Developed Pacific incl. Japan",
-      "explanation": "Confirmed deterministic trend EMERGING; rotation score 60.83; 5-bar score change -19.79; 20-bar score change 8.33. Current raw condition NEUTRAL is pending 2/3 observations.",
-      "confidence": "medium",
-      "related_tickers": [
-        "ACWX",
-        "VEA"
       ]
     }
   ],
   "accelerating_rotations": [
     {
       "ticker": "XLRE",
-      "title": "Accelerating: Real Estate",
-      "explanation": "Confirmed deterministic trend ACCELERATING; rotation score 75.0; 5-bar score change 15.68; 20-bar score change 12.5. Current raw condition PERSISTENT_LEADER is pending 1/3 observations.",
-      "confidence": "medium",
+      "title": "US Real Estate Holds Accelerating Trend State",
+      "explanation": "XLRE exhibits a confirmed ACCELERATING state with a rotation score of 69.55, ranking 2nd in the US Sector group. It reflects a 5-bar score change of 3.41 and a 20-bar score change of 10.23, with aligned 20-bar relative strength of 5.34 percentage points and 63-bar relative strength of 11.25 percentage points.",
+      "confidence": "high",
       "related_tickers": [
-        "SPY",
-        "REET"
+        "REET",
+        "REZ"
       ]
     }
   ],
   "persistent_leaders": [
     {
-      "ticker": "PEJ",
-      "title": "Persistent leader: Leisure & Entertainment",
-      "explanation": "Confirmed deterministic trend PERSISTENT_LEADER; rotation score 94.26; 5-bar score change 15.93; 20-bar score change 34.63.",
-      "confidence": "medium",
-      "related_tickers": [
-        "SPY",
-        "XLY"
-      ]
-    },
-    {
-      "ticker": "QAT",
-      "title": "Persistent leader: Qatar",
-      "explanation": "Confirmed deterministic trend PERSISTENT_LEADER; rotation score 89.44; 5-bar score change 0.85; 20-bar score change 23.16.",
-      "confidence": "medium",
-      "related_tickers": [
-        "ACWX",
-        "EEM"
-      ]
-    },
-    {
       "ticker": "UAE",
-      "title": "Persistent leader: United Arab Emirates",
-      "explanation": "Confirmed deterministic trend PERSISTENT_LEADER; rotation score 89.44; 5-bar score change 5.42; 20-bar score change -1.17.",
-      "confidence": "medium",
+      "title": "UAE Maintains Top Global Persistent Leadership",
+      "explanation": "UAE holds a confirmed PERSISTENT_LEADER state with an age of 22 bars and a group-leading rotation score of 91.83. Its momentum is backed by a 20-bar score change of 2.68, alongside strong 20-bar relative strength of 15.13 percentage points and 63-bar relative strength of 26.95 percentage points.",
+      "confidence": "high",
       "related_tickers": [
-        "ACWX",
-        "EEM"
+        "QAT",
+        "INDA"
       ]
     },
     {
-      "ticker": "INDA",
-      "title": "Persistent leader: India",
-      "explanation": "Confirmed deterministic trend PERSISTENT_LEADER; rotation score 87.22; 5-bar score change -4.97; 20-bar score change 2.16.",
-      "confidence": "medium",
+      "ticker": "CIBR",
+      "title": "Cybersecurity Sustains Persistent Leadership Position",
+      "explanation": "CIBR maintains a confirmed PERSISTENT_LEADER state with a rotation score of 86.11, ranking 1st in the US Industry/Theme group. It shows a significant 20-bar score change of 41.3 and a flat 5-bar score change of 0.0, driven by a 20-bar relative strength of 23.32 percentage points and 63-bar relative strength of 15.29 percentage points.",
+      "confidence": "high",
       "related_tickers": [
-        "ACWX",
-        "AAXJ"
+        "XLK"
       ]
     },
     {
-      "ticker": "REZ",
-      "title": "Persistent leader: Residential & Multisector Real Estate",
-      "explanation": "Confirmed deterministic trend PERSISTENT_LEADER; rotation score 86.15; 5-bar score change 15.97; 20-bar score change 3.93. Current raw condition ACCELERATING is pending 2/3 observations.",
-      "confidence": "medium",
+      "ticker": "JXI",
+      "title": "Global Utilities Retains Persistent Leadership",
+      "explanation": "JXI carries a confirmed PERSISTENT_LEADER state with a score of 77.0, ranking 1st in the Global Sector group. It achieved a 5-bar score change of 9.0 and a 20-bar score change of 5.5, supported by 20-bar relative strength of 1.74 percentage points and 63-bar relative strength of 9.84 percentage points.",
+      "confidence": "high",
       "related_tickers": [
-        "SPY",
-        "XLRE"
+        "XLU"
       ]
     }
   ],
   "reaccelerating_rotations": [],
   "weakening_rotations": [
     {
-      "ticker": "IYG",
-      "title": "Weakening: Financial Services",
-      "explanation": "Confirmed deterministic trend WEAKENING; rotation score 29.81; 5-bar score change -6.67; 20-bar score change -45.56.",
+      "ticker": "VGK",
+      "title": "Developed Europe Confirms Weakening State with Divergent Horizons",
+      "explanation": "VGK holds a confirmed WEAKENING state with a rotation score of 73.75, declining via a 5-bar score change of -4.38 and a 20-bar score change of -6.88. Relative strength evidence is divergent across horizons, with a negative 20-bar relative strength of -1.14 percentage points contrasting with a positive 63-bar relative strength of 3.33 percentage points.",
       "confidence": "medium",
       "related_tickers": [
-        "SPY",
-        "XLF"
-      ]
-    },
-    {
-      "ticker": "IHF",
-      "title": "Weakening: Health Care Providers",
-      "explanation": "Confirmed deterministic trend WEAKENING; rotation score 25.58; 5-bar score change -9.98; 20-bar score change -43.31.",
-      "confidence": "medium",
-      "related_tickers": [
-        "SPY",
-        "XLV"
+        "EFA",
+        "VEA"
       ]
     },
     {
       "ticker": "XLF",
-      "title": "Weakening: Financials",
-      "explanation": "Confirmed deterministic trend WEAKENING; rotation score 35.0; 5-bar score change -13.64; 20-bar score change -40.91.",
-      "confidence": "medium",
+      "title": "Financials Sector Exhibits Weakening Score Momentum",
+      "explanation": "XLF is in a confirmed WEAKENING state with a rotation score of 39.55, suffering a 20-bar score change of -37.27 and a 5-bar score change of -5.45. Horizons present mixed signals, as 20-bar relative strength is negative at -1.88 percentage points while 63-bar relative strength remains positive at 3.97 percentage points.",
+      "confidence": "high",
       "related_tickers": [
-        "SPY",
-        "IXG"
-      ]
-    },
-    {
-      "ticker": "IXG",
-      "title": "Weakening: Global Financials",
-      "explanation": "Confirmed deterministic trend WEAKENING; rotation score 34.0; 5-bar score change -1.0; 20-bar score change -40.0.",
-      "confidence": "medium",
-      "related_tickers": [
-        "ACWI",
-        "XLF"
-      ]
-    },
-    {
-      "ticker": "KIE",
-      "title": "Weakening: Insurance",
-      "explanation": "Confirmed deterministic trend WEAKENING; rotation score 37.5; 5-bar score change -34.35; 20-bar score change -39.54.",
-      "confidence": "medium",
-      "related_tickers": [
-        "SPY",
-        "XLF"
+        "IXG",
+        "KIE",
+        "IYG"
       ]
     }
   ],
   "rotation_out": [
     {
-      "ticker": "ILF",
-      "title": "Rotation out: Latin America large caps",
-      "explanation": "Confirmed deterministic trend ROTATION_OUT; rotation score 23.33; 5-bar score change 2.71; 20-bar score change -24.79.",
-      "confidence": "medium",
+      "ticker": "AFK",
+      "title": "Africa ETF Shows Deep Rotation Out State",
+      "explanation": "AFK carries a confirmed ROTATION_OUT state with a score of 16.88, having dropped by a 5-bar score change of -16.88 and a 20-bar score change of -40.63. Deterioration is confirmed across both horizons, with 20-bar relative strength at -3.05 percentage points and 63-bar relative strength at -8.0 percentage points.",
+      "confidence": "high",
       "related_tickers": [
-        "ACWX",
         "EEM"
       ]
     },
     {
-      "ticker": "XLK",
-      "title": "Rotation out: Information Technology",
-      "explanation": "Confirmed deterministic trend ROTATION_OUT; rotation score 27.73; 5-bar score change 11.36; 20-bar score change 8.64. Current raw condition NEUTRAL is pending 2/3 observations.",
-      "confidence": "medium",
+      "ticker": "XOP",
+      "title": "Oil & Gas Exploration Hits 63-Bar Score Low in Rotation Out",
+      "explanation": "XOP reflects a confirmed ROTATION_OUT state with a score of 17.59, which marks its 63-bar score low. The fund logged a 5-bar score change of -6.67 and a 20-bar score change of -14.44, alongside negative 20-bar relative strength of -9.03 percentage points and 63-bar relative strength of -11.87 percentage points.",
+      "confidence": "high",
       "related_tickers": [
-        "SPY",
-        "IXN"
+        "XLE"
       ]
     }
   ],
-  "geographic_rotations": [],
+  "geographic_rotations": [
+    {
+      "ticker": "INDA",
+      "title": "India Dominates Emerging Asian Geographic Leadership",
+      "explanation": "INDA maintains a confirmed PERSISTENT_LEADER state (age 26 bars) with a rotation score of 83.17, ranking 2nd in the Ex-US Country group. Despite a 20-bar score change of -6.28, relative strength remains firmly positive across both horizons at 6.02 percentage points (20-bar) and 21.04 percentage points (63-bar).",
+      "confidence": "high",
+      "related_tickers": [
+        "UAE",
+        "AAXJ"
+      ]
+    },
+    {
+      "ticker": "VPL",
+      "title": "Developed Pacific Exhibits Emerging Geographic Rotation with Mixed Horizons",
+      "explanation": "VPL holds a confirmed EMERGING trend state with a rotation score of 61.88, supported by a 20-bar score change of 16.88 and a 5-bar score change of -3.75. Relative strength evidence is divergent across horizons, showing positive 20-bar relative strength of 1.55 percentage points alongside negative 63-bar relative strength of -3.54 percentage points.",
+      "confidence": "medium",
+      "related_tickers": [
+        "VGK",
+        "EFA"
+      ]
+    }
+  ],
   "pair_relationships": [
     {
       "ticker": "IWD",
-      "title": "Pair relationship: U.S. large-cap value",
-      "explanation": "Confirmed pair signal PAIR_LEADING versus IWF; 20-bar spread -1.08 percentage points; 63-bar spread 9.42 percentage points. Raw pair condition PAIR_MIXED is pending 1/3 observations.",
+      "title": "Value vs Growth Pair Displays Confirmed Leadership with Short-Term Spread Tension",
+      "explanation": "IWD holds a confirmed WEAKENING trend state (score 60.53) but retains a confirmed PAIR_LEADING signal versus paired ticker IWF. The pair relationship is split across horizons: IWD shows a negative 20-bar pair spread of -1.28 percentage points versus IWF, but maintains a positive 63-bar pair spread of 9.58 percentage points. Note that raw pair signal has shifted to PAIR_MIXED (pending 2/3 observations).",
       "confidence": "medium",
       "related_tickers": [
         "IWF"
       ]
     },
     {
-      "ticker": "IWF",
-      "title": "Pair relationship: U.S. large-cap growth",
-      "explanation": "Confirmed pair signal PAIR_LAGGING versus IWD; 20-bar spread 1.08 percentage points; 63-bar spread -9.42 percentage points. Raw pair condition PAIR_MIXED is pending 1/3 observations.",
-      "confidence": "medium",
-      "related_tickers": [
-        "IWD"
-      ]
-    },
-    {
-      "ticker": "REET",
-      "title": "Pair relationship: Global REITs",
-      "explanation": "Confirmed pair signal PAIR_LAGGING versus XLRE; 20-bar spread -1.51 percentage points; 63-bar spread -3.29 percentage points.",
-      "confidence": "medium",
-      "related_tickers": [
-        "XLRE"
-      ]
-    },
-    {
       "ticker": "RSP",
-      "title": "Pair relationship: S&P 500 equal weight",
-      "explanation": "Confirmed pair signal PAIR_LEADING versus SPY; 20-bar spread 1.53 percentage points; 63-bar spread 6.42 percentage points.",
-      "confidence": "medium",
+      "title": "Equal Weight vs Cap Weight Shows Persistent Relative Leadership Spread",
+      "explanation": "RSP carries a confirmed WEAKENING trend state with a score of 53.2, yet maintains a confirmed PAIR_LEADING signal versus paired ticker SPY. This leadership is reflected across both horizons, with a 20-bar pair spread of 1.8 percentage points and a 63-bar pair spread of 6.82 percentage points versus SPY.",
+      "confidence": "high",
       "related_tickers": [
         "SPY"
       ]
     }
   ],
-  "cross_market_confirmations": [],
+  "cross_market_confirmations": [
+    "Communication Services strength in US sector ETF XLC (EMERGING, score 73.64) is confirmed by thematic leader IYZ (EMERGING, score 83.61).",
+    "Global Utilities ETF JXI (PERSISTENT_LEADER, score 77.0) aligns with US Utilities ETF XLU holding an EMERGING state (score 50.0), though XLU faces a pending WEAKENING condition (2/3 observations).",
+    "Weakness in broad emerging markets ETF EEM (NEUTRAL, score 45.71) aligns with rotation-out state in regional Africa ETF AFK (ROTATION_OUT, score 16.88)."
+  ],
   "risks_or_conflicts": [
-    "Rotation scores are comparative signals, not forecasts.",
-    "ETF trading volume is not the same as ETF net creations/redemptions."
+    "Sector divergence in Industrials: XLI demonstrates 20-bar score improvement of 35.0 points, while transportation ETF IYT deteriorates with a 20-bar score change of -43.06 points (divergence of 78.06 points).",
+    "Sector divergence in Health Care: XPH improves with a 20-bar score change of 35.74 points, contrasting with broad sector ETF XLV which declines by -24.55 points, while IHF remains in a confirmed WEAKENING state (score 50.56).",
+    "Pair-state tension in Large-Cap Value: IWD is in a confirmed WEAKENING trend state (score 60.53) while maintaining a confirmed PAIR_LEADING signal against paired ticker IWF (20-bar spread -1.28 percentage points, 63-bar spread 9.58 percentage points, with raw pair signal pending PAIR_MIXED for 2/3 observations).",
+    "Pair-state tension in Equal Weight: RSP is in a confirmed WEAKENING trend state (score 53.2) while maintaining a confirmed PAIR_LEADING signal versus cap-weighted paired ticker SPY (20-bar spread 1.8 percentage points, 63-bar spread 6.82 percentage points).",
+    "Pending trend change warning: XLE is in a confirmed WEAKENING state (score 10.45) but has recorded a raw ROTATION_OUT condition for 1/3 observations, matching its 63-bar score low."
   ],
   "dashboard_focus_tickers": [
+    "UAE",
+    "CIBR",
     "IYZ",
-    "ECH",
     "XLC",
-    "VPL",
     "XLRE",
-    "PEJ",
-    "QAT",
-    "UAE"
+    "IWD",
+    "RSP",
+    "XLE",
+    "XOP",
+    "AFK"
   ],
-  "methodology_note": "Deterministic fallback summary; no AI API call was used.",
-  "as_of": "2026-12-15",
-  "provider_status": "fallback",
-  "primary_provider": "deterministic_fallback",
+  "methodology_note": "Interpretation uses Python-confirmed trend states that require 3 consecutive daily observations before a new raw condition becomes canonical. Raw conditions remain available as pending early warnings. Evidence also uses deterministic 5-bar score changes, 20- and 63-bar relative strength or pair spreads, persistence metrics, and Python-calculated attention flags including 63-bar rotation-score extrema and material cross-market conflicts. ETF volume and CMF are treated as market-participation indicators, not fund-flow data.",
+  "as_of": "2026-12-16",
+  "provider_status": "ai",
+  "primary_provider": "gemini",
   "requested_providers": [
     "gemini"
   ],
-  "successful_providers": [],
-  "failed_providers": [
+  "successful_providers": [
     "gemini"
   ],
+  "failed_providers": [],
   "provider_results": {
     "gemini": {
       "provider": "gemini",
-      "status": "error",
-      "model": null,
-      "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "status": "success",
+      "model": "gemini-3.6-flash",
+      "error": null,
       "validation": {
-        "status": "not_run",
-        "validator_version": "v1.2.8"
+        "status": "passed",
+        "validator_version": "v1.2.8",
+        "checks": {
+          "ticker_grounding": true,
+          "confirmed_state_category_consistency": true,
+          "pair_semantics": true,
+          "language_guardrails": true,
+          "numeric_evidence": true,
+          "horizon_precision": true,
+          "mixed_horizon_disclosure": true,
+          "deterministic_conflict_coverage": true
+        },
+        "attempt_count": 1,
+        "retry_used": false
       },
-      "analysis": null
+      "analysis": {
+        "headline": "ETF Rotation Analysis: Tech Sub-sectors and Emerging Markets Gains Contrast Broad Sector Weakness and Energy Extrema",
+        "market_regime": "Selective Leadership in Communication Services and Niche Themes Amid Broad Sector and Geographic Weakening",
+        "executive_summary": "The rotation analysis shows strong leadership concentration in specific thematic areas, notably Cybersecurity (CIBR, score 86.11) and Communication Services (IYZ, score 83.61; XLC, score 73.64). Concurrently, cyclical sectors such as Energy face severe pressure, with XLE dropping to a 63-bar score low of 10.45. Geographic performance is split, led by Middle Eastern country funds like UAE (score 91.83), while broad foreign benchmark EFA displays a confirmed WEAKENING state (score 50.0). Important sector divergences exist within Industrials and Health Care, alongside style tensions between equal-weight and cap-weight US equities.",
+        "emerging_rotations": [
+          {
+            "ticker": "IYZ",
+            "title": "Telecommunications Shows Strong Emerging Momentum",
+            "explanation": "IYZ holds a confirmed EMERGING trend state with a rotation score of 83.61, marking its 63-bar score high. It experienced a 5-bar score change of 6.85 and a 20-bar score change of 57.5, supported by positive 20-bar relative strength of 14.55 percentage points and 63-bar relative strength of 8.21 percentage points.",
+            "confidence": "high",
+            "related_tickers": [
+              "XLC"
+            ]
+          },
+          {
+            "ticker": "XLC",
+            "title": "Communication Services Confirms Emerging Sector Rotation",
+            "explanation": "XLC carries a confirmed EMERGING trend state with a rotation score of 73.64, ranking 1st in the US Sector group. It recorded a 20-bar score change of 46.82 and a 5-bar score change of 5.23, backed by a 20-bar relative strength of 8.32 percentage points and a 63-bar relative strength of 5.65 percentage points.",
+            "confidence": "high",
+            "related_tickers": [
+              "IYZ",
+              "IXP"
+            ]
+          }
+        ],
+        "accelerating_rotations": [
+          {
+            "ticker": "XLRE",
+            "title": "US Real Estate Holds Accelerating Trend State",
+            "explanation": "XLRE exhibits a confirmed ACCELERATING state with a rotation score of 69.55, ranking 2nd in the US Sector group. It reflects a 5-bar score change of 3.41 and a 20-bar score change of 10.23, with aligned 20-bar relative strength of 5.34 percentage points and 63-bar relative strength of 11.25 percentage points.",
+            "confidence": "high",
+            "related_tickers": [
+              "REET",
+              "REZ"
+            ]
+          }
+        ],
+        "persistent_leaders": [
+          {
+            "ticker": "UAE",
+            "title": "UAE Maintains Top Global Persistent Leadership",
+            "explanation": "UAE holds a confirmed PERSISTENT_LEADER state with an age of 22 bars and a group-leading rotation score of 91.83. Its momentum is backed by a 20-bar score change of 2.68, alongside strong 20-bar relative strength of 15.13 percentage points and 63-bar relative strength of 26.95 percentage points.",
+            "confidence": "high",
+            "related_tickers": [
+              "QAT",
+              "INDA"
+            ]
+          },
+          {
+            "ticker": "CIBR",
+            "title": "Cybersecurity Sustains Persistent Leadership Position",
+            "explanation": "CIBR maintains a confirmed PERSISTENT_LEADER state with a rotation score of 86.11, ranking 1st in the US Industry/Theme group. It shows a significant 20-bar score change of 41.3 and a flat 5-bar score change of 0.0, driven by a 20-bar relative strength of 23.32 percentage points and 63-bar relative strength of 15.29 percentage points.",
+            "confidence": "high",
+            "related_tickers": [
+              "XLK"
+            ]
+          },
+          {
+            "ticker": "JXI",
+            "title": "Global Utilities Retains Persistent Leadership",
+            "explanation": "JXI carries a confirmed PERSISTENT_LEADER state with a score of 77.0, ranking 1st in the Global Sector group. It achieved a 5-bar score change of 9.0 and a 20-bar score change of 5.5, supported by 20-bar relative strength of 1.74 percentage points and 63-bar relative strength of 9.84 percentage points.",
+            "confidence": "high",
+            "related_tickers": [
+              "XLU"
+            ]
+          }
+        ],
+        "reaccelerating_rotations": [],
+        "weakening_rotations": [
+          {
+            "ticker": "VGK",
+            "title": "Developed Europe Confirms Weakening State with Divergent Horizons",
+            "explanation": "VGK holds a confirmed WEAKENING state with a rotation score of 73.75, declining via a 5-bar score change of -4.38 and a 20-bar score change of -6.88. Relative strength evidence is divergent across horizons, with a negative 20-bar relative strength of -1.14 percentage points contrasting with a positive 63-bar relative strength of 3.33 percentage points.",
+            "confidence": "medium",
+            "related_tickers": [
+              "EFA",
+              "VEA"
+            ]
+          },
+          {
+            "ticker": "XLF",
+            "title": "Financials Sector Exhibits Weakening Score Momentum",
+            "explanation": "XLF is in a confirmed WEAKENING state with a rotation score of 39.55, suffering a 20-bar score change of -37.27 and a 5-bar score change of -5.45. Horizons present mixed signals, as 20-bar relative strength is negative at -1.88 percentage points while 63-bar relative strength remains positive at 3.97 percentage points.",
+            "confidence": "high",
+            "related_tickers": [
+              "IXG",
+              "KIE",
+              "IYG"
+            ]
+          }
+        ],
+        "rotation_out": [
+          {
+            "ticker": "AFK",
+            "title": "Africa ETF Shows Deep Rotation Out State",
+            "explanation": "AFK carries a confirmed ROTATION_OUT state with a score of 16.88, having dropped by a 5-bar score change of -16.88 and a 20-bar score change of -40.63. Deterioration is confirmed across both horizons, with 20-bar relative strength at -3.05 percentage points and 63-bar relative strength at -8.0 percentage points.",
+            "confidence": "high",
+            "related_tickers": [
+              "EEM"
+            ]
+          },
+          {
+            "ticker": "XOP",
+            "title": "Oil & Gas Exploration Hits 63-Bar Score Low in Rotation Out",
+            "explanation": "XOP reflects a confirmed ROTATION_OUT state with a score of 17.59, which marks its 63-bar score low. The fund logged a 5-bar score change of -6.67 and a 20-bar score change of -14.44, alongside negative 20-bar relative strength of -9.03 percentage points and 63-bar relative strength of -11.87 percentage points.",
+            "confidence": "high",
+            "related_tickers": [
+              "XLE"
+            ]
+          }
+        ],
+        "geographic_rotations": [
+          {
+            "ticker": "INDA",
+            "title": "India Dominates Emerging Asian Geographic Leadership",
+            "explanation": "INDA maintains a confirmed PERSISTENT_LEADER state (age 26 bars) with a rotation score of 83.17, ranking 2nd in the Ex-US Country group. Despite a 20-bar score change of -6.28, relative strength remains firmly positive across both horizons at 6.02 percentage points (20-bar) and 21.04 percentage points (63-bar).",
+            "confidence": "high",
+            "related_tickers": [
+              "UAE",
+              "AAXJ"
+            ]
+          },
+          {
+            "ticker": "VPL",
+            "title": "Developed Pacific Exhibits Emerging Geographic Rotation with Mixed Horizons",
+            "explanation": "VPL holds a confirmed EMERGING trend state with a rotation score of 61.88, supported by a 20-bar score change of 16.88 and a 5-bar score change of -3.75. Relative strength evidence is divergent across horizons, showing positive 20-bar relative strength of 1.55 percentage points alongside negative 63-bar relative strength of -3.54 percentage points.",
+            "confidence": "medium",
+            "related_tickers": [
+              "VGK",
+              "EFA"
+            ]
+          }
+        ],
+        "pair_relationships": [
+          {
+            "ticker": "IWD",
+            "title": "Value vs Growth Pair Displays Confirmed Leadership with Short-Term Spread Tension",
+            "explanation": "IWD holds a confirmed WEAKENING trend state (score 60.53) but retains a confirmed PAIR_LEADING signal versus paired ticker IWF. The pair relationship is split across horizons: IWD shows a negative 20-bar pair spread of -1.28 percentage points versus IWF, but maintains a positive 63-bar pair spread of 9.58 percentage points. Note that raw pair signal has shifted to PAIR_MIXED (pending 2/3 observations).",
+            "confidence": "medium",
+            "related_tickers": [
+              "IWF"
+            ]
+          },
+          {
+            "ticker": "RSP",
+            "title": "Equal Weight vs Cap Weight Shows Persistent Relative Leadership Spread",
+            "explanation": "RSP carries a confirmed WEAKENING trend state with a score of 53.2, yet maintains a confirmed PAIR_LEADING signal versus paired ticker SPY. This leadership is reflected across both horizons, with a 20-bar pair spread of 1.8 percentage points and a 63-bar pair spread of 6.82 percentage points versus SPY.",
+            "confidence": "high",
+            "related_tickers": [
+              "SPY"
+            ]
+          }
+        ],
+        "cross_market_confirmations": [
+          "Communication Services strength in US sector ETF XLC (EMERGING, score 73.64) is confirmed by thematic leader IYZ (EMERGING, score 83.61).",
+          "Global Utilities ETF JXI (PERSISTENT_LEADER, score 77.0) aligns with US Utilities ETF XLU holding an EMERGING state (score 50.0), though XLU faces a pending WEAKENING condition (2/3 observations).",
+          "Weakness in broad emerging markets ETF EEM (NEUTRAL, score 45.71) aligns with rotation-out state in regional Africa ETF AFK (ROTATION_OUT, score 16.88)."
+        ],
+        "risks_or_conflicts": [
+          "Sector divergence in Industrials: XLI demonstrates 20-bar score improvement of 35.0 points, while transportation ETF IYT deteriorates with a 20-bar score change of -43.06 points (divergence of 78.06 points).",
+          "Sector divergence in Health Care: XPH improves with a 20-bar score change of 35.74 points, contrasting with broad sector ETF XLV which declines by -24.55 points, while IHF remains in a confirmed WEAKENING state (score 50.56).",
+          "Pair-state tension in Large-Cap Value: IWD is in a confirmed WEAKENING trend state (score 60.53) while maintaining a confirmed PAIR_LEADING signal against paired ticker IWF (20-bar spread -1.28 percentage points, 63-bar spread 9.58 percentage points, with raw pair signal pending PAIR_MIXED for 2/3 observations).",
+          "Pair-state tension in Equal Weight: RSP is in a confirmed WEAKENING trend state (score 53.2) while maintaining a confirmed PAIR_LEADING signal versus cap-weighted paired ticker SPY (20-bar spread 1.8 percentage points, 63-bar spread 6.82 percentage points).",
+          "Pending trend change warning: XLE is in a confirmed WEAKENING state (score 10.45) but has recorded a raw ROTATION_OUT condition for 1/3 observations, matching its 63-bar score low."
+        ],
+        "dashboard_focus_tickers": [
+          "UAE",
+          "CIBR",
+          "IYZ",
+          "XLC",
+          "XLRE",
+          "IWD",
+          "RSP",
+          "XLE",
+          "XOP",
+          "AFK"
+        ],
+        "methodology_note": "Interpretation uses Python-confirmed trend states that require 3 consecutive daily observations before a new raw condition becomes canonical. Raw conditions remain available as pending early warnings. Evidence also uses deterministic 5-bar score changes, 20- and 63-bar relative strength or pair spreads, persistence metrics, and Python-calculated attention flags including 63-bar rotation-score extrema and material cross-market conflicts. ETF volume and CMF are treated as market-participation indicators, not fund-flow data."
+      }
     }
   },
   "consensus": {
-    "provider_count": 0,
+    "provider_count": 1,
     "mode": "single_provider",
-    "items": [],
+    "items": [
+      {
+        "ticker": "XOP",
+        "dominant_assessment": "ROTATION_OUT",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "ROTATION_OUT": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "ROTATION_OUT",
+            "title": "Oil & Gas Exploration Hits 63-Bar Score Low in Rotation Out",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "XLRE",
+        "dominant_assessment": "ACCELERATING",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "ACCELERATING": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "ACCELERATING",
+            "title": "US Real Estate Holds Accelerating Trend State",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "XLF",
+        "dominant_assessment": "WEAKENING",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "WEAKENING": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "WEAKENING",
+            "title": "Financials Sector Exhibits Weakening Score Momentum",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "XLC",
+        "dominant_assessment": "EMERGING",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "EMERGING": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "EMERGING",
+            "title": "Communication Services Confirms Emerging Sector Rotation",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "VPL",
+        "dominant_assessment": "GEOGRAPHIC",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "GEOGRAPHIC": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "GEOGRAPHIC",
+            "title": "Developed Pacific Exhibits Emerging Geographic Rotation with Mixed Horizons",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "ticker": "VGK",
+        "dominant_assessment": "WEAKENING",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "WEAKENING": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "WEAKENING",
+            "title": "Developed Europe Confirms Weakening State with Divergent Horizons",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "ticker": "UAE",
+        "dominant_assessment": "PERSISTENT_LEADER",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "PERSISTENT_LEADER": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "PERSISTENT_LEADER",
+            "title": "UAE Maintains Top Global Persistent Leadership",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "RSP",
+        "dominant_assessment": "PAIR",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "PAIR": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "PAIR",
+            "title": "Equal Weight vs Cap Weight Shows Persistent Relative Leadership Spread",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "JXI",
+        "dominant_assessment": "PERSISTENT_LEADER",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "PERSISTENT_LEADER": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "PERSISTENT_LEADER",
+            "title": "Global Utilities Retains Persistent Leadership",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "IYZ",
+        "dominant_assessment": "EMERGING",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "EMERGING": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "EMERGING",
+            "title": "Telecommunications Shows Strong Emerging Momentum",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "IWD",
+        "dominant_assessment": "PAIR",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "PAIR": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "PAIR",
+            "title": "Value vs Growth Pair Displays Confirmed Leadership with Short-Term Spread Tension",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "ticker": "INDA",
+        "dominant_assessment": "GEOGRAPHIC",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "GEOGRAPHIC": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "GEOGRAPHIC",
+            "title": "India Dominates Emerging Asian Geographic Leadership",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "CIBR",
+        "dominant_assessment": "PERSISTENT_LEADER",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "PERSISTENT_LEADER": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "PERSISTENT_LEADER",
+            "title": "Cybersecurity Sustains Persistent Leadership Position",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "ticker": "AFK",
+        "dominant_assessment": "ROTATION_OUT",
+        "agreement_count": 1,
+        "provider_count": 1,
+        "agreement_ratio": 1.0,
+        "providers_mentioning": [
+          "gemini"
+        ],
+        "assessment_counts": {
+          "ROTATION_OUT": 1
+        },
+        "conflict": false,
+        "votes": [
+          {
+            "provider": "gemini",
+            "assessment": "ROTATION_OUT",
+            "title": "Africa ETF Shows Deep Rotation Out State",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
     "strong_consensus": [],
     "disagreements": []
   }
