@@ -2,15 +2,15 @@
 
 **This report contains only predictions issued after the R4 inception date.**
 
-- Latest market date: 2026-12-29
+- Latest market date: 2026-12-30
 - Latest completed prospective anchor: 2026-11-30
 - Immutable prediction rows: 2,672
-- Immutable matured outcome rows: 668
+- Immutable matured outcome rows: 1,002
 
 ## Evidence status
 
-- **1M**: EARLY; 3 evaluated month(s); Ridge IC -0.09761127752276434; AVOID AUC 0.6906377204884668.
-- **3M**: INSUFFICIENT; 1 evaluated month(s); Ridge IC -0.4845635750873468; AVOID AUC 0.6847580280416101.
+- **1M**: EARLY; 4 evaluated month(s); Ridge IC -0.07477760899698993; AVOID AUC 0.6672885572139304.
+- **3M**: INSUFFICIENT; 2 evaluated month(s); Ridge IC -0.4476163851299123; AVOID AUC 0.602329262777024.
 - **6M**: INSUFFICIENT; 0 evaluated month(s); Ridge IC n/a; AVOID AUC n/a.
 - **9M**: INSUFFICIENT; 0 evaluated month(s); Ridge IC n/a; AVOID AUC n/a.
 
