@@ -9,8 +9,8 @@
 
 ## Evidence status
 
-- **1M**: EARLY; 4 evaluated month(s); Ridge IC -0.07477760899698993; AVOID AUC 0.6672885572139304.
-- **3M**: INSUFFICIENT; 2 evaluated month(s); Ridge IC -0.4476163851299123; AVOID AUC 0.602329262777024.
+- **1M**: EARLY; 4 evaluated month(s); Ridge IC -0.07477760899698994; AVOID AUC 0.6672885572139304.
+- **3M**: INSUFFICIENT; 2 evaluated month(s); Ridge IC -0.4476163851299122; AVOID AUC 0.602329262777024.
 - **6M**: INSUFFICIENT; 0 evaluated month(s); Ridge IC n/a; AVOID AUC n/a.
 - **9M**: INSUFFICIENT; 0 evaluated month(s); Ridge IC n/a; AVOID AUC n/a.
 
